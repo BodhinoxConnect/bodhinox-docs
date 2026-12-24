@@ -1,6 +1,6 @@
 # Rules
 
-The only rules file for Bodhinox work, on all computers. If another file differs, this one wins. Code and security rules stay in `CLAUDE.md` and `AGENTS.md` of `bodhinox_chat`.
+The only rules file for Bodhinox work, on all computers. Building a wave also needs [BUILDING.md](BUILDING.md). If another file differs, this one wins. Code and security rules stay in `CLAUDE.md` and `AGENTS.md` of `bodhinox_chat`.
 
 ## Start
 
