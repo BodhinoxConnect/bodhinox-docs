@@ -9,11 +9,11 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | Part | Status |
 |---|---|
 | 1. Urgent fixes | Merged as 765fdd20 (pull request 275, all checks passed; tag live-before-redesign-part-1-2026-12-24); Railway deploy waiting, not confirmed live |
-| 2. Shared look | Local commits 37581c87 and 5692e13c on feat/p4-shared-look, plus uncommitted review fixes; type check, unit tests and lint passed before the fixes; guardian review done (12 findings, fixed except language catch-up); browser tests and look on screen running; not pushed. Delete e2e/zz-tour.spec.ts before committing |
-| 3. Inbox, Contacts, Home | Conflicts resolved and sample screens removed in the local branch local/p4-trial-merge (never pushed or merged); not fully tested |
-| 4. Campaigns, Templates, Automation, Instagram | same |
-| 5. Khaga Ads Manager | same |
-| 6. Settings and Khaga AI | same |
+| 2. Shared look | Pull request 276 open (feat/p4-shared-look, f2221707): review fixes committed, GitHub checks running; the same browser tests also run locally. e2e/zz-tour.spec.ts is a local throwaway, never commit it |
+| 3. Inbox, Contacts, Home | A helper is cutting it on feat/p4-part-3-inbox (local, worktree p4-3-inbox) |
+| 4. Campaigns, Templates, Automation, Instagram | A helper is cutting it on feat/p4-part-4-campaigns (local, worktree p4-4-campaigns) |
+| 5. Khaga Ads Manager | A helper is cutting it on feat/p4-part-5-ads (local, worktree p4-5-ads) |
+| 6. Settings and Khaga AI | Conflicts resolved in local/p4-trial-merge; not cut yet, not fully tested |
 | 7. Analytics | same; conflicts resolved, not tested |
 | 8. Online store, 18 migrations | same |
 
@@ -21,7 +21,7 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Confirm web and worker run 765fdd20 on Railway. Finish part 2: fix type check and review findings, unit tests, lint, pull request. Texts for parts 3 to 8 are translated (../p4-i18n) and go in with ../p4-keys.cjs --write, then npm run i18n:fill -- prune.
+Confirm web and worker run 765fdd20 on Railway. Merge part 2 (pull request 276) once its checks and the look on screen are clean. Then review and release parts 3, 4 and 5 from the helpers; their brief is ../p4-brief.md in the worktrees folder. Texts for parts 3 to 8 are translated (../p4-i18n) and go in with ../p4-keys.cjs --write, then npm run i18n:fill -- prune.
 
 ## To put back in later parts
 
