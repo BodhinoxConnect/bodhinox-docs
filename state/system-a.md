@@ -11,7 +11,7 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 1. Urgent fixes | LIVE: 765fdd20 (pull request 275), web and worker both SUCCESS on Railway 24 December 2026; tag live-before-redesign-part-1-2026-12-24 |
 | 2. Shared look | Pull request 276 (feat/p4-shared-look, c1264da0): all checks passed. Waiting only for the screenshots (run 51609921864 on throwaway branch qa/p4-tour; never merge, delete at the end), then merge |
 | 3. Inbox, Contacts, Home | Pull request 278 (feat/p4-part-3-inbox, 8fdb9256): checks and guardian review running |
-| 4. Campaigns, Templates, Automation, Instagram | Pull request 277 (feat/p4-part-4-campaigns, a463a1f4): checks and guardian review running |
+| 4. Campaigns, Templates, Automation, Instagram | Pull request 277 (feat/p4-part-4-campaigns, a463a1f4): guardian review done, no blocker; eight small fixes being made; checks running |
 | 5. Khaga Ads Manager | feat/p4-part-5-ads (local, fc15d0e7): guardian review found four things to fix, being fixed; WhatsApp Status identity goes behind a switch, off by default |
 | 6. Settings and Khaga AI | A helper is cutting it on feat/p4-part-6-settings (local, worktree p4-6-settings) |
 | 7. Analytics | feat/p4-part-7-analytics (local, 9d58d6f1): type check, lint, unit tests passed; real-database tests being added, then review |
