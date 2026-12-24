@@ -8,8 +8,8 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 
 | Part | Status |
 |---|---|
-| 1. Urgent fixes | Merged as 765fdd20 (pull request 275, all checks passed; tag live-before-redesign-part-1-2026-12-24); Railway deploy waiting, not confirmed live |
-| 2. Shared look | Pull request 276 open (feat/p4-shared-look, f2221707): review fixes committed, GitHub checks running; the same browser tests also run locally. e2e/zz-tour.spec.ts is a local throwaway, never commit it |
+| 1. Urgent fixes | LIVE: 765fdd20 (pull request 275), web and worker both SUCCESS on Railway 24 December 2026; tag live-before-redesign-part-1-2026-12-24 |
+| 2. Shared look | Pull request 276 (feat/p4-shared-look, c1264da0). All checks passed on f2221707; then two missing sign-in pictures and a phone icon gap were fixed, checks running again. Screens being retaken fully loaded before merge. e2e/zz-tour.spec.ts is a local throwaway, never commit it |
 | 3. Inbox, Contacts, Home | A helper is cutting it on feat/p4-part-3-inbox (local, worktree p4-3-inbox) |
 | 4. Campaigns, Templates, Automation, Instagram | A helper is cutting it on feat/p4-part-4-campaigns (local, worktree p4-4-campaigns) |
 | 5. Khaga Ads Manager | A helper is cutting it on feat/p4-part-5-ads (local, worktree p4-5-ads) |
@@ -21,7 +21,7 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Confirm web and worker run 765fdd20 on Railway. Merge part 2 (pull request 276) once its checks and the look on screen are clean. Then review and release parts 3, 4 and 5 from the helpers; their brief is ../p4-brief.md in the worktrees folder. Texts for parts 3 to 8 are translated (../p4-i18n) and go in with ../p4-keys.cjs --write, then npm run i18n:fill -- prune.
+Merge part 2 (pull request 276) once its checks and the look on screen are clean. Then review and release parts 3, 4 and 5 from the helpers; their brief is ../p4-brief.md in the worktrees folder. Run ../p4-img.cjs in each part: it lists pictures the code uses that are missing. Texts for parts 3 to 8 are translated (../p4-i18n) and go in with ../p4-keys.cjs --write, then npm run i18n:fill -- prune.
 
 ## To put back in later parts
 
