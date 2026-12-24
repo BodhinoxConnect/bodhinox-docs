@@ -15,7 +15,7 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 5. Khaga Ads Manager | Merged 24 December 2026: 3b0e0d21 (pull request 279); Railway is deploying, not confirmed yet; tag live-before-redesign-part-5-2026-12-24 at 3c4e9c1e |
 | 6. Settings and Khaga AI | Pull request 281 (99fd9cdd, now on top of part 5): review says ship; type check and 3,871 tests passed here; screens checked on desktop and phone; GitHub checks running |
 | 7. Analytics | Pull request 280 (b9a533b2, now on top of part 6; one unsteady browser test fixed): review says ship; type check and tests passed here; screens checked on desktop and phone; GitHub checks running |
-| 8. Online store, 18 migrations | feat/p4-part-8-store (local, 1a30bb77, on top of part 7): type check and store tests passed; being looked at in a browser; the eight Indian languages are filled in this part, because the store texts take them below the 90% floor; then pull request and fresh database backup |
+| 8. Online store, 18 migrations | feat/p4-part-8-store (local, eeb30c21, on top of part 7): type check and store tests passed; being looked at in a browser; the eight Indian languages are filled and older texts updated (eeb30c21, language tests pass; no native speaker has read them); then pull request and fresh database backup |
 
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
