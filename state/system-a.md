@@ -12,8 +12,8 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 2. Shared look | LIVE 24 December 2026: 2767b133 (pull request 276), web and worker SUCCESS on Railway; tag live-before-redesign-part-2-2026-12-24 at 765fdd20 |
 | 3. Inbox, Contacts, Home | Merged 24 December 2026: f91b7709 (pull request 278), all checks passed; Railway deploying; tag live-before-redesign-part-3-2026-12-24 at 2767b133 |
 | 4. Campaigns, Templates, Automation, Instagram | Pull request 277 (7974d4a6, built on part 3): review says ship, all checks passed, screens checked; release next |
-| 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, 7271123f, built on parts 3 and 4): review says ship, screens checked; checks running on the newest commit |
-| 6. Settings and Khaga AI | Pull request 281 (feat/p4-part-6-settings, 0ab00146): review says ship; two browser tests being fixed (template-organise, settings-save); still to be merged onto part 5 |
+| 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, 7271123f, built on parts 3 and 4): review says ship, all checks passed, screens checked; release after part 4 |
+| 6. Settings and Khaga AI | Pull request 281 (feat/p4-part-6-settings, 907dbe5f): review says ship; two failing browser tests fixed, checks running again; still to be merged onto part 5 |
 | 7. Analytics | Pull request 280 (feat/p4-part-7-analytics, 24bd0a23): review says ship, all checks passed; still to be merged onto part 6 |
 | 8. Online store, 18 migrations | feat/p4-part-8-store (local, 1e63aa85): reviewed, all findings fixed; still needs merging onto part 7, a look in a browser, a pull request and a fresh database backup |
 
