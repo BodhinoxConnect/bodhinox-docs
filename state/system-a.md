@@ -11,7 +11,7 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 1. Urgent fixes | LIVE: 765fdd20 (pull request 275), web and worker both SUCCESS on Railway 24 December 2026; tag live-before-redesign-part-1-2026-12-24 |
 | 2. Shared look | LIVE 24 December 2026: 2767b133 (pull request 276), web and worker SUCCESS on Railway; tag live-before-redesign-part-2-2026-12-24 at 765fdd20 |
 | 3. Inbox, Contacts, Home | LIVE 24 December 2026: f91b7709 (pull request 278), web and worker SUCCESS on Railway; tag live-before-redesign-part-3-2026-12-24 at 2767b133 |
-| 4. Campaigns, Templates, Automation, Instagram | Pull request 277 (7974d4a6, built on part 3): review says ship, all checks passed, screens checked; release next |
+| 4. Campaigns, Templates, Automation, Instagram | Merged 24 December 2026: 3c4e9c1e (pull request 277); Railway is deploying, not confirmed yet; tag live-before-redesign-part-4-2026-12-24 at f91b7709 |
 | 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, 7271123f, built on parts 3 and 4): review says ship, all checks passed, screens checked; release after part 4 |
 | 6. Settings and Khaga AI | Pull request 281 (feat/p4-part-6-settings, 907dbe5f): review says ship; two failing browser tests fixed, checks running again; still to be merged onto part 5 |
 | 7. Analytics | Pull request 280 (feat/p4-part-7-analytics, 24bd0a23): review says ship, all checks passed; still to be merged onto part 6 |
