@@ -8,8 +8,8 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 
 | Part | Status |
 |---|---|
-| 1. Urgent fixes | Pull request 275 open, not merged |
-| 2. Shared look | Conflicts being resolved in the local branch `local/p4-trial-merge` (never pushed or merged) |
+| 1. Urgent fixes | Pull request 275 reviewed and corrected (8ffde238); waiting for GitHub checks, not merged |
+| 2. Shared look | All 97 conflicts resolved, not tested, in the local branch `local/p4-trial-merge` (never pushed or merged) |
 | 3. Inbox, Contacts, Home | same |
 | 4. Campaigns, Templates, Automation, Instagram | same |
 | 5. Khaga Ads Manager | same |
