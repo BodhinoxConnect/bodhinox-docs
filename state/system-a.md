@@ -4,13 +4,24 @@
 
 ## Now
 
-Paused by the owner on 23 December 2026. Waves 1 to 39, 45 to 49 and Languages are merged. Waves 50 and 51 were started and stopped within minutes; there is no branch to continue.
+Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pull request each. The owner said go on 24 December 2026. Screens with sample data stay hidden.
 
-The owner allowed releases of waves 36 to 57 without asking each time, when all checks are green, the review is clean, a backup and rollback tag exist and new switches stay off. The pause stands above this.
+| Part | Status |
+|---|---|
+| 1. Urgent fixes | Pull request 275 open, not merged |
+| 2. Shared look | Conflicts being resolved in the local branch `local/p4-trial-merge` (never pushed or merged) |
+| 3. Inbox, Contacts, Home | same |
+| 4. Campaigns, Templates, Automation, Instagram | same |
+| 5. Khaga Ads Manager | same |
+| 6. Settings and Khaga AI | same |
+| 7. Analytics | same; conflicts resolved, not tested |
+| 8. Online store, 18 migrations | same |
+
+The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-When the owner says go: [wave 50](../waves/wave-50/WAVE.md).
+Merge part 1 when its checks are green, then cut part 2 from the trial branch.
 
 ## Waiting for the owner
 
