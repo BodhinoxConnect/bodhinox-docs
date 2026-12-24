@@ -14,8 +14,8 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 4. Campaigns, Templates, Automation, Instagram | LIVE 24 December 2026: 3c4e9c1e (pull request 277), web and worker SUCCESS on Railway; tag live-before-redesign-part-4-2026-12-24 at f91b7709 |
 | 5. Khaga Ads Manager | LIVE: 3b0e0d21 (pull request 279), web and worker both SUCCESS on Railway 25 December 2026; tag live-before-redesign-part-5-2026-12-24 |
 | 6. Settings and Khaga AI | MERGED 0b1c5acf (pull request 281) 25 December 2026, all checks green; waiting for Railway; tag live-before-redesign-part-6-2026-12-25 |
-| 7. Analytics | Pull request 280 (b9a533b2, now on top of part 6; one unsteady browser test fixed): review says ship; type check and tests passed here; screens checked on desktop and phone; GitHub checks running |
-| 8. Online store, 18 migrations | feat/p4-part-8-store (local, eeb30c21, on top of part 7): type check and store tests passed; being looked at in a browser; the eight Indian languages are filled and older texts updated (eeb30c21, language tests pass; no native speaker has read them); then pull request and fresh database backup |
+| 7. Analytics | Pull request 280 (b9a533b2, now on top of part 6; one unsteady browser test fixed): review says ship; type check and tests passed here; screens checked on desktop and phone; all GitHub checks green; waits for part 6 to be live |
+| 8. Online store, 18 migrations | Pull request 282 (dbfd3c7e, on top of part 7): reviewed; store screens looked at in a browser on desktop and phone, seven small faults fixed; eight Indian languages filled and brought up to date (no native speaker has read them); GitHub checks running; needs a fresh database backup before the merge |
 
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
