@@ -10,11 +10,11 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 |---|---|
 | 1. Urgent fixes | LIVE: 765fdd20 (pull request 275), web and worker both SUCCESS on Railway 24 December 2026; tag live-before-redesign-part-1-2026-12-24 |
 | 2. Shared look | MERGED 24 December 2026: 2767b133 (pull request 276), all checks passed, screens checked on desktop and phone; tag live-before-redesign-part-2-2026-12-24 at 765fdd20. Not yet confirmed live on Railway |
-| 3. Inbox, Contacts, Home | Pull request 278 (feat/p4-part-3-inbox, 8fdb9256): guardian review done, four must-fix items and some smaller ones being fixed; checks running on the first version. Chats with no customer message go under History |
+| 3. Inbox, Contacts, Home | Pull request 278 (feat/p4-part-3-inbox, bc999d9e): all review findings fixed; checks, recheck of the fixes and screenshots running. Chats with no customer message go under History |
 | 4. Campaigns, Templates, Automation, Instagram | Pull request 277 (feat/p4-part-4-campaigns, a463a1f4): guardian review done, no blocker; eight small fixes being made; checks running |
-| 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, e078249b): the four review findings are fixed and the recheck says ship; waiting for its checks (first run of its database tests) and for parts 3 and 4 to merge first |
-| 6. Settings and Khaga AI | Pull request (feat/p4-part-6-settings, f917f7d8): checks and guardian review running. Part 8 must add back the Settings Shop group and the store-settings search entry |
-| 7. Analytics | Pull request (feat/p4-part-7-analytics, cbec6856): 22 real-database tests pass locally; checks and guardian review running |
+| 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, e078249b): recheck says ship; GitHub found two faults (amounts read outside the shared money helper, one CodeQL alert), being fixed |
+| 6. Settings and Khaga AI | Pull request 281 (feat/p4-part-6-settings, f917f7d8): guardian review says fix first (ten items, one blocks the release); being fixed. Part 8 must add back the Settings Shop group and the store-settings search entry |
+| 7. Analytics | Pull request 280 (feat/p4-part-7-analytics, cbec6856): guardian review says ship after small fixes; eight being made |
 | 8. Online store, 18 migrations | A guardian is cutting it on feat/p4-part-8-store (local, worktree p4-8-store) and reviewing the 18 migrations; release needs a fresh database backup first |
 
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
