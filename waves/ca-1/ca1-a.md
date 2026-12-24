@@ -1,0 +1,31 @@
+# ca1-a: Voice data base
+
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-1](WAVE.md) | **Size:** L | **Status:** Not started
+
+## Goal
+
+Voice data base
+
+## Design
+
+- **Built:** tables `voice_settings`, `voice_lines`, `voice_agent_profiles`, `voice_calls`, `voice_call_turns`, `voice_call_events`, `voice_call_metrics`, `voice_call_recordings`; state machine `src/lib/voice/state.ts` (pure function, like `nextCallState`); permissions `voice.use`, `voice.settings`, `voice.review`; plan feature and limits; storage key helper beside `callRecordingKey`.
+- **Areas:** `prisma/`, `src/lib/voice/`, `src/lib/auth/permissions.ts`, `src/lib/billing/entitlements-catalogue.ts`, `src/lib/storage/policy.ts`.
+- **Migration:** yes. **Switch:** `VOICE_AGENT_ENABLED` (and `NEXT_PUBLIC_` copy).
+- **Tests:** row-level security sweep lists all eight tables; a second workspace cannot read or write any row; state machine table test; plan gate refuses without the feature.
+- **Done when:** tests pass and the migration lint is clean.
+
+## Done, with proof
+
+Nothing yet.
+
+## Left
+
+Everything in Design.
+
+## Decisions
+
+None yet.
+
+## Next step
+
+Read Design, check it against the code on a fresh `main`, then start the branch.

@@ -1,0 +1,27 @@
+# CA-1: Call core (AI Calling Agent)
+
+**Status:** On System C. System C keeps this page current.
+
+**Goal:** an AI agent answers a real phone call on Bodhinox's own number, and the call shows in the app with recording and transcript.
+
+**Features:** (1) voice profile on an agent; (2) test call in the browser; (3) AI answers inbound calls on the line; (4) honest opening and recording notice; (5) one call list for phone and WhatsApp calls; (6) call detail with player, transcript and timings; (7) time limit, silence handling, polite ending; (8) platform "Voice health" page.
+
+**Depends on:** CA-0 passed; pull requests #250 and #251 merged. **Owner needs:** Plivo number live; LiveKit project; secrets set in LiveKit Cloud and Railway by the owner. **Cut from this wave:** outbound calls, CRM writes, charging (seconds are counted but not billed), transfer, live transcript, tenant self-service.
+
+## Features
+
+| Feature | What it is | Size | Status |
+|---|---|---|---|
+| [ca1-a](ca1-a.md) | Voice data base | L | Not started |
+| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Not started |
+| [ca1-c](ca1-c.md) | Voice service | L | Not started |
+| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Not started |
+| [ca1-e](ca1-e.md) | Screens | M | Not started |
+
+## Decisions
+
+None yet.
+
+## Next step
+
+Start with the first feature that is not done.

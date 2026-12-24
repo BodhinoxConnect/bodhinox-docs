@@ -1,0 +1,30 @@
+# ca2-a: Captured fields and approval
+
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Not started
+
+## Goal
+
+Captured fields and approval
+
+## Design
+
+- **Built:** `voice_call_summaries`, `voice_captured_fields`; queued job `voice.postcall` (transcript plus tool log to the LLM with a fixed output shape; each value must cite turn numbers and a quote that really appears in those turns, or it is dropped); write rules of section 3.5 using `fillEmptyContactField`; `city` added to the field writer; needs-review kind `voice_field`; audit entry and undo; held through the existing AI budget (`reserveAi`, `settleAi`).
+- **Migration:** yes. **Switch:** `VOICE_CAPTURE_ENABLED`.
+- **Tests:** empty field is written; different existing value becomes a proposal and the contact is unchanged; confidence 0.79 is not auto-written; a value whose quote is not in the transcript is dropped; job run twice writes once; undo restores; second workspace sees nothing.
+- **Done when:** on 100 CA-0 test calls, auto-written fields are at least 95% correct.
+
+## Done, with proof
+
+Nothing yet.
+
+## Left
+
+Everything in Design.
+
+## Decisions
+
+None yet.
+
+## Next step
+
+Read Design, check it against the code on a fresh `main`, then start the branch.
