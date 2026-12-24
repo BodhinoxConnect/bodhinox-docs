@@ -13,15 +13,15 @@ Releasing System B's redesign (branch `V1_UI_Change_P4`) in eight parts, one pul
 | 3. Inbox, Contacts, Home | LIVE 24 December 2026: f91b7709 (pull request 278), web and worker SUCCESS on Railway; tag live-before-redesign-part-3-2026-12-24 at 2767b133 |
 | 4. Campaigns, Templates, Automation, Instagram | Merged 24 December 2026: 3c4e9c1e (pull request 277); Railway is deploying, not confirmed yet; tag live-before-redesign-part-4-2026-12-24 at f91b7709 |
 | 5. Khaga Ads Manager | Pull request 279 (feat/p4-part-5-ads, 7271123f, built on parts 3 and 4): review says ship, all checks passed, screens checked; release after part 4 |
-| 6. Settings and Khaga AI | Pull request 281 (feat/p4-part-6-settings, 907dbe5f): review says ship; two failing browser tests fixed, checks running again; still to be merged onto part 5 |
-| 7. Analytics | Pull request 280 (feat/p4-part-7-analytics, 24bd0a23): review says ship, all checks passed; still to be merged onto part 6 |
-| 8. Online store, 18 migrations | feat/p4-part-8-store (local, 1e63aa85): reviewed, all findings fixed; still needs merging onto part 7, a look in a browser, a pull request and a fresh database backup |
+| 6. Settings and Khaga AI | Pull request 281 (5f3bc23c, now on top of part 5): review says ship; type check and 3,871 tests passed here; GitHub checks and screen tour running |
+| 7. Analytics | Pull request 280 (9eae1c50, now on top of part 6): review says ship; type check and tests passed here; GitHub checks and screen tour running |
+| 8. Online store, 18 migrations | feat/p4-part-8-store (local, 1a30bb77, on top of part 7): type check and store tests passed; being looked at in a browser; the eight Indian languages are filled in this part, because the store texts take them below the 90% floor; then pull request and fresh database backup |
 
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Release part 4 (pull request 277). A new session does this; it reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout first (local file, never commit). Order: 277, 279, 281, 280, then part 8. The Indian-language catch-up comes after the last part.
+Confirm part 4 on Railway, then release 279, 281, 280 and part 8, one at a time, each confirmed on Railway. The session working on this reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout (local file, never commit).
 
 ## To put back in later parts
 
