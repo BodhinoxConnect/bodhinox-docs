@@ -27,12 +27,13 @@ The only rules file for Bodhinox work, on all computers. Building a wave also ne
 | Work | Worker |
 |---|---|
 | Find files, check a status, read logs | finder |
-| Small job with several steps | helper |
+| Small job with several steps, no coding | helper |
+| Small clear coding in 1-2 files, simple tests, test data, simple test-database checks | tester |
 | Medium task, small module, summary, translation | maker |
 | Main coding, design, bug finding, review | builder |
-| Sign-in, payments, customer data, or a job that failed once | guardian |
+| Architecture, complex work across many files, database migrations, sign-in, payments, tenancy, customer data (their tests too), or a job that failed once on builder | guardian |
 
-Never use Fable. Do short work yourself: every helper start costs a full startup. Group small jobs.
+Never use Fable. Sonnet (tester) runs at medium only, never for bug finding or review; if it fails once, builder takes the job. Do short work yourself: every helper start costs a full startup. Group small jobs.
 
 ## Code and release
 

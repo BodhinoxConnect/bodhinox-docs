@@ -7,7 +7,7 @@
 1. Read the wave page and its feature pages. Check each design against the code on a fresh `origin/main`; the code wins.
 2. Build the features in the order of the wave table. Run them in parallel when their files do not clash and the laptop has room: every heavy command goes through `gate.cjs`, which waits for free memory and CPU. The laptop crashed twice without it.
 3. One pull request per wave. Full test suites run on GitHub, not on the laptop.
-4. Review by a second worker: builder for normal parts, guardian for sign-in, payments, double sends and customer data. Fix, then recheck only the fixes.
+4. Review by a second worker: builder for normal parts, guardian for architecture, migrations, sign-in, payments, double sends and customer data. Fix, then recheck only the fixes.
 5. Release: database backup, tag `live-before-wave-N-<date>`, merge, confirm web and worker on Railway.
 
 ## Rules for every feature
