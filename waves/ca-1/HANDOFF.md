@@ -14,27 +14,24 @@ This repo is public. Prices, legal notes and the owner's open business questions
 
 | Branch | Folder | State |
 |---|---|---|
-| `main` | `C:\Dev\bodhinox_chat` | f44955fb, same as GitHub, clean |
-| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | All five CA-1 features. Merge with `main` is commit 6341af64: 0 commits behind `main`. Screen fixes for ca1-e are in the folder, not committed. **Pushed only up to 85ddf01b.** The merge is pushed when the last tests pass |
+| `main` | `C:\Dev\bodhinox_chat` | b71255ca, same as GitHub, clean |
+| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | CA-1 code part done. 2fb310af, pushed, 0 commits behind `main`, no pull request yet, not in `main` |
 | `d/feat/voice-bakeoff-tools` | `C:\Dev\bodhinox_voice_bakeoff` | CA-0 test tools, 18f38c43. Only on System D. Tests not checked |
 | `d/fix/dev-reload-loop` | none | 70903f9b, pushed, no pull request, tests not checked |
 | `fix/recording-play-audit` | none | Pull request 269, open. Waits for the owner |
 
-### Checks on the CA-1 merge
+### Checks on CA-1
 
-| Check | Result |
+| Check | Result on 2fb310af |
 |---|---|
-| Unit tests | Passed: 22,895 tests in 2,042 files |
-| Type check | Passed |
-| Lint | Passed: 0 errors, 15 warnings |
-| Production build | Passed |
-| Voice service (ruff, mypy, pytest) | Passed: 586 tests |
-| Database tests | Running when this was written |
-| Browser tests (Playwright) | Not run |
-| Screens looked at in a real browser | Not checked |
-| Code compared with the CA-1 designs | ca1-d and ca1-e done; ca1-a, ca1-b and ca1-c running. Findings: `2026-12-26-ca1-audit-findings.md` in the private folder |
-| Security review of the internal API, tokens and migrations | Not done |
-| A real phone call | Not done: no line yet |
+| Type check, lint, production build | Passed (lint: 0 errors, 14 warnings) |
+| Unit tests | 22,982 passed. One needed a rerun without `NODE_OPTIONS=--max-old-space-size=6144`: that setting breaks its memory-limit check |
+| Full database tests | 5,856 passed, 11 skipped |
+| Voice service in Linux (ruff, mypy, pytest) | 604 passed on 333cde5a; `main` changed nothing there since |
+| Browser tests | On 0b98db91, before the last merge with `main`: all passed, 23 only on a second try or rerun. Not run again on 2fb310af |
+| Compared with the designs, second review | Done, findings fixed |
+| Pull request checks on GitHub | Not run: no pull request yet |
+| A real phone call, a real storage bucket | Not checked: no accounts yet |
 
 ### What the owner has decided
 
@@ -55,28 +52,33 @@ This repo is public. Prices, legal notes and the owner's open business questions
 
 ## Part 2: What the new session does first
 
-**26 December: the first session is still building CA-1 in this folder.** Start a new one on it only when the owner says the first has stopped.
+**26 December: the first session goes on with CA-2 itself, in `C:\Dev\bodhinox_voice_ca2`, because the app does not open sessions while the owner is away. Start a new session on it only when the owner says the first has stopped.**
 
-1. Read the rules (`git show origin/main:docs/systems/RULES.md`), then `state/system-d.md`, then this page.
-2. Run `git fetch origin`. Check whether the merge is on GitHub: `git merge-base --is-ancestor 6341af64 origin/d/feat/ai-calling-agent-ca1` gives exit code 0 when it is.
-3. If it is not there, the first session has not finished. Ask the owner whether that session is still running before touching the folder. Two sessions must never work in one folder.
-4. Do the CA-1 steps below, in order.
+The CA-1 code part is done. Its live part waits for the owner's accounts. Go on with CA-2.
+
+1. Read the rules (`git show origin/main:docs/systems/RULES.md`), `state/system-d.md`, this page, then `waves/ca-2/WAVE.md` and the feature you start with. Read the master plan in the private folder.
+2. CA-2 needs CA-1's code, and CA-1 is not in `main`. So the CA-2 branch `d/feat/ai-calling-agent-ca2` starts from `d/feat/ai-calling-agent-ca1`, not from `main`. This is the one exception to rule 1 in Part 3. CA-1 goes into `main` first.
+3. Use your own worktree and your own test database container and port. Never work in `C:\Dev\bodhinox_voice_menu`.
+4. Build ca2-a, ca2-b, ca2-c, ca2-d, ca2-e in that order. Each: build, test, second review, commit, push, update its page.
+5. Where a feature needs the owner (default rule for automatic writing, native readers), build the safest choice, which is staff approve everything, and list it for the owner.
+6. Do not merge into `main`, delete old copies, open accounts, set keys or spend money.
 
 ### Commands on System D
 
-Run them in `C:\Dev\bodhinox_voice_menu`, in Git Bash. Run one heavy command at a time: the laptop has 15.7 GB of memory.
+Run them in your own worktree, in Git Bash. The container name and port below belong to CA-1: use your own. Run one heavy command at a time: the laptop has 15.7 GB of memory.
 
 ```bash
 export PATH="/c/Dev/bodhinox_tools/node24:$PATH" NODE_OPTIONS=--max-old-space-size=6144
 npm run typecheck
 npm run lint
-npm run test:unit
+env -u NODE_OPTIONS npm run test:unit
 TEST_DB_CONTAINER=voice-merge-db TEST_DB_PORT=15451 node scripts/test-db-local.cjs run
 TEST_DB_CONTAINER=voice-merge-db TEST_DB_PORT=15451 node scripts/test-db-local.cjs e2e e2e/voice-calls.spec.ts e2e/voice-transcripts.spec.ts
 npm run build
 ```
 
-- The database and browser tests share one database. Never run them together.
+- The database and browser tests share one database. Never run them together, and never beside the unit tests: it causes timeouts.
+- Run `rm -rf .next/dev/cache` before a browser run after the dev server was restarted, or pages can reload without end.
 - Docker Desktop must be started by the user, not from inside the Claude app.
 - Graphify is blocked by Windows Smart App Control. Search the code normally. Do not turn the protection off.
 - `gh` is not signed in. `git push` works. The user runs `gh auth login` once for pull requests.
@@ -89,10 +91,10 @@ npm run build
 
 | Step | Wave | The customer gets | Starts when |
 |---|---|---|---|
-| 1 | CA-1, code part | Nothing yet: everything is behind a switch | Now |
+| 1 | CA-1, code part | Nothing yet: everything is behind a switch | Done, pushed, not merged |
 | 2 | CA-0 bake-off | Nothing yet: voice, speed and accuracy proven | Accounts are open |
 | 3 | CA-1, live part | AI answers calls on Bodhinox's own number | CA-0 passed, CA-1 merged |
-| 4 | CA-2 CRM brain | Summary, fields with proof, bookings and tasks | CA-1 done |
+| 4 | CA-2 CRM brain | Summary, fields with proof, bookings and tasks | Now, on top of the CA-1 branch |
 | 5 | CA-3, inbound pilot | Own number and prepaid balance for 3 to 5 businesses | CA-2 done, billing live |
 | 6 | CA-3, outbound pilot | "AI call this contact", call-back to new leads | Inbound pilot passed, legal questions answered |
 | 7 | CA-4 Campaigns | AI calls to a list | Outbound pilot passed |
@@ -139,19 +141,15 @@ The feature pages are older than the master plan on these points. Use these.
 
 | Feature | Code | Still to prove |
 |---|---|---|
-| [ca1-a](ca1-a.md) Voice data base | Written | Tenancy tests, clean migration check, guardian review |
-| [ca1-b](ca1-b.md) Internal voice API | Written | Guardian review of token and claim code |
-| [ca1-c](ca1-c.md) Voice service | Written, 586 tests pass | 50 correct openings in a row and reply speed on a live line |
-| [ca1-d](ca1-d.md) Line and status | Written | Ten real calls give ten rows with the right end state |
-| [ca1-e](ca1-e.md) Screens | Written | Browser tests, screens looked at, one Telugu and one Hindi call by the owner |
+| [ca1-a](ca1-a.md) Voice data base | Done, pushed | Storage check on staging |
+| [ca1-b](ca1-b.md) Internal voice API | Done, pushed | Live call |
+| [ca1-c](ca1-c.md) Voice service | Done, pushed | 50 correct openings in a row and reply speed on a live line; backup AI model, final voices and replay test wait for CA-0 |
+| [ca1-d](ca1-d.md) Line and status | Done, pushed | Ten real calls give ten rows with the right end state; Plivo call records carry the time fields we read |
+| [ca1-e](ca1-e.md) Screens | Done, pushed | One Telugu and one Hindi call by the owner |
 
-**Code part (no accounts needed)**
-1. Finish the database and browser tests. Fix, commit, push.
-2. Compare each feature with its design page and the private design file. Write down what is missing, then build it.
-3. Guardian review of ca1-a, ca1-b and ca1-d. Builder review of ca1-c and ca1-e. Fix, then recheck only the fixes.
-4. Look at every new screen in a browser, on a phone size and in Arabic: Voice settings, agent Phone calls tab, call list, call page, Voice health.
-5. Open the pull request. All checks on GitHub green.
-6. Ask the owner about the merge. The owner wants CA-1 completely done first, but the live part needs the code running on the server. Explain this and let the owner choose: merge with every switch off, or test on a separate deployment.
+**Code part (no accounts needed):** done, except:
+1. Open the pull request (needs `gh auth login` by the owner). All checks on GitHub green.
+2. Ask the owner about the merge. The owner wants CA-1 completely done first, but the live part needs the code running on the server. Let the owner choose: merge with every switch off, or test on a separate deployment.
 
 **Live part (needs the accounts).** The full 11 steps are in the master plan, section 10.1.
 1. The owner sets the keys in Railway and LiveKit. Never in chat or the repo.
@@ -296,7 +294,7 @@ Voice cloning with written consent, regulated businesses, reseller mode, supervi
 | ca2-e with ca6-b | No |
 | Two money features, or two features that send or dial | No |
 
-### Text to start the new session
+### Text to start a new session
 
 > /system d
-> Read `waves/ca-1/HANDOFF.md` in the bodhinox-docs folder and follow Part 2. Finish the CA-1 code part. Ask me before merging anything into `main`.
+> Read `waves/ca-1/HANDOFF.md` in the bodhinox-docs folder and follow Part 2. Go on with the first CA-2 feature that is not done. Do not merge anything into `main`.

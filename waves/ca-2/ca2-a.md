@@ -1,6 +1,6 @@
 # ca2-a: Captured fields and approval
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Being built
 
 ## Goal
 
@@ -23,8 +23,8 @@ Everything in Design.
 
 ## Decisions
 
-None yet.
+- 26 December 2026: automatic writing is a setting per agent and is off until the owner decides. Staff approve every field.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Server part, then screens, second review, tests and push on `d/feat/ai-calling-agent-ca2`.

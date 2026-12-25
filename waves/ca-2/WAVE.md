@@ -12,7 +12,7 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca2-a](ca2-a.md) | Captured fields and approval | L | Not started |
+| [ca2-a](ca2-a.md) | Captured fields and approval | L | Being built, server part first |
 | [ca2-b](ca2-b.md) | In-call actions | L | Not started |
 | [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Not started |
 | [ca2-d](ca2-d.md) | Language packs and words | M | Not started |
@@ -20,8 +20,8 @@
 
 ## Decisions
 
-None yet.
+- 26 December 2026: the branch `d/feat/ai-calling-agent-ca2` starts from the CA-1 branch, because CA-1 is not in `main` yet. CA-1 is merged first.
 
 ## Next step
 
-Start with the first feature that is not done.
+Start with ca2-a. First steps: [HANDOFF.md](../ca-1/HANDOFF.md), Part 2.

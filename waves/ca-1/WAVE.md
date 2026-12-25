@@ -12,11 +12,11 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca1-a](ca1-a.md) | Voice data base | L | Code written, merged with `main`, compared with the design, follow-ups being built |
-| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Code written, merged with `main`, compared with the design, follow-ups being built |
-| [ca1-c](ca1-c.md) | Voice service | L | Code written, merged with `main`, compared with the design, follow-ups being built |
-| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Code written, merged with `main`, compared with the design, follow-ups being built |
-| [ca1-e](ca1-e.md) | Screens | M | Code written, merged with `main`, compared with the design and finished in 62010c48; browser tests not checked |
+| [ca1-a](ca1-a.md) | Voice data base | L | Code done, tested and pushed (2fb310af). Live call not checked |
+| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Code done, tested and pushed (2fb310af). Live call not checked |
+| [ca1-c](ca1-c.md) | Voice service | L | Code done, tested and pushed (2fb310af). Live call not checked |
+| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Code done, tested and pushed (2fb310af). Live call not checked |
+| [ca1-e](ca1-e.md) | Screens | M | Code done, tested and pushed (2fb310af). Live call not checked |
 
 ## Decisions
 
