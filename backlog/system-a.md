@@ -347,3 +347,12 @@ One feature is one batch. Each part is its own pull request, behind a switch tha
 | A49 | 109 | Telegram, LINE, Viber and WeChat chats | No Telegram, LINE, Viber or WeChat chats. | 1. Telegram<br>2. LINE and Viber, if asked<br>3. WeChat, if asked | owner decides first |
 | A50 | 105 | Truecaller business messaging | Truecaller messaging, campaigns and smart cards. | 1. Confirm access with Truecaller<br>2. Send messages<br>3. Campaigns and cards | owner decides first |
 | A51 | 102 | Creator profile and tools for brand collaborations | No creator profile or marketplace for brand collaborations. | 1. Creator profile page<br>2. Brand requests<br>3. Marketplace | owner decides first |
+
+## Working beside the waves chat
+
+26 December 2026: a second chat on this laptop builds the planned waves. Agreed between both:
+
+- One release at a time. Before a merge make the folder `%TEMP%/bodhinox-release-lock` with `mkdir`, with branch, chat and time in `owner.txt`. Remove your own only after Railway shows web and worker running. Never remove the other chat's.
+- Migration dates: backlog 20270402 to 20270409, waves 20270410 and later. If a later date is merged first, the other takes new dates.
+- Heavy commands of both go through `gate.cjs`. Test database ports: backlog 55433 and up, waves 55751 and up.
+- `contact-erasure.ts`: the waves chat's launch fix merges before A01 part 2.
