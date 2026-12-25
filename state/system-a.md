@@ -26,6 +26,8 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 ## Next step
 
+**Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md).
+
 The redesign is finished; nothing is being built. The owner chooses what starts first:
 
 1. **The planned waves:** wave 50 ([v3.2-a](../waves/wave-50/v3.2-a.md)), with wave 40 beside it.
