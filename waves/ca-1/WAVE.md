@@ -12,16 +12,16 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca1-a](ca1-a.md) | Voice data base | L | Code written, not tested on latest `main` |
-| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Code written, not tested on latest `main` |
-| [ca1-c](ca1-c.md) | Voice service | L | Code written, not tested on latest `main` |
-| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Code written, not tested on latest `main` |
-| [ca1-e](ca1-e.md) | Screens | M | Code written, not tested on latest `main` |
+| [ca1-a](ca1-a.md) | Voice data base | L | Code written, merged with `main`, checks part done |
+| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Code written, merged with `main`, checks part done |
+| [ca1-c](ca1-c.md) | Voice service | L | Code written, merged with `main`, checks part done |
+| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Code written, merged with `main`, checks part done |
+| [ca1-e](ca1-e.md) | Screens | M | Code written, merged with `main`, checks part done |
 
 ## Decisions
 
-None yet.
+- 26 December 2026: the branch stays up to date with `main` and goes into `main` only when CA-1 is completely done.
 
 ## Next step
 
-Start with the first feature that is not done.
+Follow [HANDOFF.md](HANDOFF.md): state of the work, first steps, and the plan for CA-1 to CA-8.

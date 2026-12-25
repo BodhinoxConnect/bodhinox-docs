@@ -1,6 +1,6 @@
 # ca1-d: Line wiring and status intake
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-1](WAVE.md) | **Size:** M | **Status:** Code written, not tested on latest `main`
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-1](WAVE.md) | **Size:** M | **Status:** Code written, merged with `main`, checks part done
 
 ## Goal
 
@@ -15,11 +15,11 @@ Line wiring and status intake
 
 ## Done, with proof
 
-Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Tests on this commit: not checked.
+Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merged with `main` f44955fb in 6341af64, not pushed yet. On the merge: unit tests (22,895), type check, lint, build and voice service tests (586) passed. Database tests running. Browser tests: not checked.
 
 ## Left
 
-Merge `main` into the branch, compare the code with Design, run all checks, review, and prove "Done when".
+Database and browser tests, compare the code with Design, review, and prove "Done when".
 
 ## Decisions
 
@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-Bring `main` into `d/feat/ai-calling-agent-ca1` and fix the conflicts.
+Finish the tests and push the merge. Then [HANDOFF.md](HANDOFF.md), Part 3, CA-1.
