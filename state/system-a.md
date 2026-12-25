@@ -21,8 +21,10 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Three working items of System B were left out of main and wait for the owner's yes: Settings > Shop, date buttons in five ready-made flows, WhatsApp link and QR code maker in the New campaign menu. The store builder is complete in main; it opens only after a shop address is saved. Looked at live 25 December 2026 in the Demo workspace (hidden test shop demo-test-shop): panels open, a section was added and the draft saved; publishing not tried. Translations are caught up, the live app and the store's admin screens were looked at in the Demo workspace. Not checked live: a published shop and checkout, online payment, buyer sign-in. Ask the owner what comes next; release freeze 29 December 2026 to 1 January 2027.
+IN PROGRESS 25 December 2026: the remaining redesign items, approved by the owner that day ("Go ahead with all five"). Branch `feat/redesign-missed-items`, from main b7e5b087. In it: Settings > Shop (old links still work), date buttons that save the real date in five ready-made booking flows, chat link and QR code in Campaigns > Add campaign (the workspace's own number), a size that does not go with the chosen colour can be tapped and the colour changes, translations and clearer wording. Sample screens stay hidden. Checked on this computer: all unit tests, type check, 21 related browser tests, screens looked at on desktop and phone. Production build passes. Pull request 284 (commit 79a54d33) is open. Left: its checks, the database tests, release.
+
+The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in. Release freeze 29 December 2026 to 1 January 2027.
 
 ## Waiting for the owner
 
-Add the three left-out items? (25 December 2026: the owner keeps all 10 manual Railway backups and does not want the daily backup now.)
+A native speaker should read the new translations. (25 December 2026: the owner keeps all 10 manual Railway backups and does not want the daily backup now.)
