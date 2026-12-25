@@ -21,7 +21,7 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Release part 8 (after a fresh database backup; the owner keeps all old backups, so waiting for the owner to agree to daily automatic ones) and confirm it on Railway. The session working on this reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout (local file, never commit).
+Release part 8 (after a fresh database backup; the owner keeps all old backups, and said not now to daily automatic ones, so part 8 is on hold until the owner decides) and confirm it on Railway. The session working on this reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout (local file, never commit).
 
 ## To put back in later parts
 
