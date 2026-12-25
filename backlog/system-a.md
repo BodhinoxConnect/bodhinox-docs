@@ -356,3 +356,4 @@ One feature is one batch. Each part is its own pull request, behind a switch tha
 - Migration dates: backlog 20270402 to 20270409, waves 20270410 and later. If a later date is merged first, the other takes new dates.
 - Heavy commands of both go through `gate.cjs`. Test database ports: backlog 55433 and up, waves 55751 and up.
 - `contact-erasure.ts`: the waves chat's launch fix merges before A01 part 2.
+- Later the same day the waves moved to the chat "Plan all remaining waves (50–57 and 40–44)". Proposed merge order: launch fix, A01 tools, A01 delete, wave 50. After wave 50 is merged, every new API route needs an area in `src/lib/auth/route-areas.ts`.
