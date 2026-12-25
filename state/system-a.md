@@ -21,7 +21,7 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Confirm part 8 on Railway, then the code map, the final live check and the clean-up. The session working on this reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout (local file, never commit).
+Confirm part 8 on Railway, then look at the live store and finish the clean-up. (Code map rebuilt, parts 1-7 looked at live.) The session working on this reads docs/guides/P4-RELEASE-HANDOFF.md in the main checkout (local file, never commit).
 
 ## To put back in later parts
 
