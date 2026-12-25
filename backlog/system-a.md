@@ -10,7 +10,7 @@ Order: small features first (A01 to A10), then medium, then large.
 
 | Batch | What | Features | Status |
 |---|---|---|---|
-| A01 | Everyday chat tools | 10 small | Not started |
+| [A01](A01.md) | Everyday chat tools | 10 small | Designed, waits for go-ahead |
 | A02 | Writing and sending in a chat | 10 small | Not started |
 | A03 | Finding chats and working as a team | 10 small | Not started |
 | A04 | Automatic replies, closing and labels | 10 small | Not started |
