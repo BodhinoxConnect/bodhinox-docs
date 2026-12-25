@@ -18,6 +18,8 @@ DONE 25 December 2026: System B's redesign (branch `V1_UI_Change_P4`) is live in
 | 8. Online store, 18 migrations | LIVE b7e5b087 (pull request 282) 25 December 2026, migrate job, web and worker SUCCESS; released without a new database backup by the owner's decision; tag live-before-redesign-part-8-2026-12-25 |
 | Remaining items | LIVE 253c2e52 (pull request 284) 25 December 2026, web and worker SUCCESS in Railway; tag live-before-redesign-missed-items-2026-12-25. Settings > Shop, Campaigns > Add campaign, date buttons in five booking flows, size and colour change, translations. Looked at live: old store settings link, Add campaign menu, chat link with the workspace's own number. Not checked live: size and colour change (no published demo shop), date buttons |
 
+Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pull request 285, 4d2a23ed, documents only). Next for Bravo, Charlie and Delta: `docs/systems/SYNC.md` steps 1 to 6 on each laptop.
+
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
