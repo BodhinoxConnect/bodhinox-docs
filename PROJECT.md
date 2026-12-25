@@ -53,6 +53,8 @@ The owner paused all waves on 23 December 2026. Build nothing here until the own
 | [56](waves/wave-56/WAVE.md) | v3.4-c, v3.4-d |
 | [57](waves/wave-57/WAVE.md) | v3.4-e |
 
+**Backlog, planned 26 December 2026:** 385 features outside these waves, shared between System A and System B. See [backlog/README.md](backlog/README.md). Each batch waits for the owner's start.
+
 Android and iPhone apps are built on [System C](state/system-c.md).
 
 Finished waves: 1 to 39, 45 to 49 and Languages. Small fixes found on the way: [LATER-FIXES.md](LATER-FIXES.md).

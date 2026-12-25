@@ -24,7 +24,7 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-The redesign is finished; nothing is being built. The owner chooses the next work.
+The redesign is finished; nothing is being built. **Next, when the owner says start:** the small backlog features, batch A01 in [backlog/system-a.md](../backlog/system-a.md) (193 features in batches A01 to A51). System B has the other areas; split and rules: [backlog/README.md](../backlog/README.md).
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in. Release freeze 29 December 2026 to 1 January 2027.
 
