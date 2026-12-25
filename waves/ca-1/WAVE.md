@@ -22,6 +22,7 @@
 
 - 26 December 2026: the branch stays up to date with `main` and goes into `main` only when CA-1 is completely done.
 - 26 December 2026, owner: when the CA-1 code is finished, tested and pushed, open a new session, give it HANDOFF.md, and go on with the next waves without stopping. Merging into `main`, accounts, keys and spending still need the owner.
+- 26 December 2026, owner (night): go on step by step without asking for approvals. Read as: build, test, commit, push branches and start the next session. Not read as: merging into `main` (goes live), deleting old copies, accounts, keys or spending; those stay on the waiting list.
 
 ## Next step
 
