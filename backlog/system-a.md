@@ -14,7 +14,7 @@ Order: small features first (A01 to A10), then medium, then large.
 | [A02](A02.md) | Writing and sending in a chat | 10 small | Building |
 | [A03](A03.md) | Finding chats and working as a team | 10 small | Designed |
 | [A04](A04.md) | Automatic replies, closing and labels | 10 small | Designed |
-| [A05](A05.md) | Flows: starting them and new steps | 9 small | Designed |
+| [A05](A05.md) | Flows: starting them and new steps | 9 small | Building |
 | A06 | Flows: managing them, and entry links | 11 small | Not started |
 | A07 | Contacts: table, tags and files | 9 small | Not started |
 | A08 | Contacts: groups, sources and consent | 8 small | Not started |
