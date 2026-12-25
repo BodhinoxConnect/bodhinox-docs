@@ -8,9 +8,9 @@
 
 | Chat | Work | State |
 |---|---|---|
-| Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | Built and reviewed twice, [pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Tests on GitHub are running. They go live first |
-| Waves | Wave 50, branch `a/feat/custom-roles` | Database and access rules built. Role routes are being built |
-| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server side being built |
+| Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | Built and reviewed twice, [pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Railway result not confirmed yet |
+| Waves | Wave 50, branch `a/feat/custom-roles` | Database and access rules built. Role routes built. Review and screens in progress |
+| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server side built. Review and screens in progress |
 | Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
 
 The owner started the waves on 26 December 2026: "finish all these waves with out my permission please proceed". All 13 waves are planned; order, shared files and migration dates are in [BUILDING.md](../BUILDING.md). RCS (v2.3-h) stays on hold.

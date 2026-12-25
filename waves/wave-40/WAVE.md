@@ -1,12 +1,12 @@
 # Wave 40
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Building (server side done, screens left). Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-a](v2.3-a.md) | SMS foundation with India DLT details | L | Not started | - |
+| [v2.3-a](v2.3-a.md) | SMS foundation with India DLT details | L | Building | Branch `a/feat/sms-foundation`, not pushed |
 
 ## Plan
 
@@ -27,7 +27,7 @@
 
 26 December 2026, planning:
 
-- Recommended first provider: Exotel. The owner has not chosen yet.
+- First provider: Exotel (the recommended answer).
 - No provider we compared documents a signature on its reports, so we sign each report address ourselves.
 - Exotel's report format is UNVERIFIED until a real test account sends one.
 
@@ -35,4 +35,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. Owner: choose the provider and start the DLT registration. Then branch `a/feat/sms-foundation`.
+Build the settings screens and texts on branch `a/feat/sms-foundation`. Owner: Exotel account and DLT registration.
