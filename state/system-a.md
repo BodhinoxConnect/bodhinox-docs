@@ -21,8 +21,8 @@ The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-Nothing is open for the redesign. Translations are caught up, the live app and the store's admin screens were looked at in the Demo workspace. Not checked live: a published shop, the store editor and checkout (Demo has no shop), online payment, buyer sign-in. Ask the owner what comes next; release freeze 29 December 2026 to 1 January 2027.
+Three working items of System B were left out of main and wait for the owner's yes: Settings > Shop, date buttons in five ready-made flows, WhatsApp link and QR code maker in the New campaign menu. The store builder is complete in main; it opens only after a shop address is saved. Translations are caught up, the live app and the store's admin screens were looked at in the Demo workspace. Not checked live: a published shop, the store editor and checkout (Demo has no shop), online payment, buyer sign-in. Ask the owner what comes next; release freeze 29 December 2026 to 1 January 2027.
 
 ## Waiting for the owner
 
-Nothing. (25 December 2026: the owner keeps all 10 manual Railway backups and does not want the daily backup now.)
+Add the three left-out items? Save an unpublished test address in the Demo workspace to look at the live store builder? (25 December 2026: the owner keeps all 10 manual Railway backups and does not want the daily backup now.)
