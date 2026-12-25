@@ -4,7 +4,15 @@
 
 ## Now
 
-26 December 2026: all remaining waves are planned, and nothing is being built. The 13 wave pages (50, 51, 40 to 44, 52 to 57) and their 21 feature pages are checked against `main` at f44955fb. Order, what can run side by side, shared files and new migration dates: [BUILDING.md](../BUILDING.md). RCS (v2.3-h) is planned but on hold. The new waves are still paused by the owner since 23 December 2026.
+26 December 2026: two chats build on this laptop, one release at a time.
+
+| Chat | Work | State |
+|---|---|---|
+| Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | Being built. They go live first |
+| Waves | Wave 50, branch `a/feat/custom-roles` | Being built: database and access rules first |
+| Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
+
+The owner started the waves on 26 December 2026: "finish all these waves with out my permission please proceed". All 13 waves are planned; order, shared files and migration dates are in [BUILDING.md](../BUILDING.md). RCS (v2.3-h) stays on hold.
 
 ### Finished before: the redesign
 
@@ -28,16 +36,12 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-The redesign is finished; nothing is being built. The owner chooses what starts first:
-
-1. **The planned waves:** wave 50 ([v3.2-a](../waves/wave-50/v3.2-a.md)), with wave 40 beside it.
-2. **The backlog:** the small backlog features, batch A01 in [backlog/system-a.md](../backlog/system-a.md) (193 features in batches A01 to A51). System B has the other areas; split and rules: [backlog/README.md](../backlog/README.md).
+**Waves chat:** review and release the launch fixes, then finish wave 50 and start wave 40 beside it. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
 ## Waiting for the owner
 
-- When to start the paused waves (wave 50 first). The backlog is chosen and being built.
 - SMS provider and DLT registration (wave 40). Meta App Review for Messenger (wave 43) and for Instagram publishing (wave 54): both can start now.
-- The open questions in the feature pages. Each has a recommended answer.
+- The open questions in the feature pages. Until the owner says otherwise, the recommended answer is built.
 - A native speaker should read the new translations. (25 December 2026, later the same day: daily Railway backup is on, and only the 6 newest manual backups are kept. See RULES.md.)

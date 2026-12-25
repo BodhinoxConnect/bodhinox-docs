@@ -35,7 +35,7 @@ A WhatsApp, Instagram and website CRM for businesses: shared inbox, campaigns, a
 
 ## What is next
 
-The owner paused all waves on 23 December 2026. Build nothing here until the owner says go. Then, in this order:
+The owner started these waves on 26 December 2026. System A builds them in this order:
 
 | Wave | Features |
 |---|---|

@@ -1,6 +1,6 @@
 # Wave 50
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Being built, branch `a/feat/custom-roles`. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. After the owner says go: branch `a/feat/custom-roles` from a fresh `origin/main`, then write `route-areas.ts` and its inventory test.
+Started by the owner on 26 December 2026. Now: database and access rules (pieces A and B), starting with `route-areas.ts` and its inventory test.
