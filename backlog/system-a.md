@@ -366,3 +366,4 @@ Everything marked "owner decides first" above, and:
 |---|---|---|---|
 | 236 | A03 | WhatsApp messages to staff about a new assignment | Costs per message and needs an approved template |
 | 202 | A03 | Invites sent by the app to a phone number | Costs per message and needs an approved template or an SMS company |
+| 249 | A04 | Turn on `message_edit` for Instagram in the Meta app settings | Only the owner can change the Meta app; without it Instagram edits do not arrive |
