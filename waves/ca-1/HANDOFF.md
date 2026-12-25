@@ -15,7 +15,7 @@ This repo is public. Prices, legal notes and the owner's open business questions
 | Branch | Folder | State |
 |---|---|---|
 | `main` | `C:\Dev\bodhinox_chat` | f44955fb, same as GitHub, clean |
-| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | All five CA-1 features. Merge with `main` is commit 6341af64: 0 commits behind `main`. **Pushed only up to 85ddf01b.** The merge is pushed when the last tests pass |
+| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | All five CA-1 features. Merge with `main` is commit 6341af64: 0 commits behind `main`. Screen fixes for ca1-e are in the folder, not committed. **Pushed only up to 85ddf01b.** The merge is pushed when the last tests pass |
 | `d/feat/voice-bakeoff-tools` | `C:\Dev\bodhinox_voice_bakeoff` | CA-0 test tools, 18f38c43. Only on System D. Tests not checked |
 | `d/fix/dev-reload-loop` | none | 70903f9b, pushed, no pull request, tests not checked |
 | `fix/recording-play-audit` | none | Pull request 269, open. Waits for the owner |
@@ -32,7 +32,7 @@ This repo is public. Prices, legal notes and the owner's open business questions
 | Database tests | Running when this was written |
 | Browser tests (Playwright) | Not run |
 | Screens looked at in a real browser | Not checked |
-| Code compared with the CA-1 designs | Not checked |
+| Code compared with the CA-1 designs | ca1-d and ca1-e done; ca1-a, ca1-b and ca1-c running. Findings: `2026-12-26-ca1-audit-findings.md` in the private folder |
 | Security review of the internal API, tokens and migrations | Not done |
 | A real phone call | Not done: no line yet |
 
@@ -54,6 +54,8 @@ This repo is public. Prices, legal notes and the owner's open business questions
 ---
 
 ## Part 2: What the new session does first
+
+**26 December: the first session is still building CA-1 in this folder.** Start a new one on it only when the owner says the first has stopped.
 
 1. Read the rules (`git show origin/main:docs/systems/RULES.md`), then `state/system-d.md`, then this page.
 2. Run `git fetch origin`. Check whether the merge is on GitHub: `git merge-base --is-ancestor 6341af64 origin/d/feat/ai-calling-agent-ca1` gives exit code 0 when it is.

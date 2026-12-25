@@ -18,7 +18,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Finish the database and browser tests and push the merge. Then follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
+Commit the ca1-e fixes when their tests pass; build the ca1-d follow-ups; read the ca1-a, ca1-b and ca1-c comparisons and fix; database and browser tests; push; tell the owner. Then follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
 
 ## Waiting for the owner
 

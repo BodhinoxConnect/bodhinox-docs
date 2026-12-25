@@ -20,7 +20,7 @@ Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merge
 
 ## Left
 
-Database and browser tests, compare the code with Design, review, and prove "Done when".
+Compared with Design on 26 December 2026: 14 of 19 topics complete. Small screen fixes are made but not committed. Then browser tests, review, and "Done when".
 
 ## Decisions
 

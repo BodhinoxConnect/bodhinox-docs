@@ -20,7 +20,7 @@ Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merge
 
 ## Left
 
-Database and browser tests, compare the code with Design, review, and prove "Done when".
+Comparison with Design is running. Then database and browser tests, review, and "Done when".
 
 ## Decisions
 
