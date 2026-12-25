@@ -26,7 +26,7 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 ## Next step
 
-**Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md).
+**Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
 The redesign is finished; nothing is being built. The owner chooses what starts first:
 
@@ -37,7 +37,7 @@ The store builder is complete in main; it opens only after a shop address is sav
 
 ## Waiting for the owner
 
-- Go or no-go for building, and which comes first: wave 50 or backlog batch A01.
+- When to start the paused waves (wave 50 first). The backlog is chosen and being built.
 - SMS provider and DLT registration (wave 40). Meta App Review for Messenger (wave 43) and for Instagram publishing (wave 54): both can start now.
 - The open questions in the feature pages. Each has a recommended answer.
 - A native speaker should read the new translations. (25 December 2026, later the same day: daily Railway backup is on, and only the 6 newest manual backups are kept. See RULES.md.)

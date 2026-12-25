@@ -18,7 +18,7 @@ Small = a few days of one person's work, medium = 1 to 2 weeks, large = several 
 
 ## Before a batch starts
 
-1. The owner starts each batch by name, for example "start B01". Until then nothing is built.
+1. The owner starts each batch by name, for example "start B01". Until then nothing is built. **System A:** all batches A01 to A51 are started (owner, 26 December 2026), one after the other; see [system-a.md](system-a.md).
 2. **Check first.** This list comes from documents and code searches, not from the running app. Look up each feature in the code on a fresh `origin/main`. Take off what exists already.
 3. Show the owner the exact list and design of the batch. Then build.
 4. Make a page `backlog/<batch>.md` with goal, design, done with proof, left, decisions and next step, like a wave feature page.

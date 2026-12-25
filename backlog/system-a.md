@@ -2,7 +2,7 @@
 
 **Areas:** inbox and team, contacts, chatbots and flows, AI, channels and calling
 
-**Status:** planned on 26 December 2026. Nothing is started. Read [README.md](README.md) first: it holds the split, the order and the rules.
+**Status:** building since 26 December 2026. The owner, 26 December 2026: "once these 10 is done then continue with all other features that is system A plan proceed to build". So after A01 go on with A02, A03 and so on, in order, without a new start word for each batch. Still check each batch in the code first and make its page. Leave out what is marked "owner decides first" or waits for a paused wave, and list it for the owner. Merging was not mentioned. Read [README.md](README.md) first: it holds the split, the order and the rules.
 
 Order: small features first (A01 to A10), then medium, then large.
 
