@@ -10,7 +10,7 @@
 |---|---|---|
 | Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | LIVE 26 December 2026: web and worker SUCCESS on Railway. [Pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Left: the Facebook Page check on a test Page with two people (docs/deployment/railway.md) |
 | Waves | Wave 50, branch `a/feat/custom-roles` | Database and access rules built. Server and screens built, draft [pull request 298](https://github.com/BodhinoxConnect/bodhinox_chat/pull/298). Review findings are being fixed |
-| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server, screens and translations built, draft [pull request 299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299). Screen fixes done and main merged in (c23f67d5b). Server improvements from the second review in progress |
+| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server, screens and translations built, draft [pull request 299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299). Screen and server fixes done, main merged in (21c246798). Recheck and full GitHub tests running |
 | Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
 
 The owner started the waves on 26 December 2026: "finish all these waves with out my permission please proceed". All 13 waves are planned; order, shared files and migration dates are in [BUILDING.md](../BUILDING.md). RCS (v2.3-h) stays on hold.
