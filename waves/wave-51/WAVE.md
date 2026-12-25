@@ -1,12 +1,12 @@
 # Wave 51
 
-**Status:** v3.2-e in progress, v3.2-b starts when wave 50's review fixes are done. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Both features in progress since 26 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.2-b](v3.2-b.md) | Team leads, billing admin, and the roles screen | M | Not started | - |
+| [v3.2-b](v3.2-b.md) | Team leads, billing admin, and the roles screen | M | In progress | - |
 | [v3.2-e](v3.2-e.md) | Public API additions | M | In progress | - |
 
 ## Plan
