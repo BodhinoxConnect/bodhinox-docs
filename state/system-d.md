@@ -8,7 +8,7 @@
 
 | Branch | What it is | State |
 |---|---|---|
-| `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | To finish. Merged with `main` in 6341af64, 0 commits behind; pushed only up to 85ddf01b. Unit, type, lint, build and voice service checks passed. Database tests running, browser tests not checked |
+| `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | To finish. Merged with `main` in 6341af64, 0 commits behind; screens finished in 62010c48; pushed only up to 85ddf01b. All five features compared with their designs; follow-ups for ca1-a to ca1-d are being built. Database tests running, browser tests not checked |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
 | `d/fix/dev-reload-loop` | Stops the endless page reload in local development | To finish. Pushed, 70903f9b. No pull request yet. Tests not checked |
 | `fix/recording-play-audit` | Logs every play of a call recording | Pull request 269 is open. No conflicts with `main` |
@@ -18,7 +18,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Commit the ca1-e fixes when their tests pass; build the ca1-d follow-ups; read the ca1-a, ca1-b and ca1-c comparisons and fix; database and browser tests; push; tell the owner. Then follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
+Finish the ca1-a to ca1-d follow-ups; second review; database and browser tests; push; tell the owner. Then follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
 
 ## Waiting for the owner
 

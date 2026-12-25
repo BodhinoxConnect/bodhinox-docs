@@ -16,11 +16,11 @@ Screens
 
 ## Done, with proof
 
-Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merged with `main` f44955fb in 6341af64, not pushed yet. On the merge: unit tests (22,895), type check, lint, build and voice service tests (586) passed. Database tests running. Browser tests: not checked.
+Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merged with `main` f44955fb in 6341af64, not pushed yet. Screen fixes finished in 62010c48 (1,103 affected tests and lint passed). On the merge: unit tests (22,895), type check, lint, build and voice service tests (586) passed. Database tests running. Browser tests: not checked.
 
 ## Left
 
-Compared with Design on 26 December 2026: 14 of 19 topics complete. Small screen fixes are made but not committed. Then browser tests, review, and "Done when".
+Compared with Design on 26 December 2026: 14 of 19 topics complete. The small screen fixes are committed. Left: browser tests, review, and "Done when".
 
 ## Decisions
 
