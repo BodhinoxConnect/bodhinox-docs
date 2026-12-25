@@ -8,9 +8,9 @@
 
 | Chat | Work | State |
 |---|---|---|
-| Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | Built and reviewed twice, [pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Railway result not confirmed yet |
-| Waves | Wave 50, branch `a/feat/custom-roles` | Database and access rules built. Role routes built. Review and screens in progress |
-| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server side built. Review and screens in progress |
+| Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | LIVE 26 December 2026: web and worker SUCCESS on Railway. [Pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Left: the Facebook Page check on a test Page with two people (docs/deployment/railway.md) |
+| Waves | Wave 50, branch `a/feat/custom-roles` | Database and access rules built. Server and screens built, draft [pull request 298](https://github.com/BodhinoxConnect/bodhinox_chat/pull/298). Review findings are being fixed |
+| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server and screens built. Review findings and translations in progress |
 | Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
 
 The owner started the waves on 26 December 2026: "finish all these waves with out my permission please proceed". All 13 waves are planned; order, shared files and migration dates are in [BUILDING.md](../BUILDING.md). RCS (v2.3-h) stays on hold.
@@ -37,7 +37,7 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-**Waves chat:** review and release the launch fixes, then finish wave 50 and start wave 40 beside it. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
+**Waves chat:** finish and release wave 50, with wave 40 beside it. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
