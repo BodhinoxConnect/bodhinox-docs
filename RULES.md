@@ -37,12 +37,13 @@ Never use Fable. Sonnet (tester) runs at medium only, never for bug finding or r
 
 ## Code and release
 
-1. Start from a fresh `origin/main`: one branch and one pull request per change. Never push to `main`, never force-push.
+1. Follow [team-workflow.md](https://github.com/BodhinoxConnect/bodhinox_chat/blob/main/docs/team-workflow.md) in the code repo, on every system. Start from a fresh `origin/main`: one branch and one pull request per change. Never push to `main`, never force-push. After the merge, delete the worktree and its branch: `bodhinox_chat_worktrees` is empty when nothing is being built (owner, 25 December 2026).
 2. Look at open pull requests for the same files first.
 3. Every new feature is behind a switch that is off.
 4. Merge only when all checks are green, the review is clean, a database backup exists and a `live-before-...` tag is pushed. Then confirm on Railway that web and worker both run it.
 5. Merging without asking is allowed only where the owner said so for that work. On Systems C and D the owner approves each merge.
-6. Ask first for keys, Railway, Meta or Razorpay settings, spending money, and deleting data.
+6. Database backups (owner, 25 December 2026): Railway makes one every day and deletes it after 6 days. Before each wave or other release goes live, also take a manual one named `before-<wave or change>-<date>` and see it in the list. Then keep only the 6 newest manual backups: the owner approves deleting the oldest. Never delete one before the new one is in the list. A new branch alone needs no backup.
+7. Ask first for keys, Railway, Meta or Razorpay settings, spending money, and deleting data.
 
 ## This repo
 

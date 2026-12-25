@@ -28,4 +28,4 @@ The store builder is complete in main; it opens only after a shop address is sav
 
 ## Waiting for the owner
 
-A native speaker should read the new translations. (25 December 2026: the owner keeps all 10 manual Railway backups and does not want the daily backup now.)
+A native speaker should read the new translations. (25 December 2026, later the same day: daily Railway backup is on, and only the 6 newest manual backups are kept. See RULES.md.)
