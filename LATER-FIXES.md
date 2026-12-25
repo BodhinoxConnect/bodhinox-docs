@@ -11,3 +11,5 @@ Small things found while building. None is urgent. Remove a line when its pull r
 | Wave 45 | `e2e/tasks.spec.ts` (deal open tasks count) failed once and passed on retry |
 | Wave 47 | Before `CAMPAIGN_MEDIA_PER_PERSON_ENABLED`: "Retry failed" above 1,000 people that ends on a hold leaves the campaign in sending; Resume clears it |
 | Wave 47 | After an hour of throttling, pending people wait for Resume; a quiet-hours corner can give a second completion notice |
+| Planning, 26 December 2026 | Instagram through a Facebook Page and Ads leads on the same Page: disconnecting one removes our app from the whole Page, so the other can stop receiving. Fixed by piece A of [v2.3-f](waves/wave-43/v2.3-f.md), which can be built early. Read in the code, not tried live |
+| Planning, 26 December 2026 | Whole-word DM keywords ignore Hindi vowel signs: "दाम" also matches "दामी" (`containsWord` in `src/lib/flows/triggers.ts`). Read in the code, not tried live |

@@ -4,6 +4,10 @@
 
 ## Now
 
+26 December 2026: all remaining waves are planned, and nothing is being built. The 13 wave pages (50, 51, 40 to 44, 52 to 57) and their 21 feature pages are checked against `main` at f44955fb. Order, what can run side by side, shared files and new migration dates: [BUILDING.md](../BUILDING.md). RCS (v2.3-h) is planned but on hold. The new waves are still paused by the owner since 23 December 2026.
+
+### Finished before: the redesign
+
 DONE 25 December 2026: System B's redesign (branch `V1_UI_Change_P4`) is live in eight parts, one pull request each. The owner said go on 24 December 2026. Screens with sample data stay hidden.
 
 | Part | Status |
@@ -20,14 +24,18 @@ DONE 25 December 2026: System B's redesign (branch `V1_UI_Change_P4`) is live in
 
 Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pull request 285, 4d2a23ed, documents only). Daily sync steps for work in progress: `docs/systems/SYNC.md`, "In the middle of work" (pull request 286, f44955fb). Next for Bravo, Charlie and Delta: `docs/systems/SYNC.md` steps 1 to 6 on each laptop.
 
-The new waves (50 onwards) are still paused by the owner since 23 December 2026.
-
 ## Next step
 
-The redesign is finished; nothing is being built. **Next, when the owner says start:** the small backlog features, batch A01 in [backlog/system-a.md](../backlog/system-a.md) (193 features in batches A01 to A51). System B has the other areas; split and rules: [backlog/README.md](../backlog/README.md).
+The redesign is finished; nothing is being built. The owner chooses what starts first:
 
-The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in. Release freeze 29 December 2026 to 1 January 2027.
+1. **The planned waves:** wave 50 ([v3.2-a](../waves/wave-50/v3.2-a.md)), with wave 40 beside it.
+2. **The backlog:** the small backlog features, batch A01 in [backlog/system-a.md](../backlog/system-a.md) (193 features in batches A01 to A51). System B has the other areas; split and rules: [backlog/README.md](../backlog/README.md).
+
+The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
 ## Waiting for the owner
 
-A native speaker should read the new translations. (25 December 2026, later the same day: daily Railway backup is on, and only the 6 newest manual backups are kept. See RULES.md.)
+- Go or no-go for building, and which comes first: wave 50 or backlog batch A01.
+- SMS provider and DLT registration (wave 40). Meta App Review for Messenger (wave 43) and for Instagram publishing (wave 54): both can start now.
+- The open questions in the feature pages. Each has a recommended answer.
+- A native speaker should read the new translations. (25 December 2026, later the same day: daily Railway backup is on, and only the 6 newest manual backups are kept. See RULES.md.)
