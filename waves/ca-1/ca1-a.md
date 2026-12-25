@@ -1,6 +1,6 @@
 # ca1-a: Voice data base
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-1](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-1](WAVE.md) | **Size:** L | **Status:** Code written, not tested on latest `main`
 
 ## Goal
 
@@ -16,11 +16,11 @@ Voice data base
 
 ## Done, with proof
 
-Nothing yet.
+Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Tests on this commit: not checked.
 
 ## Left
 
-Everything in Design.
+Merge `main` into the branch, compare the code with Design, run all checks, review, and prove "Done when".
 
 ## Decisions
 
@@ -28,4 +28,4 @@ None yet.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Bring `main` into `d/feat/ai-calling-agent-ca1` and fix the conflicts.

@@ -27,7 +27,7 @@ If Hindi fails G1 to G5, stop and rethink. If only G7 fails, the pilot uses the 
 |---|---|---|---|
 | [ca0-a](ca0-a.md) | Accounts and one test line | S | Not started |
 | [ca0-b](ca0-b.md) | Test audio | M | Not started |
-| [ca0-c](ca0-c.md) | Test harness in `services/voice/bakeoff/` | M | Not started |
+| [ca0-c](ca0-c.md) | Test harness in `services/voice/bakeoff/` | M | Code written, not checked |
 | [ca0-d](ca0-d.md) | Three small live agents on the test line with one fixed script (clinic lead) | M | Not started |
 | [ca0-e](ca0-e.md) | Report and decision | S | Not started |
 

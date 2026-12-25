@@ -1,6 +1,6 @@
 # ca0-c: Test harness in `services/voice/bakeoff/`
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-0](WAVE.md) | **Size:** M | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-0](WAVE.md) | **Size:** M | **Status:** Code written, not checked
 
 ## Goal
 
@@ -15,11 +15,11 @@ Test harness in `services/voice/bakeoff/`
 
 ## Done, with proof
 
-Nothing yet.
+Code saved on `d/feat/voice-bakeoff-tools`, only on System D. Tests: not checked.
 
 ## Left
 
-Everything in Design.
+Compare the code with Design and run its tests. The owner decides whether it goes on GitHub.
 
 ## Decisions
 

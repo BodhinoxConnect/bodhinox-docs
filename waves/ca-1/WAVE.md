@@ -12,11 +12,11 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca1-a](ca1-a.md) | Voice data base | L | Not started |
-| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Not started |
-| [ca1-c](ca1-c.md) | Voice service | L | Not started |
-| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Not started |
-| [ca1-e](ca1-e.md) | Screens | M | Not started |
+| [ca1-a](ca1-a.md) | Voice data base | L | Code written, not tested on latest `main` |
+| [ca1-b](ca1-b.md) | Internal voice API and service sign-in | L | Code written, not tested on latest `main` |
+| [ca1-c](ca1-c.md) | Voice service | L | Code written, not tested on latest `main` |
+| [ca1-d](ca1-d.md) | Line wiring and status intake | M | Code written, not tested on latest `main` |
+| [ca1-e](ca1-e.md) | Screens | M | Code written, not tested on latest `main` |
 
 ## Decisions
 
