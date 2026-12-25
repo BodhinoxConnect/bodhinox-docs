@@ -16,12 +16,13 @@ DONE 25 December 2026: System B's redesign (branch `V1_UI_Change_P4`) is live in
 | 6. Settings and Khaga AI | LIVE 0b1c5acf (pull request 281) 25 December 2026, web and worker SUCCESS in Railway; tag live-before-redesign-part-6-2026-12-25 |
 | 7. Analytics | LIVE fc3f4ee8 (pull request 280) 25 December 2026, web and worker SUCCESS in Railway; tag live-before-redesign-part-7-2026-12-25 |
 | 8. Online store, 18 migrations | LIVE b7e5b087 (pull request 282) 25 December 2026, migrate job, web and worker SUCCESS; released without a new database backup by the owner's decision; tag live-before-redesign-part-8-2026-12-25 |
+| Remaining items | LIVE 253c2e52 (pull request 284) 25 December 2026, web and worker SUCCESS in Railway; tag live-before-redesign-missed-items-2026-12-25. Settings > Shop, Campaigns > Add campaign, date buttons in five booking flows, size and colour change, translations. Looked at live: old store settings link, Add campaign menu, chat link with the workspace's own number. Not checked live: size and colour change (no published demo shop), date buttons |
 
 The new waves (50 onwards) are still paused by the owner since 23 December 2026.
 
 ## Next step
 
-IN PROGRESS 25 December 2026: the remaining redesign items, approved by the owner that day ("Go ahead with all five"). Branch `feat/redesign-missed-items`, from main b7e5b087. In it: Settings > Shop (old links still work), date buttons that save the real date in five ready-made booking flows, chat link and QR code in Campaigns > Add campaign (the workspace's own number), a size that does not go with the chosen colour can be tapped and the colour changes, translations and clearer wording. Sample screens stay hidden. Checked on this computer: all unit tests, type check, 21 related browser tests, screens looked at on desktop and phone. Production build passes. Pull request 284 is MERGED as 253c2e52, all checks green, tag live-before-redesign-missed-items-2026-12-25 at b7e5b087. Database tests passed on this computer (5,462 passed, 11 skipped). Left: confirm web and worker SUCCESS on Railway, look at it live.
+The redesign is finished; nothing is being built. The owner chooses the next work.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in. Release freeze 29 December 2026 to 1 January 2027.
 
