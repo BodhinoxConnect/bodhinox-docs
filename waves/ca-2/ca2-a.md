@@ -15,11 +15,11 @@ Captured fields and approval
 
 ## Done, with proof
 
-Nothing yet.
+Server part: commit 560cdfc4, not pushed yet. Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
 
 ## Left
 
-Everything in Design.
+Screens, second review, full tests, push. Then 100 CA-0 test calls for "Done when".
 
 ## Decisions
 

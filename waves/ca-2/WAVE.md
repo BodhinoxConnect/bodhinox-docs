@@ -12,7 +12,7 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca2-a](ca2-a.md) | Captured fields and approval | L | Being built, server part first |
+| [ca2-a](ca2-a.md) | Captured fields and approval | L | Server part built (560cdfc4), screens and second review running |
 | [ca2-b](ca2-b.md) | In-call actions | L | Not started |
 | [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Not started |
 | [ca2-d](ca2-d.md) | Language packs and words | M | Not started |

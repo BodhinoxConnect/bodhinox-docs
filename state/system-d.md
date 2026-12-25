@@ -9,7 +9,7 @@
 | Branch | What it is | State |
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 2fb310af, 0 commits behind `main`. No pull request yet. A real call: not checked |
-| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a being built since 26 December, in `C:\Dev\bodhinox_voice_ca2`, on top of the CA-1 branch. Not pushed yet |
+| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a: server part done and committed (560cdfc4), screens and second review running, in `C:\Dev\bodhinox_voice_ca2`, on top of the CA-1 branch. Not pushed yet |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
 | `d/fix/dev-reload-loop` | Stops the endless page reload in local development | To finish. Pushed, 70903f9b. No pull request yet. Tests not checked |
 | `fix/recording-play-audit` | Logs every play of a call recording | Pull request 269 is open. No conflicts with `main` |
