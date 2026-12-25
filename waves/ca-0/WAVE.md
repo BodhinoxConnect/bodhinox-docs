@@ -1,6 +1,6 @@
 # CA-0: Bake-off (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** prove on real Indian phone calls that the voice, the speed and the accuracy are good enough, and choose the parts, before heavy building.
 

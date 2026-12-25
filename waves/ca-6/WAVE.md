@@ -1,6 +1,6 @@
 # CA-6: WhatsApp calls by AI, and live hand-off (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** the AI also answers WhatsApp calls, and any AI call can be handed to a person while it is live.
 

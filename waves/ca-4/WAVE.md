@@ -1,6 +1,6 @@
 # CA-4: Campaigns (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** a business calls a list with AI, at a safe pace, inside calling hours, with retries and clear results.
 

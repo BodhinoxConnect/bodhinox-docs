@@ -1,6 +1,6 @@
 # CA-1: Call core (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** an AI agent answers a real phone call on Bodhinox's own number, and the call shows in the app with recording and transcript.
 

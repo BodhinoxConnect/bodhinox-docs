@@ -8,7 +8,7 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| v2.2-b | iPhone app in the App Store | L | Moved to System D | see [System D](../../state/system-d.md) |
+| v2.2-b | iPhone app in the App Store | L | Moved to System C | see [System C](../../state/system-c.md) |
 | v2.2-h | Bookings made in Calendly and Zoho Bookings | M | Done | [#262](https://github.com/BodhinoxConnect/bodhinox_chat/pull/262) `de8c9ed8` |
 
 ## What was built

@@ -1,6 +1,6 @@
 # CA-2: CRM brain (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** what the caller says becomes correct CRM data with proof, and the agent can act during the call.
 

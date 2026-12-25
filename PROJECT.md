@@ -31,7 +31,7 @@ A WhatsApp, Instagram and website CRM for businesses: shared inbox, campaigns, a
 | [Instagram pack](versions/instagram-pack.md) | Instagram pack | Finished | 6 |
 | [Languages](versions/languages.md) | Languages | Finished | 1 |
 | [Fixes](versions/fixes.md) | Fixes and leftovers (waves 29 to 35.1) | Finished | 20 |
-| [AI Calling Agent](versions/ai-calling-agent.md) | Phone calls by AI | On System C | - |
+| [AI Calling Agent](versions/ai-calling-agent.md) | Phone calls by AI | On System D | - |
 
 ## What is next
 
@@ -53,7 +53,7 @@ The owner paused all waves on 23 December 2026. Build nothing here until the own
 | [56](waves/wave-56/WAVE.md) | v3.4-c, v3.4-d |
 | [57](waves/wave-57/WAVE.md) | v3.4-e |
 
-Android and iPhone apps are built on [System D](state/system-d.md).
+Android and iPhone apps are built on [System C](state/system-c.md).
 
 Finished waves: 1 to 39, 45 to 49 and Languages. Small fixes found on the way: [LATER-FIXES.md](LATER-FIXES.md).
 

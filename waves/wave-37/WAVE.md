@@ -8,7 +8,7 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| v2.2-a | Android app in the Play Store | M | Moved to System D | see [System D](../../state/system-d.md) |
+| v2.2-a | Android app in the Play Store | M | Moved to System C | see [System C](../../state/system-c.md) |
 | v2.2-c | Flow builder canvas on a phone | M | Done | [#261](https://github.com/BodhinoxConnect/bodhinox_chat/pull/261) `2efea55b` |
 | v2.2-e | Customer tickets, part 2: list, custom fields, due alerts, reports | M | Done | [#261](https://github.com/BodhinoxConnect/bodhinox_chat/pull/261) `2efea55b` |
 

@@ -1,6 +1,6 @@
 # CA-7: Quality and scale (AI Calling Agent)
 
-**Status:** On System C. System C keeps this page current.
+**Status:** On System D. System D keeps this page current.
 
 **Goal:** every call is scored, agents are tested before they go live, the service survives a provider failure, and more languages open.
 
