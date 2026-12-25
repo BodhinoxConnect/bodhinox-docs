@@ -18,9 +18,11 @@ Screens
 
 Code written and pushed on `d/feat/ai-calling-agent-ca1`, commit 85ddf01b. Merged with `main` f44955fb in 6341af64, not pushed yet. Screen fixes finished in 62010c48 (1,103 affected tests and lint passed). On the merge: unit tests (22,895), type check, lint, build and voice service tests (586) passed. Database tests running. Browser tests: not checked.
 
+Follow-ups from the design comparison built and reviewed by a second worker on 26 December 2026, commits 333cde5a and 4775c007; main d0058e65 merged in 0b98db91. Passed on the final code: unit tests (22,941), type check, lint, voice, privacy and tenancy database tests, voice service checks in Linux (604 tests). All AI calling browser tests passed (two on the second try). Full database run (5,817 passed) was made just before the follow-ups. Not pushed yet.
+
 ## Left
 
-Compared with Design on 26 December 2026: 14 of 19 topics complete. The small screen fixes are committed. Left: browser tests, review, and "Done when".
+Compared with Design on 26 December 2026: built. The small screen fixes are committed. Left: the owner's test calls in Telugu and Hindi, and "Done when".
 
 ## Decisions
 
