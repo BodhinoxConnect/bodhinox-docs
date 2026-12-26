@@ -1,6 +1,6 @@
 # ca3-f: Pilot kit
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** S | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** S | **Status:** In progress
 
 ## Goal
 
@@ -16,12 +16,13 @@ Nothing yet.
 
 ## Left
 
-Everything in Design.
+Jobs on `d/feat/ai-calling-agent-ca3-f` (this laptop only, starts from ca3-d): 12 database (in progress); 13 weekly sheet; 14 console tab Pilot; 15 runbook, languages, documents.
 
 ## Decisions
 
-None yet.
+- The sheet holds codes and counts only, no words and no numbers.
+- Fewer than 20 calls or details: the dashboard says "too few", never green.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Finish job 12, then 13 and 14.
