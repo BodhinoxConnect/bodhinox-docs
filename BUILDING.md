@@ -9,6 +9,7 @@
 3. One pull request per wave. Full test suites run on GitHub, not on the laptop.
 4. Review by a second worker: builder for normal parts, guardian for architecture, migrations, sign-in, payments, double sends and customer data. Fix, then recheck only the fixes.
 5. Release: database backup, tag `live-before-wave-N-<date>`, merge, confirm web and worker on Railway.
+   Since 26 December 2026 the owner does the merges ("do NOT merge anything into main"): open the pull request, keep it ready, write the order on the state page.
 
 ## Rules for every feature
 
