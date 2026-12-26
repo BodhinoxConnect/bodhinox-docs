@@ -16,7 +16,7 @@
 | [ca2-b](ca2-b.md) | In-call actions | L | Code done, tested and pushed (39ce223a9). Real calls not checked |
 | [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Code done, tested and pushed (12996bc57). Real model not checked |
 | [ca2-d](ca2-d.md) | Language packs and words | M | Built, last review |
-| [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | First part being built |
+| [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | Built, second reviews |
 
 ## Decisions
 

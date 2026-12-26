@@ -14,13 +14,14 @@ Surfaces and housekeeping
 
 ## Done, with proof
 
+- Screens, texts in 17 languages and docs (d6d865e49, 9136bbf80, 4a98e9e52, b31d9097c, 37b329cff). 676 related unit tests and the typecheck pass.
 - End of a call: events, CRM job, staff alert (32877065f), and their removal with the customer or the call (e54d37d31). 313 database tests in 16 files, 140 unit tests and the typecheck pass.
 - Version check of the three lists and the contact filter of the approve list (a163cb3f3). 128 database tests in five files, 67 route tests and the typecheck pass.
 - Webhook events and samples (fd1f0f4a1), AI calls in the outside-CRM log (e73a3782e), calls of one chat and the 30-day statistics (8e98570f2), contact timeline (676fef4aa). 140 database tests in nine files, 2,771 related unit tests and the typecheck pass.
 
 ## Left
 
-Second review of the server part (running). Screens, texts and docs (being built). The webhook settings screen must hide the three voice events while voice is off. Then a second review, full tests, push.
+Second reviews of the server part and of the screens (running). Then full tests, browser tests, push. Not checked: a real call, native readers of the new texts.
 
 ## Decisions
 
@@ -33,4 +34,4 @@ Second review of the server part (running). Screens, texts and docs (being built
 
 ## Next step
 
-Finish the end of a call and the version check, then the screens.
+Close the second reviews, then the full tests.
