@@ -2,6 +2,8 @@
 
 **Areas:** inbox and team, contacts, chatbots and flows, AI, channels and calling
 
+**Newest rule, the owner, 26 December 2026 about 09:10: do NOT merge anything into `main`.** Work on the branch of each task, open the pull request, keep every branch up to date with `main` and ready to merge; "I will merge them all into main at once after I am back." Do not stop to wait for a review by the owner; own tests and automated reviews stay. This replaces "Yes, merge when green".
+
 **Status:** building since 26 December 2026. The owner, 26 December 2026: "once these 10 is done then continue with all other features that is system A plan proceed to build". So after A01 go on with A02, A03 and so on, in order, without a new start word for each batch. Still check each batch in the code first and make its page. Leave out what is marked "owner decides first" or waits for a paused wave, and list it for the owner. Merging: the owner, 26 December 2026: "Yes, merge when green". This covers every System A backlog batch (A01 to A51) without asking, once its checks are green, its review is clean, and a database backup and a `live-before-...` tag exist. Not during the freeze, 29 December 2026 to 1 January 2027. Later the same day, going to sleep: "once the System A 10 is completed proceed with all the task which is assigned in the System A ... proceed with out any approvals". So do not stop for questions: take the recommended choice, write it on the batch page, and go on. Items that cost money, need keys or an outside company, or are marked "owner decides first" are skipped and listed, not decided. Read [README.md](README.md) first: it holds the split, the order and the rules.
 
 Order: small features first (A01 to A10), then medium, then large.
