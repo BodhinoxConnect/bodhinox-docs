@@ -16,6 +16,8 @@ Line onboarding
 ## Done, with proof
 
 - Design checked against the ca3-a code (649358b1e), 26 December 2026. Kept on System D's laptop.
+- Job 1, database: 9bbc49d0b (this laptop only). 24 of 24 new database tests, tenant isolation 46 of 46, wallet 35 of 35, 486 other calling database tests, 1,902 unit tests and the typecheck pass, also with a database owner without special rights. Second review by reading before the test run, remarks worked in. Full tests still to come.
+- The switch `VOICE_LINES_ENABLED`: 9db6c63bc (this laptop only).
 
 ## Left
 
@@ -31,4 +33,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Job 1, the database. No provider account exists yet, so all tests use a stand-in.
+Jobs 2, 5 and 7 are being built side by side. No provider account exists yet, so all tests use a stand-in.

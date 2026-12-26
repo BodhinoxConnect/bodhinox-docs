@@ -12,7 +12,7 @@
 | `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | Code of all five features done, tested and pushed: 9dc3a57b7. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. Merge after CA-1. Pull request waits for the GitHub sign-in. Real calls: not checked |
 | `d/feat/ai-calling-agent-ca2-d`, `-ca2-e` | Work branches of CA-2, on this laptop only | Done. All their commits are in the CA-2 branch |
 | `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | Code done, tested and pushed: 649358b1e. It contains CA-2 9dc3a57b7 and `main` 8da85562c. Merge after CA-2. Pull request waits for the GitHub sign-in. Real payments and real calls: not checked |
-| `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | On this laptop only. Database part written and reviewed; its tests are running |
+| `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | On this laptop only. Database part done (9bbc49d0b). Provider link, fallback and customer routes are being built, two of them on the work branches `-ca3-b-j2` and `-ca3-b-j7` |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -28,7 +28,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-ca3-b, line onboarding, on its own branch: test and commit the database part, then its other nine jobs ([ca3-b](../waves/ca-3/ca3-b.md)). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+ca3-b, line onboarding, on its own branch: finish jobs 2, 5 and 7, then the other six ([ca3-b](../waves/ca-3/ca3-b.md)). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 

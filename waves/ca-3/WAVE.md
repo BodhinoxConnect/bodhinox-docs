@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-ca3-b, line onboarding: its database part is being tested.
+ca3-b, line onboarding: the database part is done; jobs 2, 5 and 7 are being built.
