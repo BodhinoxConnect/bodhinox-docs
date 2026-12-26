@@ -1,6 +1,6 @@
 # ca2-d: Language packs and words
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Designed against the code, voice service part being built
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Code done, tested and pushed (dbea5a452). Real sound, real model and native readers not checked
 
 ## Goal
 
@@ -19,11 +19,11 @@ Language packs and words
 
 - Second round of corrections: aa4ea57e9 and b5d7eb9b5. 1,827 related unit tests, 146 database tests and the typecheck pass.
 - `remember` column: dbea5a452. Second review of the whole app part: nothing blocks.
-- Full run at dbea5a452: typecheck, lint and build pass. Unit 23,929 passed, one time-out passed alone. Database 6,034 passed, none failed. Load 36 passed.
+- Full run at dbea5a452: typecheck, lint and build pass. Unit 23,929 passed, one time-out passed alone. Database 6,034 passed, none failed. Load 36 passed. Browser, 19 files: 68 passed, 4 on their second try, 1 failed on the busy laptop; the five files concerned then passed alone, 22 of 22.
 
 ## Left
 
-Browser tests (running), push. Not checked: real sound, native readers, how the real model follows the rules.
+Nothing to build. Not checked: real sound, native readers, how the real model follows the rules.
 
 ## Decisions
 
@@ -38,4 +38,4 @@ Browser tests (running), push. Not checked: real sound, native readers, how the 
 
 ## Next step
 
-Full tests and browser tests on `d/feat/ai-calling-agent-ca2-d`, then into the CA-2 branch and push.
+None here. Go on with [ca2-e](ca2-e.md).
