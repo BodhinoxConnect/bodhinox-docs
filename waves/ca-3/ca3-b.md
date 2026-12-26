@@ -19,12 +19,13 @@ Line onboarding
 - Job 1, database: 9bbc49d0b (this laptop only). 24 of 24 new database tests, tenant isolation 46 of 46, wallet 35 of 35, 486 other calling database tests, 1,902 unit tests and the typecheck pass, also with a database owner without special rights. Second review by reading before the test run, remarks worked in. Full tests still to come.
 - The switch `VOICE_LINES_ENABLED`: 9db6c63bc (this laptop only).
 - Job 2, provider link and check job: 138d2f027. 24 database tests and 389 unit tests pass; second review done, nothing left.
-- Job 5, what a caller gets when no AI agent can answer: ac3132648. 427 database tests and 1,339 unit tests passed on 05c9e43c8; after the last fix the 85 database and 82 unit tests of the changed part pass. Second review done; one small improvement is being added.
+- Job 5, what a caller gets when no AI agent can answer: ac3132648. 427 database tests and 1,339 unit tests passed on 05c9e43c8; after the last fix the 85 database and 82 unit tests of the changed part pass. Second review done, its last small improvement is in 622d4f642.
 - Job 7, customer routes: b22c7a508. 66 database tests, 1,889 unit tests and 94 route tests pass; second review done, nothing left.
-- Jobs 1, 2, 5 and 7 are joined on the branch: c45555488, typecheck passes. All of this is on this laptop only.
-- Job 6, fallback in the voice service: b442cd33a on a work branch. 1,096 tests, ruff and mypy pass. Second review done, nothing left. Not joined yet. Real calls: not checked.
-- Job 9, staff console: bd94f0bd6 on a work branch, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Not joined yet, not opened in a browser yet.
-- Job 8, customer screens: a4fea25a6 on a work branch. 240 component tests and 5 of 5 new browser tests pass. Second review done; recheck and translations running.
+- Job 6, fallback in the voice service: b442cd33a. 1,096 tests, ruff and mypy pass. Second review done, nothing left. Real calls: not checked.
+- Job 9, staff console: bd94f0bd6, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Not opened in a browser yet.
+- Job 8, customer screens: 9a57629ab, with Spanish, Portuguese, Korean and Hindi. 240 component tests and 5 of 5 new browser tests pass. Second review and recheck done, nothing left.
+- Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review running.
+- All eight parts are joined: 77c79e071, on this laptop only. Tests of the joined code: running.
 
 ## Left
 
@@ -40,4 +41,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Job 4 (number rent) is being built; jobs 6, 8 and 9 are joined after it. Then jobs 3 and 10, translations, a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
+Job 3 (operator steps) is next, then job 10 (closing, purge, documents), a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
