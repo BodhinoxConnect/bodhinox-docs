@@ -1,12 +1,12 @@
 # Wave 50
 
-**Status:** Being built, branch `a/feat/custom-roles`. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Merged as bc97b00bb on 26 December 2026, switch off; waiting for Railway. Branch `a/feat/custom-roles`. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.2-a](v3.2-a.md) | Custom roles, foundation | L | Not started | - |
+| [v3.2-a](v3.2-a.md) | Custom roles, foundation | L | Merged, switch off | bc97b00bb |
 
 ## Plan
 
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Started by the owner on 26 December 2026. Now: database and access rules (pieces A and B), starting with `route-areas.ts` and its inventory test.
+Check on Railway that web and worker are SUCCESS on bc97b00bb. The switch goes on only with v3.2-b (wave 51).
