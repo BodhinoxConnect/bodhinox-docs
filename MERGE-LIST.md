@@ -11,6 +11,8 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 5. No release from 29 December 2026 to 1 January 2027.
 6. Every new feature here is behind a switch that is off, so a merge changes nothing for customers unless its row says so.
 
+7. Always choose **Create a merge commit**, never squash or rebase. The later branches contain the earlier ones; after a squash every one of them would show conflicts again.
+
 ## Order
 
 | No. | Pull request | What | Database changes | Changes without a switch | State |
