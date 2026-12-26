@@ -1,12 +1,12 @@
 # Wave 41
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** v2.3-b in progress since 26 December 2026, branch `a/feat/sms-campaigns`. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | Not started | - |
+| [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | In progress | - |
 | [v2.3-c](v2.3-c.md) | Login codes by SMS | S | Not started | - |
 
 ## Plan
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. After wave 40 is merged and one real SMS arrived: start v2.3-b.
+v2.3-b is being built on top of wave 40's branch. It is released after wave 40. One real SMS must arrive before any SMS switch goes on.
