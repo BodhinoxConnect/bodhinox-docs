@@ -9,9 +9,8 @@
 | Branch | What it is | State |
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 96d8cf82e, level with `main` 8da85562c (pull requests 301 and 304 included). Pull request waits for the GitHub sign-in. A real call: not checked |
-| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a to ca2-d done, tested and pushed: dbea5a452. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. Merge after CA-1. Pull request waits for the GitHub sign-in |
-| `d/feat/ai-calling-agent-ca2-d` | ca2-d, language packs and words | Done. Its commits are in the CA-2 branch (dbea5a452) |
-| `d/feat/ai-calling-agent-ca2-e` | ca2-e, surfaces and housekeeping | Contains ca2-d (dbea5a452), on this laptop only. Built, reviewed, screens included (dab7661f7). Typecheck, lint, build, database (6,081), load and unit tests pass; browser tests are running |
+| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | Code of all five features done, tested and pushed: 9dc3a57b7. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. Merge after CA-1. Pull request waits for the GitHub sign-in. Real calls: not checked |
+| `d/feat/ai-calling-agent-ca2-d`, `-ca2-e` | Work branches of CA-2, on this laptop only | Done. All their commits are in the CA-2 branch |
 | `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | On this laptop only, 68407dfc2. Database part done; hold, settling and top-up are being built |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
@@ -28,7 +27,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-ca2-e: full tests, browser tests, then into the CA-2 branch and push. Then ca3-a, the prepaid balance, on its own branch (design done, being built). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+ca3-a, the prepaid balance, on its own branch: finish hold, settling and top-up, then console and screens. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
