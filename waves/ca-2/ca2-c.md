@@ -31,3 +31,5 @@ Everything in Design.
 ## Next step
 
 Two jobs on `d/feat/ai-calling-agent-ca2`: the app side, then the voice service. Then review, full tests, push.
+
+Also in this feature: three small hand-off corrections from the ca2-b review (workspaces without tasks). Details are in the build design on this laptop.
