@@ -6,14 +6,7 @@
 
 **No merges into main since 26 December 2026, 09:00 (owner):** "do NOT merge anything into main. Work on the branch for each task, raise the pull request, and keep every branch up to date with main and ready to merge. I will merge them all into main at once after I am back."
 
-**Merge order for the waves** (each branch contains the one before it, so they merge without conflicts between them):
-
-1. [310](https://github.com/BodhinoxConnect/bodhinox_chat/pull/310): public API additions
-2. [299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299): SMS base
-3. Team leads and roles screen (`a/feat/team-leads-roles`), pull request to come
-4. SMS campaigns (`a/feat/sms-campaigns`), pull request to come
-
-Before merging: a Railway backup and a tag. Merging goes live. Nothing but launch fixes goes live from 29 December to 1 January.
+Order, dates and state of every pull request of both chats: [MERGE-LIST.md](../MERGE-LIST.md).
 
 26 December 2026: two chats build on this laptop.
 

@@ -24,6 +24,10 @@
 9. No new GitHub workflow may run on a push to `main`: Railway skips deploys when one fails.
 10. Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
+## Merge order for the owner
+
+One list for both chats: [MERGE-LIST.md](MERGE-LIST.md).
+
 ## Build order and what can run side by side
 
 Checked against `main` (f44955fb) on 26 December 2026. Merge one wave at a time, in the approved order: 50, 51, 40, 41, 42, 43, 44, 52, 53, 54, 55, 56, 57. The migration dates follow it. Building may overlap like this, two waves at most:

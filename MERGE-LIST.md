@@ -15,12 +15,14 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 
 | No. | Pull request | What | Database changes | Changes without a switch | State |
 |---|---|---|---|---|---|
-| 1 | [310](https://github.com/BodhinoxConnect/bodhinox_chat/pull/310) (waves) | Public API additions | 20270411200000 | Waves chat fills this in | Waves chat fills this in |
+| 1 | [310](https://github.com/BodhinoxConnect/bodhinox_chat/pull/310) (waves) | Public API additions (wave 51) | 20270411200000 | Contact filters "has tag" and "in list" are faster, same result. A file still used by a message sequence, a waiting campaign or a digital product cannot be deleted | Reviewed, up to date with `main` (8da85562c), GitHub checks running again. CodeQL stays red: alerts 3 and 7 are false alarms, allowed by the owner on this pull request |
 | 2 | [312](https://github.com/BodhinoxConnect/bodhinox_chat/pull/312) (backlog) | Number masking in filters and related reads | None | Yes: members who may not see numbers can no longer filter or sort by a few more fields | Reviewed, up to date with `main` (8da85562c), GitHub checks running again |
-| 3 | [299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299) (waves) | SMS | 20270412100000 to 100300 | Waves chat fills this in | Waves chat fills this in |
+| 3 | [299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299) (waves) | SMS base (wave 40). Contains 310 | 20270412100000 to 100300 | None known | Reviewed, up to date with `main` (8da85562c), GitHub checks running again. Not tested with a real Exotel account |
 | 4 | No pull request yet, `a/feat/a02-composer` (backlog) | A02 part 1: writing tools in the chat | 20270412110000 to 110600 | Files in chats can be played from the middle (all players) | Last fixes being built |
 | 5 | No pull request yet, `a/feat/a02-whatsapp-extras` (backlog) | A02 part 2: contact cards, stickers, played, typing. Contains 4 and 312 | 20270412120000 | None | Screens being built |
 | 6 | No pull request yet, `a/feat/a05-flow-steps` (backlog) | A05 part 1: new flow steps, start from the chat | Dates to be set | A pause with an end time keeps its end when a saved reply button could not start its flow | Fixes and browser test being built |
+| 7 | No pull request yet, `a/feat/team-leads-roles` (waves) | Team leads, billing admin, roles screen (wave 51) | From 20270412200000, still to be re-dated | The chat list turns off a slow database step for every setting; same chats shown | Server side built and reviewed; roles screen being built |
+| 8 | No pull request yet, `a/feat/sms-campaigns` (waves) | SMS in campaigns and flows (wave 41). Contains 299 | 20270413100000 on | To be filled in | Sending built and reviewed; fixes being built, then flows and screens |
 
 ## Live already
 
