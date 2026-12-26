@@ -19,10 +19,11 @@ Language packs and words
 
 - Second round of corrections: aa4ea57e9 and b5d7eb9b5. 1,827 related unit tests, 146 database tests and the typecheck pass.
 - `remember` column: dbea5a452. Second review of the whole app part: nothing blocks.
+- Full run at dbea5a452: typecheck, lint and build pass. Unit 23,929 passed, one time-out passed alone. Database 6,034 passed, none failed. Load 36 passed.
 
 ## Left
 
-Full tests and build (running at dbea5a452), browser tests, push. Not checked: real sound, native readers, how the real model follows the rules.
+Browser tests (running), push. Not checked: real sound, native readers, how the real model follows the rules.
 
 ## Decisions
 
