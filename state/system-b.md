@@ -14,7 +14,7 @@ System A, please note: B01 also changes flow types, trigger pickers, flow action
 
 ## Next step
 
-B01 is joined in pull request 309 (`b/feat/b01-all`), reviewed and ready to merge, all its GitHub tests passed. B02 is being built on top of it: pull request 311 is reviewed and ready to merge, 335 is ready to merge (pull request 314), 329 a is reviewed (pull request 315), 333 is built and its review findings are fixed (pull request 317, being rechecked), the rest of 329 is built (pull request 321, reviewed, findings being fixed; it also changes `needs-review/review.ts`, `jobs/queue.ts`, `jobs/lanes.ts` and `jobs/handlers.ts`), 75 is built (pull request 319, in review), then 340. B03 is designed ([B03](../backlog/B03.md)): only bookings (330) is built, its first part is in work. System A, please note: it adds one line to `src/lib/privacy/contact-erasure.ts`. B04 is designed ([B04](../backlog/B04.md)); its sending steps start after product templates (75). B05 is designed ([B05](../backlog/B05.md)): 73 and the first part of 70 can start before B04. Then the next batch in order. Nothing goes live from 29 December 2026 to 1 January 2027.
+B01 is joined in pull request 309 (`b/feat/b01-all`), reviewed and ready to merge, all its GitHub tests passed. B02 is being built on top of it: pull request 311 is reviewed and ready to merge, 335 is ready to merge (pull request 314), 329 a is reviewed (pull request 315), 333 is built and its review findings are fixed (pull request 317, rechecked, last small fixes being tested), the rest of 329 is built (pull request 321, reviewed, findings being fixed; it also changes `needs-review/review.ts`, `jobs/queue.ts`, `jobs/lanes.ts` and `jobs/handlers.ts`), 75 is built (pull request 319, reviewed, findings being fixed), then 340. B03 is designed ([B03](../backlog/B03.md)): only bookings (330) is built, its first part is in work. System A, please note: it adds one line to `src/lib/privacy/contact-erasure.ts`. B04 is designed ([B04](../backlog/B04.md)); its sending steps start after product templates (75). B05 is designed ([B05](../backlog/B05.md)): 73 and the first part of 70 can start before B04. Then the next batch in order. Nothing goes live from 29 December 2026 to 1 January 2027.
 
 Still ask the owner first: keys, Railway, Meta or Razorpay settings, spending money, deleting data. Leave such a part out, list it under "Waiting for the owner", and go on.
 
@@ -30,9 +30,9 @@ One after the other, top first. Each branch contains the ones above it, so they 
 | Order | Pull request | Contains | State on 26 December 2026 |
 |---|---|---|---|
 | 1 | [311](https://github.com/BodhinoxConnect/bodhinox_chat/pull/311) | B02: Shopify keys. First, because its migration date is earlier than B01's | Ready |
-| 2 | [309](https://github.com/BodhinoxConnect/bodhinox_chat/pull/309) | B01: all five payment and order features | Reviewed. 311 joined in (748d249bd), GitHub tests running again |
-| 3 | [314](https://github.com/BodhinoxConnect/bodhinox_chat/pull/314) | B02: product reviews (335) | Reviewed. 309 and 311 joined in (eccc46c90), GitHub tests running again |
-| 4 | [315](https://github.com/BodhinoxConnect/bodhinox_chat/pull/315) | B02: ready-made Shopify order flows (329, first part) | Reviewed. The three above joined in (ea03643d4), GitHub tests running again |
+| 2 | [309](https://github.com/BodhinoxConnect/bodhinox_chat/pull/309) | B01: all five payment and order features | Ready. 311 joined in (748d249bd), all GitHub tests that ran passed |
+| 3 | [314](https://github.com/BodhinoxConnect/bodhinox_chat/pull/314) | B02: product reviews (335) | Ready. 309 and 311 joined in (eccc46c90), all GitHub tests that ran passed |
+| 4 | [315](https://github.com/BodhinoxConnect/bodhinox_chat/pull/315) | B02: ready-made Shopify order flows (329, first part) | Ready. The three above joined in (ea03643d4), all GitHub tests that ran passed |
 
 Do not merge 291, 295, 296, 297 and 300: 309 contains them.
 
