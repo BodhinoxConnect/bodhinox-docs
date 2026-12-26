@@ -1,6 +1,6 @@
 # ca2-c: Context, memory and the spoken prompt
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Designed against the code, building starts after ca2-b is pushed
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Built, in the last review; full tests not run yet
 
 ## Goal
 
@@ -14,11 +14,12 @@ Context, memory and the spoken prompt
 
 ## Done, with proof
 
-Nothing yet.
+- Voice service: spoken prompt, tone rules, read-back forms, earlier calls and fields to ask for. 746 tests, ruff and mypy pass at c00b22a9a.
+- App: earlier calls, fields to ask for and the date in `session`; a missing hand-off alert is made again. Related unit (166) and database tests (88) and the typecheck pass at 12996bc57.
 
 ## Left
 
-Everything in Design.
+Recheck of the last fixes, full tests, build, browser tests, push. Not checked: how the real model behaves; native Hindi and Telugu readers.
 
 ## Decisions
 
@@ -30,6 +31,6 @@ Everything in Design.
 
 ## Next step
 
-Two jobs on `d/feat/ai-calling-agent-ca2`: the app side, then the voice service. Then review, full tests, push.
+Recheck of the fixes, full tests, push.
 
 Also in this feature: three small hand-off corrections from the ca2-b review (workspaces without tasks). Details are in the build design on this laptop.

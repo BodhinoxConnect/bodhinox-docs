@@ -9,7 +9,8 @@
 | Branch | What it is | State |
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 96d8cf82e, level with `main` 8da85562c (pull requests 301 and 304 included). Pull request waits for the GitHub sign-in. A real call: not checked |
-| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a and ca2-b done, tested and pushed: 39ce223a9. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. ca2-c is being built. Merge after CA-1. Pull request waits for the GitHub sign-in |
+| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a and ca2-b done, tested and pushed: 39ce223a9. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. ca2-c is built on this laptop (12996bc57) and in its last review; full tests, build and browser tests not run yet. Merge after CA-1. Pull request waits for the GitHub sign-in |
+| `d/feat/ai-calling-agent-ca2-d` | ca2-d, language packs and words | Voice service part being built, on this laptop only. Goes into the CA-2 branch when done |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Being built, on this laptop only |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -25,7 +26,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Build ca2-c, then ca2-d and ca2-e. Finish, test and push `d/fix/hide-indian-digits`. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+Recheck the ca2-c fixes, run its full tests and push. Finish ca2-d, then ca2-e. Finish, test and push `d/fix/hide-indian-digits`. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 

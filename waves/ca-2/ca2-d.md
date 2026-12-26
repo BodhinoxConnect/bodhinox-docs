@@ -1,6 +1,6 @@
 # ca2-d: Language packs and words
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Designed against the code, voice service part being built
 
 ## Goal
 
@@ -22,8 +22,13 @@ Everything in Design.
 
 ## Decisions
 
-None yet.
+- 26 December 2026: no own readers for numbers, money, dates and times: the voice reads them itself. A native listener hears 200 per language, and a reader is built only for a kind that fails. One small reader for long codes, digit by digit.
+- No filler sounds until real calls show silence.
+- One list of at most 30 words in the voice settings instead of two tables, shown in Settings > AI phone calls.
+- The new safety word lists are for voice only, so live chats do not change.
+- New spoken rule: no medical advice; in an emergency, say to call 112. The owner confirms the sentence.
+- Every Hindi and Telugu list is marked "not checked yet" until a native reader has read it.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Voice service part on `d/feat/ai-calling-agent-ca2-d`; the app part after ca2-c is pushed. Then review and full tests.
