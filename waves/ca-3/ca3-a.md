@@ -20,7 +20,7 @@ Wallet and metering
 - Job 2, hold and settling: 859926ac3, 072dd9d27 (this laptop only). 34 of 34 new database tests, 16 existing database test files and 283 unit tests pass. Full tests still to come.
 - Job 3, top-up: 90e63021e, ec726c161 (this laptop only). 20 of 20 new database tests, the existing billing tests and the typecheck pass, with a stand-in for the payment company. Real payments not checked.
 - Review remarks on jobs 1 to 3 worked in: d66cb624a, 3ccf5e215, 5aa4ecd9b (this laptop only). Wallet tests 24 of 24, top-up 22 of 22, settling 36 of 36, tenant isolation 46 of 46, typecheck pass. Rechecked by the reviewer: nothing left to fix.
-- Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review done, remarks being worked in.
+- Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review done, remarks worked in: 1d55f15f3 (wallet tests 32 of 32, console 6 of 6, top-up 23 of 23, settling 36 of 36, tenant isolation 46 of 46). Recheck running.
 
 ## Left
 
@@ -46,4 +46,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 ## Next step
 
 - Jobs 1 to 3 had their second review on 26 December 2026; its remarks are worked in and rechecked. Runbook: a part refund before the credit needs a credit by staff.
-- Job 4 was reviewed on 26 December 2026; the remarks are being worked in. Job 5 is being built. Then its review, and job 6.
+- Job 4 was reviewed on 26 December 2026; the remarks are worked in and being rechecked. Job 5 is being built. Then its review, and job 6.
