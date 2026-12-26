@@ -14,11 +14,12 @@ Surfaces and housekeeping
 
 ## Done, with proof
 
+- Version check of the three lists and the contact filter of the approve list (a163cb3f3). 128 database tests in five files, 67 route tests and the typecheck pass.
 - Webhook events and samples (fd1f0f4a1), AI calls in the outside-CRM log (e73a3782e), calls of one chat and the 30-day statistics (8e98570f2), contact timeline (676fef4aa). 140 database tests in nine files, 2,771 related unit tests and the typecheck pass.
 
 ## Left
 
-End of a call: events, CRM job, emergency alert, erasure (being built). Version check of the three lists (being built). Screens, texts and docs. The webhook settings screen must hide the three voice events while voice is off. Then a second review, full tests, push.
+End of a call: events, CRM job, emergency alert, erasure (being built). Screens, texts and docs (being built). The webhook settings screen must hide the three voice events while voice is off. Then a second review, full tests, push.
 
 ## Decisions
 
