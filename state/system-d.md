@@ -17,6 +17,10 @@
 
 Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (stopped by the owner)", is kept and backed up.
 
+## How to work now
+
+26 December 2026, owner: do not wait for the owner's review on any branch; decide, and keep our own tests and second reviews. Merge nothing into `main`. Work on a branch per task, raise its pull request, and keep every branch up to date with `main` and ready to merge. The owner merges them all when back.
+
 ## Next step
 
 Bring the newest `main` into CA-1, test and push. At the same time build ca2-b: server part, then voice service and screens. Follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
