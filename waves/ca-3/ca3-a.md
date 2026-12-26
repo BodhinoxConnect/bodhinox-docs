@@ -1,6 +1,6 @@
 # ca3-a: Wallet and metering
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** In progress
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** Code done and pushed, waits for merge
 
 ## Goal
 
@@ -22,13 +22,14 @@ Wallet and metering
 - Review remarks on jobs 1 to 3 worked in: d66cb624a, 3ccf5e215, 5aa4ecd9b (this laptop only). Wallet tests 24 of 24, top-up 22 of 22, settling 36 of 36, tenant isolation 46 of 46, typecheck pass. Rechecked by the reviewer: nothing left to fix.
 - Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review done, remarks worked in: 1d55f15f3 (wallet tests 32 of 32, console 6 of 6, top-up 23 of 23, settling 36 of 36, tenant isolation 46 of 46). Recheck done, remarks worked in: 4538f94f9, b6d8c2679.
 - Job 5, customer screens, notices: c9957716a, f27b6cf1b, 23c316781, 43dd6daa8 (this laptop only). View 7 of 7, notices 6 of 6, settling 36 of 36, 6 browser tests (one on its second try), typecheck pass. Customer texts in all 17 languages; the new staff texts in 13. Second review done, no blockers, remarks worked in: 9e3fa1a87, 8c3536dec.
+- Job 6, documents: 5b1db47a6, 25ba060ed.
+- Full tests on 649358b1e, 26 December 2026: typecheck, lint and build pass; 6,202 database tests; 36 load tests (11 skipped); 24,108 unit tests, 1 time-out that passes alone; 79 browser tests in 20 files, 1 failure in unchanged contacts code that passes twice alone. Not run: the rest of the browser suite.
+- Pushed: 649358b1e on `d/feat/ai-calling-agent-ca3-a`. It contains CA-2 9dc3a57b7 and `main` 8da85562c.
 
 ## Left
 
-One pull request, alone, on `d/feat/ai-calling-agent-ca3-a`:
-
-5. Customer screens, notices, 17 languages.
-6. Documents, full tests, second review.
+- Open the pull request (waits for the GitHub sign-in). Merge after CA-2.
+- The seven days of shadow metering, which need real calls.
 
 ## Decisions
 
@@ -47,4 +48,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 ## Next step
 
 - Jobs 1 to 3 had their second review on 26 December 2026; its remarks are worked in and rechecked. Runbook: a part refund before the credit needs a credit by staff.
-- Job 4 was reviewed on 26 December 2026; all remarks are worked in (last: 4538f94f9), last recheck done, English wording final (b6d8c2679). Job 5 was reviewed on 26 December 2026: no blockers, remarks worked in (9e3fa1a87, 8c3536dec), rechecked, last points in 649358b1e. Staff texts are in all 13 console languages, not read by native speakers (Arabic, German, French and Chinese show the staff console in English on `main` too). Job 6, documents: 5b1db47a6 (this laptop only). Full test run started on 649358b1e.
+- Job 4 was reviewed on 26 December 2026; all remarks are worked in (last: 4538f94f9), last recheck done, English wording final (b6d8c2679). Job 5 was reviewed on 26 December 2026: no blockers, remarks worked in (9e3fa1a87, 8c3536dec), rechecked, last points in 649358b1e. Staff texts are in all 13 console languages, not read by native speakers (Arabic, German, French and Chinese show the staff console in English on `main` too). Next: open the pull request, then the owner merges.

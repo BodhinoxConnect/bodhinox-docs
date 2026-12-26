@@ -4,14 +4,15 @@
 
 ## Now
 
-26 December 2026: full clean-up from [SYNC.md](https://github.com/BodhinoxConnect/bodhinox_chat/blob/main/docs/systems/SYNC.md). Main folder is on `main` at 41b7a43c, the same as GitHub. All unfinished work is saved in `bodhinox-local-backups` on this laptop; the bundles were verified.
+26 December 2026: full clean-up from [SYNC.md](https://github.com/BodhinoxConnect/bodhinox_chat/blob/main/docs/systems/SYNC.md). Main folder is on `main` at 8da85562c, the same as GitHub. All unfinished work is saved in `bodhinox-local-backups` on this laptop; the bundles were verified.
 
 | Branch | What it is | State |
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 96d8cf82e, level with `main` 8da85562c (pull requests 301 and 304 included). Pull request waits for the GitHub sign-in. A real call: not checked |
 | `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | Code of all five features done, tested and pushed: 9dc3a57b7. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. Merge after CA-1. Pull request waits for the GitHub sign-in. Real calls: not checked |
 | `d/feat/ai-calling-agent-ca2-d`, `-ca2-e` | Work branches of CA-2, on this laptop only | Done. All their commits are in the CA-2 branch |
-| `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | On this laptop only, ec726c161. Database, hold, settling and top-up done; console and screens are being built |
+| `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | Code done, tested and pushed: 649358b1e. It contains CA-2 9dc3a57b7 and `main` 8da85562c. Merge after CA-2. Pull request waits for the GitHub sign-in. Real payments and real calls: not checked |
+| `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | On this laptop only. Database part written and reviewed; its tests are running |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -27,7 +28,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-ca3-a, the prepaid balance, on its own branch: work in the review of hold, settling and top-up, finish console and screens, then documents and full tests. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+ca3-b, line onboarding, on its own branch: test and commit the database part, then its other nine jobs ([ca3-b](../waves/ca-3/ca3-b.md)). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
@@ -36,7 +37,7 @@ ca3-a, the prepaid balance, on its own branch: work in the review of hold, settl
 - In-call actions on real phone calls: how is a call proven while it runs? Plivo's record comes only after the end. Suggested: ask Plivo live during the call. Until then phone calls get no actions.
 - Choose how CA-1 goes live: merge with every switch off, or test on a separate deployment first.
 - May agents see AI phone calls, with transcript and recording, of customers whose WhatsApp chat they can see? Built narrow: owners and admins only.
-- Merge order when back: `d/fix/build-type-check-memory`, then CA-1, then CA-2. The small fixes at any time.
+- Merge order when back: `d/fix/build-type-check-memory`, then CA-1, then CA-2, then ca3-a. The small fixes at any time.
 - Run `gh auth login`, so pull requests can be opened from this laptop.
 - Agree to delete the older CA-1 copies.
 - Decide whether the bake-off tools may go on GitHub.

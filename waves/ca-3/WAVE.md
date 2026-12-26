@@ -14,7 +14,7 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca3-a](ca3-a.md) | Wallet and metering | L | In progress |
+| [ca3-a](ca3-a.md) | Wallet and metering | L | Code done, pushed, waits for merge |
 | [ca3-b](ca3-b.md) | Line onboarding | L | In progress |
 | [ca3-c](ca3-c.md) | Outbound dialling | L | Not started |
 | [ca3-d](ca3-d.md) | Compliance gate | M | Not started |
@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-Start with the first feature that is not done.
+ca3-b, line onboarding: its database part is being tested.
