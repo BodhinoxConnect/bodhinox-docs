@@ -15,20 +15,20 @@ This repo is public. Prices, legal notes and the owner's open business questions
 | Branch | Folder | State |
 |---|---|---|
 | `main` | `C:\Dev\bodhinox_chat` | 41b7a43c, same as GitHub, clean |
-| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | CA-1 code part done. 9fc49423, pushed, with `main` up to pull request 298; pull requests 301 and 304 are being brought in, no pull request yet, not in `main` |
+| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | CA-1 code part done. 96d8cf82e, pushed, level with `main` 8da85562c; pull request waits for the GitHub sign-in, not in `main` |
 | `d/feat/voice-bakeoff-tools` | `C:\Dev\bodhinox_voice_bakeoff` | CA-0 test tools, 18f38c43. Only on System D. Tests not checked |
 | `d/fix/dev-reload-loop` | none | 70903f9b, pushed, no pull request, tests not checked |
 | `fix/recording-play-audit` | none | Pull request 269, open. Waits for the owner |
 
 ### Checks on CA-1
 
-| Check | Result on 9fc49423 |
+| Check | Result on 96d8cf82e |
 |---|---|
 | Type check, lint, production build | Passed (lint: 0 errors, 14 warnings) |
-| Unit tests | 23,042: four failed on a busy laptop and passed when their two files ran again. Do not set `NODE_OPTIONS=--max-old-space-size=6144` for unit tests: it breaks a memory-limit check |
-| Full database tests | 5,902 passed, 11 skipped |
+| Unit tests | 23,149: seven hit the 5-second limit on a busy laptop and passed when their four files ran again. Do not set `NODE_OPTIONS=--max-old-space-size=6144` for unit tests: it breaks a memory-limit check |
+| Full database tests | 5,933 passed, 1 failed: the index check in `retarget-outcomes.integration.test.ts`, which also fails with only `main` on a used database. Load: 36 passed, 11 skipped |
 | Voice service in Linux (ruff, mypy, pytest) | 604 passed on 333cde5a; `main` changed nothing there since |
-| Browser tests | The 12 affected files: 44 passed, 2 on the second try. The full browser suite last ran on 0b98db91 |
+| Browser tests | The 17 affected files: 62 passed, 1 on the second try. The full browser suite last ran on 0b98db91 |
 | Compared with the designs, second review | Done, findings fixed |
 | Pull request checks on GitHub | Not run: no pull request yet |
 | A real phone call, a real storage bucket | Not checked: no accounts yet |
