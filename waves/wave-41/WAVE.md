@@ -1,13 +1,13 @@
 # Wave 41
 
-**Status:** v2.3-b ready for the owner's merge ([pull request 332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332), 74a26a604); v2.3-c in its last fixes (draft [pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340)). Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** v2.3-b ready for the owner's merge ([pull request 332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332), 74a26a604); v2.3-c ready too, 7182e7715 ([pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340)). Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
 | [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | Ready to merge | [pull request 332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332) |
-| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | In progress | draft [pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340) |
+| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | Ready to merge | [pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340) |
 
 ## Plan
 
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Finish v2.3-c. The owner merges 299, then 332, then 340, in the order of [MERGE-LIST.md](../../MERGE-LIST.md). One real SMS must arrive before any SMS switch goes on.
+The owner merges 299, then 332, then 340, in the order of [MERGE-LIST.md](../../MERGE-LIST.md). One real SMS must arrive before any SMS switch goes on.
