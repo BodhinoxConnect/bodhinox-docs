@@ -20,7 +20,7 @@ All on this laptop only, not pushed. The full test run comes after job 11.
 - Job 2, opt-out in the call, app side: fd69dc284. 305 database tests in 13 files, 285 unit tests, typecheck and lint pass. Second review is running. Native readers of the Hindi and Telugu phrases, and the real voice service against the app: not checked.
 - Jobs 4 and 5, opt-out by voice and by key 9 in the voice service: 2bcdc4daa, 5e9926cc3, b1343c168, 00f349a3c on `-ca3-d1-service`. 1,188 tests, ruff and mypy pass. Reviewed, fixed and rechecked. A real phone: not checked.
 - Job 6, terms and sector question: 9a86c6f39 on `-ca3-d1-terms`. Its database tests, 2,013 unit tests, typecheck and build pass. Second review is done; its points are fixed in b1f60f7c7 on `-ca3-d1-terms-fix` (216 database tests; all 24,331 unit tests pass, one time-out only on a repeat). Recheck is running. The browser test of the number form fails until job 9 adds the sector question.
-- Job 7, complaints of the workspace: 5eee1ea20 on `-ca3-d1-terms`. 102 database tests (one mistake in a new test fixed, its file repeated 5 times), 5,476 unit tests, typecheck and lint pass. Second review is running.
+- Job 7, complaints of the workspace: 5eee1ea20 on `-ca3-d1-terms`. 102 database tests (one mistake in a new test fixed, its file repeated 5 times), 5,476 unit tests, typecheck and lint pass. Second review: nothing serious; its points are being fixed with job 3.
 
 ## Left
 
