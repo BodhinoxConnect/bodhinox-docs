@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-ca3-b, line onboarding: the database part is done; jobs 2, 5 and 7 are being built.
+ca3-b, line onboarding: jobs 1, 2, 5 and 7 are done and joined, job 6 is in its last check; jobs 4, 8 and 9 are being built.

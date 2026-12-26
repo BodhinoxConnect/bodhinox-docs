@@ -18,6 +18,11 @@ Line onboarding
 - Design checked against the ca3-a code (649358b1e), 26 December 2026. Kept on System D's laptop.
 - Job 1, database: 9bbc49d0b (this laptop only). 24 of 24 new database tests, tenant isolation 46 of 46, wallet 35 of 35, 486 other calling database tests, 1,902 unit tests and the typecheck pass, also with a database owner without special rights. Second review by reading before the test run, remarks worked in. Full tests still to come.
 - The switch `VOICE_LINES_ENABLED`: 9db6c63bc (this laptop only).
+- Job 2, provider link and check job: 138d2f027. 24 database tests and 389 unit tests pass; second review done, nothing left.
+- Job 5, what a caller gets when no AI agent can answer: ac3132648. 427 database tests and 1,339 unit tests passed on 05c9e43c8; after the last fix the 85 database and 82 unit tests of the changed part pass. Second review done, recheck of the last fix running.
+- Job 7, customer routes: b22c7a508. 66 database tests, 1,889 unit tests and 94 route tests pass; second review done, nothing left.
+- Jobs 1, 2, 5 and 7 are joined on the branch: c45555488, typecheck passes. All of this is on this laptop only.
+- Job 6, fallback in the voice service: 915ff5361 on a work branch. 1,069 tests, ruff and mypy pass. Second review done, recheck of the fixes running.
 
 ## Left
 
@@ -33,4 +38,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Jobs 2, 5 and 7 are being built side by side. No provider account exists yet, so all tests use a stand-in.
+Job 4 (number rent), job 8 (customer screens) and job 9 (staff console) are being built. Then jobs 3 and 10, translations, a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
