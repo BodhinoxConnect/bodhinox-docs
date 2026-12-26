@@ -10,7 +10,7 @@
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 96d8cf82e, level with `main` 8da85562c (pull requests 301 and 304 included). Pull request waits for the GitHub sign-in. A real call: not checked |
 | `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a, ca2-b and ca2-c done, tested and pushed: 12996bc57. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. Merge after CA-1. Pull request waits for the GitHub sign-in |
-| `d/feat/ai-calling-agent-ca2-d` | ca2-d, language packs and words | Built; review findings closed (08349149a), the privacy fix is merged in (d86fae7d1), two small additions are in (80d0c622b); the recheck found mistakes in the "agreed" check, being fixed now. Full tests follow. On this laptop only. Goes into the CA-2 branch when done |
+| `d/feat/ai-calling-agent-ca2-d` | ca2-d, language packs and words | Built; review findings closed (08349149a), the privacy fix is merged in (d86fae7d1), all fixes are in and rechecked (dbea5a452). Full tests are running. On this laptop only. Goes into the CA-2 branch when done |
 | `d/feat/ai-calling-agent-ca2-e` | ca2-e, surfaces and housekeeping | Started from ca2-d (80d0c622b), on this laptop only. First part (CRM log, webhooks, timeline, statistics) is being built |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
@@ -27,7 +27,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Finish ca2-d: last fixes, recheck, full tests, browser tests, then into the CA-2 branch and push. Then ca2-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+Finish ca2-d: full tests, browser tests, then into the CA-2 branch and push. Then ca2-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 

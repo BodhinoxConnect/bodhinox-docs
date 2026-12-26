@@ -18,10 +18,11 @@ Language packs and words
 - App: word list with its settings block and two migrations, safety word lists for calls, more ways to say yes and no. Related tests and typecheck pass at 337808fb0.
 
 - Second round of corrections: aa4ea57e9 and b5d7eb9b5. 1,827 related unit tests, 146 database tests and the typecheck pass.
+- `remember` column: dbea5a452. Second review of the whole app part: nothing blocks.
 
 ## Left
 
-Closing the review of the app part, then full tests, build, browser tests, push. Not checked: real sound, native readers, how the real model follows the rules.
+Full tests and build (running at dbea5a452), browser tests, push. Not checked: real sound, native readers, how the real model follows the rules.
 
 ## Decisions
 
@@ -31,9 +32,9 @@ Closing the review of the app part, then full tests, build, browser tests, push.
 - The new safety word lists are for voice only, so live chats do not change.
 - New spoken rule: no medical advice; in an emergency, say to call 112. The owner confirms the sentence.
 - A summary is remembered for later calls only when the reading model says there was no danger in the call, and the word list agrees. One additive column, `remember`.
-- Before automatic writing of fields is offered to anybody, the "agreed" check needs another round: a new value that only the agent names, and corrections without a no. Until then staff approve every field.
+- Before automatic writing of fields is offered to anybody, the "agreed" check needs another round: a new value that only the agent names, corrections without a no, and the other way round: in a normal booking call the agreed date is lost as soon as a time or a number of guests is said. Until then staff approve every field.
 - Every Hindi and Telugu list is marked "not checked yet" until a native reader has read it.
 
 ## Next step
 
-Close the review of the app part on `d/feat/ai-calling-agent-ca2-d`, bring in `d/fix/hide-indian-digits`, full tests, then into the CA-2 branch.
+Full tests and browser tests on `d/feat/ai-calling-agent-ca2-d`, then into the CA-2 branch and push.
