@@ -16,12 +16,12 @@ Wallet and metering
 ## Done, with proof
 
 - Design checked against the CA-2 code (dab7661f7), 26 December 2026. Kept on System D's laptop.
+- Job 1, database: ba3c5d355, 68407dfc2 (this laptop only). Wallet tests 23 of 23, tenant isolation sweep 46 of 46, typecheck passes. Second review and full tests still to come.
 
 ## Left
 
 One pull request, alone, on `d/feat/ai-calling-agent-ca3-a`:
 
-1. Database: tables, ledger rules, platform functions.
 2. Hold before the answer, and settling.
 3. Top-up through the existing payment window.
 4. Platform console: price, usage report, balance of a workspace.
@@ -43,4 +43,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 
 ## Next step
 
-Job 1, the database.
+Jobs 2 and 3 are being built. Then jobs 4 and 5.
