@@ -24,7 +24,7 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 | 5 | No pull request yet, `a/feat/a02-whatsapp-extras` (backlog) | A02 part 2: contact cards, stickers, played, typing. Contains 4 and 312 | 20270412120000 | None | Screens being built |
 | 6 | No pull request yet, `a/feat/a05-flow-steps` (backlog) | A05 part 1: new flow steps, start from the chat | Dates to be set | A pause with an end time keeps its end when a saved reply button could not start its flow | Fixes and browser test being built |
 | 7 | No pull request yet, `a/feat/team-leads-roles` (waves) | Team leads, billing admin, roles screen (wave 51) | From 20270412200000, still to be re-dated | The chat list turns off a slow database step for every setting; same chats shown | Server side built and reviewed; roles screen built, in review |
-| 8 | No pull request yet, `a/feat/sms-campaigns` (waves) | SMS in campaigns and flows (wave 41). Contains 299 | 20270413100000 on | To be filled in | Sending built and reviewed; fixes being built, then flows and screens |
+| 8 | No pull request yet, `a/feat/sms-campaigns` (waves) | SMS in campaigns and flows (wave 41). Contains 299 | 20270413100000 on | A WhatsApp reply no longer marks people of Instagram campaigns as replied; those people no longer count in the WhatsApp daily tier | Sending, fixes and report sweep built, last review running; then flows and screens |
 
 ## Live already
 
