@@ -12,7 +12,7 @@ Order: small features first (A01 to A10), then medium, then large.
 
 | Batch | What | Features | Status |
 |---|---|---|---|
-| [A01](A01.md) | Everyday chat tools | 10 small | Building |
+| [A01](A01.md) | Everyday chat tools | 10 small | LIVE 26 December 2026, switches off |
 | [A02](A02.md) | Writing and sending in a chat | 10 small | Building |
 | [A03](A03.md) | Finding chats and working as a team | 10 small | Designed |
 | [A04](A04.md) | Automatic replies, closing and labels | 10 small | Designed |
