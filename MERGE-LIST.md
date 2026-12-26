@@ -13,6 +13,10 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 
 7. Always choose **Create a merge commit**, never squash or rebase. The later branches contain the earlier ones; after a squash every one of them would show conflicts again.
 
+## System B goes first
+
+System B's database changes are dated 10 April 2027 (20270410), System A's from 11 April 2027 (20270411). So merge System B's ready pull requests **before** number 1 below, in the order of [System B's page](state/system-b.md#merge-order-for-the-owner): 311, 309, 314 so far. If a pull request of System A is merged first, do not merge System B's any more until its chat has given its database changes new dates.
+
 ## Order
 
 | No. | Pull request | What | Database changes | Changes without a switch | State |

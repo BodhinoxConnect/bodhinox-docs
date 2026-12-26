@@ -6,21 +6,37 @@
 
 **Assigned by the owner, 26 December 2026:** the backlog areas campaigns, selling and payments, Instagram, ads, forms, reports, integrations, link page, setup and billing: 192 features in batches B01 to B52. Plan: [backlog/system-b.md](../backlog/system-b.md); split and rules: [backlog/README.md](../backlog/README.md).
 
-Nothing is started yet.
+**B01 built, waiting for the owner's merges** (payment and order follow-up): [backlog/B01.md](../backlog/B01.md). B02 designed; its first part (Shopify keys) is pull request 311, ready. Sync steps done on 26 December 2026, `main` at d0058e65d.
+
+System A, please note: B01 also changes flow types, trigger pickers, flow actions and segment screens, in small pull requests. Pull request 315 (329 a) changes `flows/templates.ts`, `flows/validate.ts`, `flows/engine.ts`, `flows/engine/send.ts`, `flows/engine/control.ts`, `automations/engine.ts`, `events/dispatch.ts`, `events/store.ts`, `events/trigger-filters.ts`, `api/flows/route.ts`, the flow editor and the template gallery.
+
+**Owner, 26 December 2026:** all batches B01 to B52 are started, one after the other. Build first without asking; nothing is merged until the owner says so, then everything together. No waiting for the owner's review: own tests and automated reviews are enough to go on. Each task has its branch and pull request; every branch is kept up to date with `main` and ready to merge. The owner merges all of them.
 
 ## Next step
 
-**Do first (owner, 25 December 2026):** bring this system in line with `main` with [SYNC.md](https://github.com/BodhinoxConnect/bodhinox_chat/blob/main/docs/systems/SYNC.md). The letters C and D changed places on this day: Charlie is the phone apps, Delta the AI Calling Agent and Book_App.
+B01 is joined in pull request 309 (`b/feat/b01-all`), reviewed and ready to merge, all its GitHub tests passed. B02 is being built on top of it: pull request 311 is reviewed and ready to merge, 335 is ready to merge (pull request 314), 329 a is built (pull request 315, in review), 333 is built (pull request 317, in review), 75 and the rest of 329 are being built, then 340. B03 is designed ([B03](../backlog/B03.md)): only bookings (330) is built. B04 is designed ([B04](../backlog/B04.md)); its sending steps start after product templates (75). B05 is designed ([B05](../backlog/B05.md)): 73 and the first part of 70 can start before B04. Then the next batch in order. Nothing goes live from 29 December 2026 to 1 January 2027.
 
-Then start with the **medium** features, batch **B01 (payment and order follow-up)**, when the owner says "start B01" on this computer:
-
-1. Read [backlog/README.md](../backlog/README.md) and only the B01 part of [backlog/system-b.md](../backlog/system-b.md).
-2. Check each of the 5 features in the code on a fresh `origin/main`. Take off what exists already.
-3. Show the owner the exact list and design, and wait for the go-ahead.
-4. Build. The owner approves each merge. Nothing goes live from 29 December 2026 to 1 January 2027.
+Still ask the owner first: keys, Railway, Meta or Razorpay settings, spending money, deleting data. Leave such a part out, list it under "Waiting for the owner", and go on.
 
 Do not take features from [System A's page](../backlog/system-a.md).
 
+## Merge order for the owner
+
+One after the other, top first. Every pull request with a base other than `main` moves to `main` when the one before it is merged; check the migration dates again before each merge.
+
+- **These come before System A's list** ([MERGE-LIST](../MERGE-LIST.md)): the database changes here are dated 20270410, System A's from 20270411. If one of System A's is merged first, stop and ask this chat for new dates.
+- Always choose **Create a merge commit**, never squash or rebase: the later branches contain the earlier ones.
+
+| Order | Pull request | Contains | State on 26 December 2026 |
+|---|---|---|---|
+| 1 | [311](https://github.com/BodhinoxConnect/bodhinox_chat/pull/311) | B02: Shopify keys. First, because its migration date is earlier than B01's | Ready |
+| 2 | [309](https://github.com/BodhinoxConnect/bodhinox_chat/pull/309) | B01: all five payment and order features | Ready |
+| 3 | [314](https://github.com/BodhinoxConnect/bodhinox_chat/pull/314) | B02: product reviews (335) | Ready (2e8d8b12f). One phone call browser test failed once and passed when run again |
+
+Do not merge 291, 295, 296, 297 and 300: 309 contains them.
+
 ## Waiting for the owner
 
-Nothing written yet.
+1. **Shopify is not in use yet** (checked 26 December 2026: the connection is off). The owner says the app is not public. The Shopify dates of 1 and 15 January 2027 therefore touch no live shop, and no exception to the release freeze is needed.
+2. **Before Shopify goes live, choose how merchants connect.** Shopify's custom app reaches [one store, or stores of one Plus organization](https://shopify.dev/docs/apps/launch/distribution); many merchants need a public app. That needs Shopify's review, [fixed server addresses](https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist) (Railway: [Pro plan, web and worker](https://docs.railway.com/networking/static-outbound-ips)), self-renewing access (pull request 311) and [approval for customer data](https://shopify.dev/docs/apps/launch/protected-customer-data). The other way, each merchant's own app and key, is not built.
+3. The other owner points are on the pages of [B02](../backlog/B02.md) and [B03](../backlog/B03.md) (payouts, paid communities, product tags, Google approval for Meet links).

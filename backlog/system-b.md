@@ -2,7 +2,7 @@
 
 **Areas:** campaigns, selling and payments, Instagram, ads, forms, reports, integrations, link page, setup and billing
 
-**Status:** planned on 26 December 2026. Nothing is started. Read [README.md](README.md) first: it holds the split, the order and the rules.
+**Status:** planned on 26 December 2026. All batches are started (owner, 26 December 2026), one after the other; nothing is merged until the owner says so. Read [README.md](README.md) first: it holds the split, the order and the rules.
 
 Order: medium features first (B01 to B18), as the owner asked, then small, then large.
 
@@ -10,11 +10,11 @@ Order: medium features first (B01 to B18), as the owner asked, then small, then 
 
 | Batch | What | Features | Status |
 |---|---|---|---|
-| B01 | Payment and order follow-up | 5 medium | Not started |
-| B02 | Shop connection and catalogue messages | 5 medium | Not started |
-| B03 | Bookings and other selling | 6 medium | Not started |
-| B04 | Campaigns: sending control | 6 medium | Not started |
-| B05 | Campaigns: more message types | 7 medium | Not started |
+| B01 | Payment and order follow-up | 5 medium | Built 26 December 2026, not merged: pull request 309, see [B01.md](B01.md) |
+| B02 | Shop connection and catalogue messages | 5 medium | Being built, see [B02.md](B02.md) |
+| B03 | Bookings and other selling | 6 medium | Designed: 330 is built next, the other five are off or wait, see [B03.md](B03.md) |
+| B04 | Campaigns: sending control | 6 medium | Designed: [B04](B04.md), not built |
+| B05 | Campaigns: more message types | 7 medium | Designed: [B05](B05.md), not built. To build: 70, 73, 69. Not possible: 93. Owner decides: 94, 80, 91 |
 | B06 | Reports: team, customers and spend | 6 medium | Not started |
 | B07 | Reports: clicks, bots and posts | 7 medium | Not started |
 | B08 | Instagram: triggers and account safety | 6 medium | Not started |
