@@ -30,7 +30,7 @@ System B's database changes are dated 10 April 2027 (20270410), System A's from 
 | 7 | No pull request yet, `a/feat/team-leads-roles` (waves) | Team leads, billing admin, roles screen (wave 51) | From 20270412200000, being re-dated | The chat list turns off a slow database step for every setting; same chats shown | Server side built and reviewed; screens built and reviewed; 299 being merged in, then translations. Without a switch as well: a message about working API keys after every role change |
 | 8 | No pull request yet, `a/feat/sms-campaigns` (waves) | SMS in campaigns and flows (wave 41). Contains 299 | 20270413100000 on | A WhatsApp reply no longer marks people of Instagram campaigns as replied; those people no longer count in the WhatsApp daily tier | Sending, fixes and report sweep built, last review running; then flows and screens |
 | 9 | No pull request yet, `a/feat/a03-find-tools` (backlog) | A03 part 1: find chats, shared views, arrange the inbox, alerts. Contains 6 | 20270413200000 to 200500 | None known | Server side built and reviewed; alerts screens built; joined with 6 and pushed (09fce87eb), 1,800 database tests pass on this computer; list and menu screens being built |
-| 10 | No pull request yet, `a/feat/a04-close-and-rules` (backlog) | A04 part 1: closing reasons, labels, inbox rules. Contains 6 | 20270413210000 on | None known | Server side being built |
+| 10 | No pull request yet, `a/feat/a04-close-and-rules` (backlog) | A04 part 1: closing reasons, labels, inbox rules. Contains 6 | 20270413210000 on | None known | Closing built on the server, pushed, joined with 9, in review; rules and labels next, then screens |
 
 ## Live already
 
