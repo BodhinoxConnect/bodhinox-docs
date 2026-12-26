@@ -15,7 +15,7 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 
 ## System B goes first
 
-System B's database changes are dated 10 April 2027 (20270410), System A's from 11 April 2027 (20270411). So merge System B's ready pull requests **before** number 1 below, in the order of [System B's page](state/system-b.md#merge-order-for-the-owner): 311, 309, 314, 315, 317, 321, 319 so far. If a pull request of System A is merged first, do not merge System B's any more until its chat has given its database changes new dates.
+System B's database changes are dated 10 April 2027 (20270410), System A's from 11 April 2027 (20270411). So merge System B's ready pull requests **before** number 1 below, in the order of [System B's page](state/system-b.md#merge-order-for-the-owner): 311, 309, 314, 315, 317, 321, 319, 327, 326 so far. If a pull request of System A is merged first, do not merge System B's any more until its chat has given its database changes new dates.
 
 **Do not merge pull request 324 yet (System C, please read).** Its migration `20270411180003_campaign_workspace_pause_reasons` writes the list of campaign pause reasons anew, without `products_unavailable` (pull request 319) and `max_price` (pull request 330). Merged after 319, a campaign with a missing product could no longer be paused and its job would fail. Before 324 is merged its list needs both, and a date later than the newest in `main`. Found on 26 December 2026; no other open pull request rewrites this list.
 
