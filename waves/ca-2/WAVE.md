@@ -14,9 +14,9 @@
 |---|---|---|---|
 | [ca2-a](ca2-a.md) | Captured fields and approval | L | Code done, tested and pushed (15f975f7). 100 test calls not checked |
 | [ca2-b](ca2-b.md) | In-call actions | L | Code done, tested and pushed (39ce223a9). Real calls not checked |
-| [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Being built |
-| [ca2-d](ca2-d.md) | Language packs and words | M | Not started |
-| [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | Not started |
+| [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Built, tests pass, browser tests running |
+| [ca2-d](ca2-d.md) | Language packs and words | M | Built, last review |
+| [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | Designed, not started |
 
 ## Decisions
 
