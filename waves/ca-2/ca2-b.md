@@ -15,15 +15,20 @@ In-call actions
 
 ## Done, with proof
 
-Nothing yet.
+- Server part: 5 commits up to e3a9d16eb (local). 29 new database tests and the related ones pass. Full suite, build and browser: not checked.
+- Settings screen: 7c5d2b5b7 (local). Browser: not checked.
+- Second review of the server part: done; its six points are being fixed.
 
 ## Left
 
-Everything in Design.
+Review fixes, the voice service part, merge of the new CA-1, full tests, push.
 
 ## Decisions
 
-None yet.
+- Real phone calls get no actions until the owner decides how a call is proven while it runs: Plivo's record comes only after the end. WhatsApp calls (CA-6) can act; browser tests only simulate.
+- The AI never writes into a chat that is assigned to staff.
+- A task made for an unknown caller is tied to its call and goes with it (erasure and retention).
+- Limits per call: 40 actions, 10 changes, 3 WhatsApp texts [assumed].
 
 ## Next step
 
