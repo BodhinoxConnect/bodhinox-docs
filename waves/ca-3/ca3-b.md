@@ -24,7 +24,7 @@ Line onboarding
 - Job 6, fallback in the voice service: b442cd33a. 1,096 tests, ruff and mypy pass. Second review done, nothing left. Real calls: not checked.
 - Job 9, staff console: bd94f0bd6, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Not opened in a browser yet.
 - Job 8, customer screens: 9a57629ab, with Spanish, Portuguese, Korean and Hindi. 240 component tests and 5 of 5 new browser tests pass. Second review and recheck done, nothing left.
-- Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review running.
+- Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review done: no double charge, no negative balance and no deadlock in 40 rounds of parallel runs; its remarks are being worked in.
 - All eight parts are joined: 4f717970e, on this laptop only. Typecheck and 2,550 unit tests of the calling, console, settings and language parts pass. Database, browser and full tests of the joined code: not run yet.
 
 ## Left
@@ -38,6 +38,8 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 - Every line has a fallback: a spoken message and a task for staff. Forwarding only to a number that staff have tested, never when the balance or a limit stops the call.
 - Number rent comes only from free money in the ca3-a ledger, once per line and month. No price means no rent. A number is never given back automatically.
 - Only a super admin can record the AI calling declaration.
+- Late payment of the monthly price: once calls were stopped, the paid month starts 7 days before the payment. The customer pays for the days the line worked and does not lose most of a month.
+- The monthly price is asked only when a price per minute is set too, because only then can a customer add money.
 
 ## Next step
 
