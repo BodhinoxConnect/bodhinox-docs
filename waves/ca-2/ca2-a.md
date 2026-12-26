@@ -1,6 +1,6 @@
 # ca2-a: Captured fields and approval
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Being built
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Code done, tested and pushed. Test calls not checked
 
 ## Goal
 
@@ -15,11 +15,19 @@ Captured fields and approval
 
 ## Done, with proof
 
-Server part and screens: commits 560cdfc4, 849af710, ff3d8bfd and e3cd0206, not pushed yet. Two second reviews done, findings fixed. Calling browser tests: 11 of 11. First numbers: Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
+Commit 15f975f7 on `d/feat/ai-calling-agent-ca2`, pushed 26 December 2026. Three second reviews, findings fixed.
+
+| Check | Result |
+|---|---|
+| Unit tests | 23,178 passed |
+| Database tests | 5,935 passed, 11 skipped; all calling, contacts, needs review and tenancy ones again on the final code: 720 passed |
+| Typecheck, lint, production build | Passed. Lint and build ran after the last code change |
+| Calling browser tests | 11 of 11 |
 
 ## Left
 
-Put it on top of CA-1 9fc49423, fit it to custom staff roles (approving a value also needs the right to change contacts), full tests, push. Then 100 CA-0 test calls for "Done when".
+- 100 CA-0 test calls for "Done when": not checked, needs the accounts.
+- Quality of a real AI model, native check of the translations, a real screen reader: not checked.
 
 ## Decisions
 
@@ -27,6 +35,8 @@ Put it on top of CA-1 9fc49423, fit it to custom staff roles (approving a value 
 - 26 December 2026: a value counts as confirmed only when the agent asked for that value alone and the caller plainly said yes. When unsure, staff decide. Automatic writes will be rare; measure on the 100 test calls before loosening the rule.
 - For ca2-c: the agent prompt must read back one value at a time.
 
+- 26 December 2026: with custom staff roles, reading the values needs View on contacts; approving, rejecting, undoing and turning automatic writing on need Use on contacts.
+
 ## Next step
 
-Finish the update to CA-1 9fc49423, then full tests and push on `d/feat/ai-calling-agent-ca2`.
+Run the 100 test calls when the accounts exist. Build goes on with [ca2-b](ca2-b.md).

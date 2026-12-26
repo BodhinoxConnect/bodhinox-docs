@@ -12,8 +12,8 @@
 
 | Feature | What it is | Size | Status |
 |---|---|---|---|
-| [ca2-a](ca2-a.md) | Captured fields and approval | L | Built and reviewed (e3cd0206); being put on top of CA-1 9fc49423, not pushed yet |
-| [ca2-b](ca2-b.md) | In-call actions | L | Not started |
+| [ca2-a](ca2-a.md) | Captured fields and approval | L | Code done, tested and pushed (15f975f7). 100 test calls not checked |
+| [ca2-b](ca2-b.md) | In-call actions | L | Being built: server part |
 | [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Not started |
 | [ca2-d](ca2-d.md) | Language packs and words | M | Not started |
 | [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | Not started |
@@ -24,4 +24,4 @@
 
 ## Next step
 
-Start with ca2-a. First steps: [HANDOFF.md](../ca-1/HANDOFF.md), Part 2.
+Build ca2-b, then ca2-c. State and first steps: [HANDOFF.md](../ca-1/HANDOFF.md), Part 2.

@@ -8,8 +8,8 @@
 
 | Branch | What it is | State |
 |---|---|---|
-| `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 9fc49423, with custom staff roles (pull request 298). `main` has since moved on by pull request 304; it comes in after ca2-a. No pull request yet. A real call: not checked |
-| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a: server part, screens and second review done (e3cd0206), in `C:\Dev\bodhinox_voice_ca2`. Now being put on top of CA-1 9fc49423 and fitted to custom staff roles. Not pushed yet |
+| `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 9fc49423, with custom staff roles (pull request 298). Pull requests 301 and 304 from `main` are being brought in now. No pull request yet. A real call: not checked |
+| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a done, tested and pushed: 15f975f7, on top of CA-1 9fc49423, in `C:\Dev\bodhinox_voice_ca2`. ca2-b being built there. No pull request yet |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
 | `d/fix/dev-reload-loop` | Stops the endless page reload in local development | To finish. Pushed, 70903f9b. No pull request yet. Tests not checked |
 | `fix/recording-play-audit` | Logs every play of a call recording | Pull request 269 is open. No conflicts with `main` |
@@ -19,7 +19,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Finish ca2-a: fit it to custom staff roles, full tests, push. Then bring in the newest `main` once, then ca2-b. Follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
+Bring the newest `main` into CA-1, test and push. At the same time build ca2-b: server part, then voice service and screens. Follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
 
 ## Waiting for the owner
 

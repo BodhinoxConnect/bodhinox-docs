@@ -15,7 +15,7 @@ This repo is public. Prices, legal notes and the owner's open business questions
 | Branch | Folder | State |
 |---|---|---|
 | `main` | `C:\Dev\bodhinox_chat` | 41b7a43c, same as GitHub, clean |
-| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | CA-1 code part done. 9fc49423, pushed, with `main` up to pull request 298; pull request 304 still to bring in, no pull request yet, not in `main` |
+| `d/feat/ai-calling-agent-ca1` | `C:\Dev\bodhinox_voice_menu` | CA-1 code part done. 9fc49423, pushed, with `main` up to pull request 298; pull requests 301 and 304 are being brought in, no pull request yet, not in `main` |
 | `d/feat/voice-bakeoff-tools` | `C:\Dev\bodhinox_voice_bakeoff` | CA-0 test tools, 18f38c43. Only on System D. Tests not checked |
 | `d/fix/dev-reload-loop` | none | 70903f9b, pushed, no pull request, tests not checked |
 | `fix/recording-play-audit` | none | Pull request 269, open. Waits for the owner |

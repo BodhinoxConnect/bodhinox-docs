@@ -1,6 +1,6 @@
 # ca2-b: In-call actions
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Being built
 
 ## Goal
 
@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Server part on `d/feat/ai-calling-agent-ca2`, then the voice service and the settings screen, second review, tests, push.
