@@ -16,8 +16,8 @@ Wallet and metering
 ## Done, with proof
 
 - Design checked against the CA-2 code (dab7661f7), 26 December 2026. Kept on System D's laptop.
-- Job 1, database: ba3c5d355, 68407dfc2 (this laptop only). Wallet tests 23 of 23, tenant isolation sweep 46 of 46, typecheck passes. Second review and full tests still to come.
-- Job 2, hold and settling: 859926ac3, 072dd9d27 (this laptop only). 34 of 34 new database tests, 16 existing database test files and 283 unit tests pass. Second review running.
+- Job 1, database: ba3c5d355, 68407dfc2 (this laptop only). Wallet tests 23 of 23, tenant isolation sweep 46 of 46, typecheck passes. Full tests still to come.
+- Job 2, hold and settling: 859926ac3, 072dd9d27 (this laptop only). 34 of 34 new database tests, 16 existing database test files and 283 unit tests pass. Full tests still to come.
 - Job 3, top-up: 90e63021e, ec726c161 (this laptop only). 20 of 20 new database tests, the existing billing tests and the typecheck pass, with a stand-in for the payment company. Real payments not checked.
 
 ## Left
@@ -43,4 +43,5 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 
 ## Next step
 
-Jobs 4 and 5 are being built. Then job 6.
+- Jobs 1 to 3 had their second review on 26 December 2026; its remarks are being worked in before anything is pushed.
+- Jobs 4 and 5 are being built. Then a second review of them, and job 6.

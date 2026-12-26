@@ -27,7 +27,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-ca3-a, the prepaid balance, on its own branch: finish hold, settling and top-up, then console and screens. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+ca3-a, the prepaid balance, on its own branch: work in the review of hold, settling and top-up, finish console and screens, then documents and full tests. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
