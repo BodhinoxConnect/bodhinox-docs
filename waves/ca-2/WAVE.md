@@ -14,7 +14,7 @@
 |---|---|---|---|
 | [ca2-a](ca2-a.md) | Captured fields and approval | L | Code done, tested and pushed (15f975f7). 100 test calls not checked |
 | [ca2-b](ca2-b.md) | In-call actions | L | Code done, tested and pushed (39ce223a9). Real calls not checked |
-| [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Built, tests pass, browser tests running |
+| [ca2-c](ca2-c.md) | Context, memory and the spoken prompt | M | Code done, tested and pushed (12996bc57). Real model not checked |
 | [ca2-d](ca2-d.md) | Language packs and words | M | Built, last review |
 | [ca2-e](ca2-e.md) | Surfaces and housekeeping | M | Designed, not started |
 
@@ -24,4 +24,4 @@
 
 ## Next step
 
-Build ca2-c, then ca2-d and ca2-e. State and first steps: [HANDOFF.md](../ca-1/HANDOFF.md), Part 2.
+Finish the tests of ca2-d, then build ca2-e. State and first steps: [HANDOFF.md](../ca-1/HANDOFF.md), Part 2.

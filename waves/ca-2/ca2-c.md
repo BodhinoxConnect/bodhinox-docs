@@ -1,6 +1,6 @@
 # ca2-c: Context, memory and the spoken prompt
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Built, in the last review; full tests not run yet
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Code done, tested and pushed (12996bc57). Real model and native readers not checked
 
 ## Goal
 
@@ -16,10 +16,11 @@ Context, memory and the spoken prompt
 
 - Voice service: spoken prompt, tone rules, read-back forms, earlier calls and fields to ask for. 746 tests, ruff and mypy pass at c00b22a9a.
 - App: earlier calls, fields to ask for and the date in `session`; a missing hand-off alert is made again. Related unit (166) and database tests (88) and the typecheck pass at 12996bc57.
+- Full run at 12996bc57: typecheck, lint and build pass. Unit 23,359 passed, one time-out passed alone. Database 6,022 passed, one chance failure passed on repeat (`meta-sync-job.integration.test.ts`). Load 36 passed. Browser: 71 passed, 2 more on their second try (first page load too slow).
 
 ## Left
 
-Recheck of the last fixes, full tests, build, browser tests, push. Not checked: how the real model behaves; native Hindi and Telugu readers.
+Nothing to build. Not checked: how the real model behaves; native Hindi and Telugu readers.
 
 ## Decisions
 
@@ -31,6 +32,6 @@ Recheck of the last fixes, full tests, build, browser tests, push. Not checked: 
 
 ## Next step
 
-Recheck of the fixes, full tests, push.
+None here. Go on with [ca2-d](ca2-d.md).
 
 Also in this feature: three small hand-off corrections from the ca2-b review (workspaces without tasks). Details are in the build design on this laptop.
