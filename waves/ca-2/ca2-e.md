@@ -21,7 +21,7 @@ Surfaces and housekeeping
 
 ## Left
 
-Second reviews of the server part and of the screens (running). Then full tests, browser tests, push. Not checked: a real call, native readers of the new texts.
+Both second reviews found no leak; their findings are fixed (dab7661f7, bc5eaa5aa) and are being rechecked. Then full tests, browser tests, push. Not checked: a real call, native readers of the new texts.
 
 ## Decisions
 
