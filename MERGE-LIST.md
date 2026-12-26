@@ -32,6 +32,8 @@ System B's database changes are dated 10 April 2027 (20270410), System A's from 
 | 9 | No pull request yet, `a/feat/a03-find-tools` (backlog) | A03 part 1: find chats, shared views, arrange the inbox, alerts. Contains 6 | 20270413200000 to 200500 | None known | Server side built and reviewed; alerts screens built; joined with 6; list and menu screens built and pushed (741be981b); 1,800 database and 1,957 unit tests pass on this computer; chat screens being built, then a review and the pull request |
 | 10 | No pull request yet, `a/feat/a04-close-and-rules` (backlog) | A04 part 1: closing reasons, labels, inbox rules. Contains 6 | 20270413210000 on | None known | Server side built and pushed (e6c6989be), joined with 9; reviewed, no serious fault, fixes running; then screens |
 
+**Dates for what comes after number 10,** agreed by both chats of System A on 26 December 2026: `20270413220000` to `20270413235959` belongs to the backlog chat, in this merge order: A03 part 2, A04 part 2, A04 part 3, A06. The SMS branch (number 8) stays at or below `20270413199999`. Wave 42 starts at `20270414`; if it is ready to merge first, the backlog's pull requests get new dates and move behind it.
+
 ## Live already
 
 - Pull requests 304 and 301 (A01) were merged before the rule. Both are live since 26 December 2026 (web and worker SUCCESS on 8da85562c), switches off.
