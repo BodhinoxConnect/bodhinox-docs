@@ -47,4 +47,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 ## Next step
 
 - Jobs 1 to 3 had their second review on 26 December 2026; its remarks are worked in and rechecked. Runbook: a part refund before the credit needs a credit by staff.
-- Job 4 was reviewed on 26 December 2026; 14 of 16 remarks are closed, the rest and four new ones are being worked in. Job 5 is being reviewed; 8 Indian languages of the staff texts are left (Arabic, German, French and Chinese show the staff console in English on `main` too). Then job 6.
+- Job 4 was reviewed on 26 December 2026; all remarks are worked in (last: 4538f94f9), last recheck running. Job 5 is being reviewed; 8 Indian languages of the staff texts are left (Arabic, German, French and Chinese show the staff console in English on `main` too). Then job 6.
