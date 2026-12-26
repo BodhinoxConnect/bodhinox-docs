@@ -12,7 +12,7 @@
 | `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a and ca2-b done, tested and pushed: 39ce223a9. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. ca2-c is built on this laptop (12996bc57) and in its last review; full tests, build and browser tests not run yet. Merge after CA-1. Pull request waits for the GitHub sign-in |
 | `d/feat/ai-calling-agent-ca2-d` | ca2-d, language packs and words | Voice service part being built, on this laptop only. Goes into the CA-2 branch when done |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
-| `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Being built, on this laptop only |
+| `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
 | `d/fix/dev-reload-loop` | Stops the endless page reload in local development | Pushed, b9d6e906b, level with `main` 8da85562c. Typecheck, lint and the config tests (33) pass. Build and full suite not checked. Pull request waits for the GitHub sign-in |
 | `fix/recording-play-audit` | Logs every play of a call recording | Pushed, 26a1bdab7, level with `main` 8da85562c. Pull request 269 is open. Typecheck, lint, 141 call tests and 105 recording database tests pass. Build and full suite not checked here |
@@ -26,7 +26,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Recheck the ca2-c fixes, run its full tests and push. Finish ca2-d, then ca2-e. Finish, test and push `d/fix/hide-indian-digits`. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+Recheck the ca2-c fixes, run its full tests and push. Finish ca2-d, then ca2-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
