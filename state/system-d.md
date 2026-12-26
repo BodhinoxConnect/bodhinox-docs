@@ -11,8 +11,8 @@
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 9fc49423, with custom staff roles (pull request 298). Pull requests 301 and 304 from `main` are being brought in now. No pull request yet. A real call: not checked |
 | `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a done, tested and pushed: 15f975f7, on top of CA-1 9fc49423, in `C:\Dev\bodhinox_voice_ca2`. ca2-b being built there. No pull request yet |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
-| `d/fix/dev-reload-loop` | Stops the endless page reload in local development | To finish. Pushed, 70903f9b. No pull request yet. Tests not checked |
-| `fix/recording-play-audit` | Logs every play of a call recording | Pull request 269 is open. No conflicts with `main` |
+| `d/fix/dev-reload-loop` | Stops the endless page reload in local development | Pushed, b9d6e906b, level with `main` 8da85562c. Typecheck, lint and the config tests (33) pass. Build and full suite not checked. Pull request waits for the GitHub sign-in |
+| `fix/recording-play-audit` | Logs every play of a call recording | Pushed, 26a1bdab7, level with `main` 8da85562c. Pull request 269 is open. Typecheck, lint, 141 call tests and 105 recording database tests pass. Build and full suite not checked here |
 | `feat/voice-ca1`, `-ca1-full`, `-ca1a` to `-ca1e`, `feat/ai-voice-ca1` | Older copies of CA-1 | To drop, when the owner agrees. Saved in the backup |
 
 Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (stopped by the owner)", is kept and backed up.
