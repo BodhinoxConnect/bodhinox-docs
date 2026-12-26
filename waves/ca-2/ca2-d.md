@@ -17,6 +17,8 @@ Language packs and words
 - Voice service: names spoken as the workspace spells them, codes digit by digit, writing rules per language, health and emergency rule. 959 tests, ruff and mypy pass at 5f2e7eb0e; review findings closed.
 - App: word list with its settings block and two migrations, safety word lists for calls, more ways to say yes and no. Related tests and typecheck pass at 337808fb0.
 
+- Second round of corrections: aa4ea57e9 and b5d7eb9b5. 1,827 related unit tests, 146 database tests and the typecheck pass.
+
 ## Left
 
 Closing the review of the app part, then full tests, build, browser tests, push. Not checked: real sound, native readers, how the real model follows the rules.
@@ -28,6 +30,8 @@ Closing the review of the app part, then full tests, build, browser tests, push.
 - One list of at most 30 words in the voice settings instead of two tables, shown in Settings > AI phone calls.
 - The new safety word lists are for voice only, so live chats do not change.
 - New spoken rule: no medical advice; in an emergency, say to call 112. The owner confirms the sentence.
+- A summary is remembered for later calls only when the reading model says there was no danger in the call, and the word list agrees. One additive column, `remember`.
+- Before automatic writing of fields is offered to anybody, the "agreed" check needs another round: a new value that only the agent names, and corrections without a no. Until then staff approve every field.
 - Every Hindi and Telugu list is marked "not checked yet" until a native reader has read it.
 
 ## Next step
