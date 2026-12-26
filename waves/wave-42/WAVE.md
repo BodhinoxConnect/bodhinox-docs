@@ -1,12 +1,12 @@
 # Wave 42
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** In progress. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Not started | - |
+| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | In progress | - |
 | [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Not started | - |
 
 ## Plan
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. After wave 41 is merged: start v2.3-d with its tests for out-of-order reports.
+v2.3-d is being built on branch `a/feat/send-fallback` (see its page), then v2.3-e.
