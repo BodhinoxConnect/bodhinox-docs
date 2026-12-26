@@ -1,6 +1,6 @@
 # ca2-e: Surfaces and housekeeping
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Designed against the code, building starts after ca2-d
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Being built on `d/feat/ai-calling-agent-ca2-e`, on this laptop only
 
 ## Goal
 
@@ -14,11 +14,11 @@ Surfaces and housekeeping
 
 ## Done, with proof
 
-Nothing yet.
+- Webhook events and samples (fd1f0f4a1), AI calls in the outside-CRM log (e73a3782e), calls of one chat and the 30-day statistics (8e98570f2), contact timeline (676fef4aa). 140 database tests in nine files, 2,771 related unit tests and the typecheck pass.
 
 ## Left
 
-Everything in Design.
+End of a call: events, CRM job, emergency alert, erasure (being built). Version check of the three lists (being built). Screens, texts and docs. The webhook settings screen must hide the three voice events while voice is off. Then a second review, full tests, push.
 
 ## Decisions
 
@@ -31,4 +31,4 @@ Everything in Design.
 
 ## Next step
 
-Three jobs after ca2-d is closed: end of a call; CRM log, webhooks and lists; settings and screens.
+Finish the end of a call and the version check, then the screens.
