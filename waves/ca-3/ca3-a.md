@@ -1,6 +1,6 @@
 # ca3-a: Wallet and metering
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** In progress
 
 ## Goal
 
@@ -15,16 +15,32 @@ Wallet and metering
 
 ## Done, with proof
 
-Nothing yet.
+- Design checked against the CA-2 code (dab7661f7), 26 December 2026. Kept on System D's laptop.
 
 ## Left
 
-Everything in Design.
+One pull request, alone, on `d/feat/ai-calling-agent-ca3-a`:
+
+1. Database: tables, ledger rules, platform functions.
+2. Hold before the answer, and settling.
+3. Top-up through the existing payment window.
+4. Platform console: price, usage report, balance of a workspace.
+5. Customer screens, notices, 17 languages.
+6. Documents, full tests, second review.
 
 ## Decisions
 
-None yet.
+- The balance is stored, and the database refuses a balance below zero. Only a new row in the append-only ledger changes it.
+- The whole longest call is held before the call is answered, so a balance never ends during a call. A low balance makes the call shorter; below 2 minutes it is refused.
+- A call is charged once, in a job, after the phone company confirms it, by the smaller of the two lengths. Never charged: browser tests, unanswered calls, failures on our side, calls that are not confirmed.
+- Top-up is a one-time payment order in the existing payment window, not an add-on: an add-on is billed later, so it would be credit. Only the signed webhook credits it.
+- Shadow metering needs no table; it is a report from stored rows. `voice_seconds` in the usage ledger is left out, because `voice_calls` has it.
+- Without a price, or with the switch off, calls behave as today and nothing is charged. No price is written in code or documents.
+
+## Not checked
+
+Real payment events, what a refused caller hears, real call lengths, and the match with the bills within 3%.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Job 1, the database.
