@@ -25,7 +25,7 @@ Line onboarding
 - Job 9, staff console: bd94f0bd6, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Not opened in a browser yet.
 - Job 8, customer screens: 9a57629ab, with Spanish, Portuguese, Korean and Hindi. 240 component tests and 5 of 5 new browser tests pass. Second review and recheck done, nothing left.
 - Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review running.
-- All eight parts are joined: 77c79e071, on this laptop only. Tests of the joined code: running.
+- All eight parts are joined: 4f717970e, on this laptop only. Typecheck and 2,550 unit tests of the calling, console, settings and language parts pass. Database, browser and full tests of the joined code: not run yet.
 
 ## Left
 
