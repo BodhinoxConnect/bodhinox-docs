@@ -13,7 +13,7 @@
 | `d/feat/ai-calling-agent-ca2-d`, `-ca2-e` | Work branches of CA-2, on this laptop only | Done. All their commits are in the CA-2 branch |
 | `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | Code done, tested and pushed: 649358b1e. It contains CA-2 9dc3a57b7 and `main` 8da85562c. Merge after CA-2. Pull request waits for the GitHub sign-in. Real payments and real calls: not checked |
 | `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | Code done, tested and pushed: d308bb0a8. It contains ca3-a 649358b1e and `main` 8da85562c. Merge after ca3-a. Pull request waits for the GitHub sign-in. Real numbers and calls: not checked |
-| `d/feat/ai-calling-agent-ca3-d1` | ca3-d, first half: do-not-call list, opt-out in the call, complaints, terms | On this laptop only. Jobs 1, 2 and 4 to 7 built and joined (80b880da3); reviews, the list and complaints for our staff in progress |
+| `d/feat/ai-calling-agent-ca3-d1` | ca3-d, first half: do-not-call list, opt-out in the call, complaints, terms | On this laptop only. Jobs 1 to 10 of 11 built and joined; languages, documents and last fixes in progress |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -29,7 +29,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-ca3-d, first half, on its own branch: finish and review jobs 2, 3, 6, 7 and 8, then the screens, languages and the full test run ([ca3-d](../waves/ca-3/ca3-d.md)). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+ca3-d, first half, on its own branch: languages and documents, a review of the whole, the full test run, then push ([ca3-d](../waves/ca-3/ca3-d.md)). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
