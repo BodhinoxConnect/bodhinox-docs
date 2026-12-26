@@ -14,11 +14,12 @@ Language packs and words
 
 ## Done, with proof
 
-Nothing yet.
+- Voice service: names spoken as the workspace spells them, codes digit by digit, writing rules per language, health and emergency rule. 959 tests, ruff and mypy pass at 5f2e7eb0e; review findings closed.
+- App: word list with its settings block and two migrations, safety word lists for calls, more ways to say yes and no. Related tests and typecheck pass at 337808fb0.
 
 ## Left
 
-Everything in Design.
+Closing the review of the app part, then full tests, build, browser tests, push. Not checked: real sound, native readers, how the real model follows the rules.
 
 ## Decisions
 
@@ -31,4 +32,4 @@ Everything in Design.
 
 ## Next step
 
-Voice service part on `d/feat/ai-calling-agent-ca2-d`; the app part after ca2-c is pushed. Then review and full tests.
+Close the review of the app part on `d/feat/ai-calling-agent-ca2-d`, bring in `d/fix/hide-indian-digits`, full tests, then into the CA-2 branch.
