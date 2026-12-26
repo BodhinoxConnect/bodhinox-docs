@@ -1,6 +1,6 @@
 # ca2-c: Context, memory and the spoken prompt
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** M | **Status:** Designed against the code, building starts after ca2-b is pushed
 
 ## Goal
 
@@ -22,8 +22,12 @@ Everything in Design.
 
 ## Decisions
 
-None yet.
+- 26 December 2026: the prompt stays in the Python voice service (`services/voice/voice_service/prompt.py`), because the voice, the opener and the action notes exist only there. No `src/lib/voice/prompt.ts`. The app sends data; the service owns rules and fences.
+- The knowledge digest exists since CA-1. Missing and to build: short summaries of the newest 2 earlier AI calls, the fields to ask for, one question per turn, tone rules, and a read-back that the check of ca2-a accepts.
+- Memory goes only to a call whose caller is proven and whose agent may look up customer facts. Today that is no live call; it starts with WhatsApp calls (CA-6).
+- Never in memory: staff notes, staff chat summaries, phone, address, payment data. The last chat is not included; decide with CA-6.
+- `session` gets two optional fields, `memory` and `capture_goals`. No migration. Either side can be deployed first.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Two jobs on `d/feat/ai-calling-agent-ca2`: the app side, then the voice service. Then review, full tests, push.
