@@ -15,7 +15,7 @@ Order: medium features first (B01 to B18), as the owner asked, then small, then 
 | B03 | Bookings and other selling | 6 medium | Designed: 330 is built next, the other five are off or wait, see [B03.md](B03.md) |
 | B04 | Campaigns: sending control | 6 medium | Designed: [B04](B04.md), not built |
 | B05 | Campaigns: more message types | 7 medium | Designed: [B05](B05.md), not built. To build: 70, 73, 69. Not possible: 93. Owner decides: 94, 80, 91 |
-| B06 | Reports: team, customers and spend | 6 medium | Not started |
+| B06 | Reports: team, customers and spend | 6 medium | Being designed |
 | B07 | Reports: clicks, bots and posts | 7 medium | Not started |
 | B08 | Instagram: triggers and account safety | 6 medium | Not started |
 | B09 | Instagram: richer messages, and link page | 7 medium | Not started |
