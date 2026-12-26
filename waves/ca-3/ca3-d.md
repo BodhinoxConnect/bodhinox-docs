@@ -1,6 +1,6 @@
 # ca3-d: Compliance gate
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** M | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** M | **Status:** First half in progress
 
 ## Goal
 
@@ -18,12 +18,17 @@ Nothing yet.
 
 ## Left
 
-Everything in Design.
+First half, for calls in, on `d/feat/ai-calling-agent-ca3-d1` (this laptop only, starts from ca3-b d308bb0a8): 1 database; 2 opt-out in the call, app side; 3 list, erasure and keeping time; 4 opt-out by voice in the voice service; 5 opt-out by key 9; 6 terms and sector question; 7 complaints of the workspace; 8 complaints for our staff; 9 customer screens; 10 console; 11 languages and documents.
+
+Second half, with outgoing calls: the gate that every dial must pass.
 
 ## Decisions
 
-None yet.
+- The do-not-call list is kept by phone number, so it also covers callers who are no contact.
+- Somebody on the list who calls in is still answered.
+- WhatsApp opt-out and do-not-call are two separate wishes.
+- A line of a customer cannot go live before the calling terms are accepted. The text comes from the owner.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Job 1, database.
