@@ -9,10 +9,10 @@
 | Chat | Work | State |
 |---|---|---|
 | Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | LIVE 26 December 2026: web and worker SUCCESS on Railway. [Pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Left: the Facebook Page check on a test Page with two people (docs/deployment/railway.md) |
-| Waves | Wave 50 (custom roles), branch `a/feat/custom-roles` | Merged as bc97b00bb on 26 December 2026 ([pull request 298](https://github.com/BodhinoxConnect/bodhinox_chat/pull/298)), switch off, tag live-before-wave-50-2026-12-26, backup before-wave-50-2026-12-26. Going live: main's own tests are running, then check web and worker on Railway |
+| Waves | Wave 50 (custom roles), branch `a/feat/custom-roles` | Merged as bc97b00bb on 26 December 2026 ([pull request 298](https://github.com/BodhinoxConnect/bodhinox_chat/pull/298)), switch off, tag live-before-wave-50-2026-12-26, backup before-wave-50-2026-12-26. LIVE 26 December 2026: web and worker SUCCESS on Railway |
 | Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server, screens and translations built, draft [pull request 299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299). Screen and server fixes done, main merged in (d1cf23674). Recheck passed. Full GitHub tests running; release after wave 51 |
 | Waves | Wave 51, first part (public API additions, v3.2-e), branch `a/feat/api-v1-extras` on top of wave 50's branch | Bulk contact update built (f13e03f5f) and reviewed, small fixes to come; files built (8211b71b9) and reviewed; lists, segments and documents built (29ce1722e) and reviewed; fixes from the first two reviews done (62355e4c6) and rechecked; fixes for lists and segments in progress. Changes `src/app/api/v1/`, `src/lib/api/v1/`, `src/lib/api-keys/`, contact erasure and retention. Merges after wave 50 |
-| Waves | Wave 51, second part (team leads, billing admin, roles screen, v3.2-b), branch `a/feat/team-leads-roles` | Server side built (dd754a44d), review running; screen fixes for custom roles in progress, then the roles screen. Changes `src/lib/inbox/inbox-scope.ts`, `src/lib/teams/`, `src/lib/notifications/emit.ts`, team reports |
+| Waves | Wave 51, second part (team leads, billing admin, roles screen, v3.2-b), branch `a/feat/team-leads-roles` | Server side built and reviewed (dd754a44d), small fixes to come; screen fixes for custom roles in progress, then the roles screen. Changes `src/lib/inbox/inbox-scope.ts`, `src/lib/teams/`, `src/lib/notifications/emit.ts`, team reports |
 | Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
 
 The owner started the waves on 26 December 2026: "finish all these waves with out my permission please proceed". All 13 waves are planned; order, shared files and migration dates are in [BUILDING.md](../BUILDING.md). RCS (v2.3-h) stays on hold.
@@ -39,7 +39,7 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-**Waves chat:** check wave 50 on Railway, finish and release wave 51, then wave 40. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
+**Waves chat:** finish and release wave 51, then wave 40. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
