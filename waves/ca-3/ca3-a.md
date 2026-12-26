@@ -19,12 +19,12 @@ Wallet and metering
 - Job 1, database: ba3c5d355, 68407dfc2 (this laptop only). Wallet tests 23 of 23, tenant isolation sweep 46 of 46, typecheck passes. Full tests still to come.
 - Job 2, hold and settling: 859926ac3, 072dd9d27 (this laptop only). 34 of 34 new database tests, 16 existing database test files and 283 unit tests pass. Full tests still to come.
 - Job 3, top-up: 90e63021e, ec726c161 (this laptop only). 20 of 20 new database tests, the existing billing tests and the typecheck pass, with a stand-in for the payment company. Real payments not checked.
+- Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review running.
 
 ## Left
 
 One pull request, alone, on `d/feat/ai-calling-agent-ca3-a`:
 
-4. Platform console: price, usage report, balance of a workspace.
 5. Customer screens, notices, 17 languages.
 6. Documents, full tests, second review.
 
@@ -44,4 +44,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 ## Next step
 
 - Jobs 1 to 3 had their second review on 26 December 2026; its remarks are being worked in before anything is pushed.
-- Jobs 4 and 5 are being built. Then a second review of them, and job 6.
+- Job 4 is being reviewed, job 5 is being built. Then its review, and job 6.
