@@ -19,10 +19,11 @@ In-call actions
 - Settings screen up to d33288167, reviewed. 307 related tests pass. Browser: not checked.
 - Voice service up to 2533e6a2f, reviewed once; the later fixes are not reviewed. 680 tests, ruff and mypy pass in Linux.
 - Live providers and real calls: not checked.
+- Four small fixes in a5d634290, and CA-1 96d8cf82e (level with `main` 8da85562c) merged in 7c88880dd. On the merged code: typecheck clean, 1,559 related database tests and 2,680 unit tests pass; every message text of both sides is kept in all 17 languages.
 
 ## Left
 
-Four small fixes, the merge with CA-1 96d8cf82e, full tests, build, browser tests, push. Later, with ca2-a: two admins who save the same agent's settings at once can overwrite each other.
+Running on 26 December: one fix in the voice service (the goodbye waits for a running action), a second review of the merge, full tests and build. Then browser tests and push. Later, with ca2-a: two admins who save the same agent's settings at once can overwrite each other.
 
 ## Decisions
 
@@ -33,4 +34,4 @@ Four small fixes, the merge with CA-1 96d8cf82e, full tests, build, browser test
 
 ## Next step
 
-Merge CA-1 into `d/feat/ai-calling-agent-ca2`, full tests, push, pull request.
+When the full tests and the review are green: browser tests, push, pull request.
