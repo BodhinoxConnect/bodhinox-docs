@@ -23,7 +23,8 @@ Line onboarding
 - Job 7, customer routes: b22c7a508. 66 database tests, 1,889 unit tests and 94 route tests pass; second review done, nothing left.
 - Jobs 1, 2, 5 and 7 are joined on the branch: c45555488, typecheck passes. All of this is on this laptop only.
 - Job 6, fallback in the voice service: b442cd33a on a work branch. 1,096 tests, ruff and mypy pass. Second review done, nothing left. Not joined yet. Real calls: not checked.
-- Job 9, staff console: 2fb4d9c2d on a work branch. 13 database tests pass; 4 unit tests wait for the translations. Second review running. Not opened in a browser yet.
+- Job 9, staff console: 2fb4d9c2d on a work branch. 13 database tests pass; 4 unit tests wait for the translations. Second review done, fixes being made. Not opened in a browser yet.
+- Job 8, customer screens: 3d2de22a3 on a work branch. 2,010 unit tests pass and 4 wait for the translations; 5 of 5 new browser tests, wallet 6 of 6, calls 12 and 1 on a second try. Second review running.
 
 ## Left
 
@@ -39,4 +40,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Job 4 (number rent) and job 8 (customer screens) are being built, job 9 (staff console) is in review. Then jobs 3 and 10, translations, a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
+Job 4 (number rent) is being built; jobs 8 (customer screens) and 9 (staff console) are built and in review. Then jobs 3 and 10, translations, a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
