@@ -26,7 +26,8 @@ Line onboarding
 - Job 8, customer screens: 9a57629ab, with Spanish, Portuguese, Korean and Hindi. 240 component tests and 5 of 5 new browser tests pass. Second review and recheck done, nothing left.
 - Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review done: no double charge, no negative balance and no deadlock in 40 rounds of parallel runs; its remarks are worked in (9feb2b41f): 507 tests on the real database and 2,418 unit and language tests pass. Recheck done, nothing left (2d7b442c9).
 - Job 3, operator steps and the gate for outgoing calls: ea800a3b2 on a work branch. 430 database tests (28 new) and 1,973 unit tests pass. Second review done: five remarks and some missing tests are being worked in.
-- All eight other parts are joined: 4f717970e, on this laptop only. Typecheck and 2,550 unit tests of the calling, console, settings and language parts pass. Database, browser and full tests of the joined code: not run yet.
+- Job 10, closing, purge and documents: d35e2c7cb on a work branch. 890 database tests (9 new) and 1,707 unit tests of the parts around it pass. Second review running.
+- The other eight parts are joined: 2d7b442c9 (the checks named here ran on 4f717970e), on this laptop only. Typecheck and 2,550 unit tests of the calling, console, settings and language parts pass. Database, browser and full tests of the joined code: not run yet.
 
 ## Left
 
@@ -44,4 +45,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Job 10 (closing, purge, documents) is being built, the last of the ten. Then a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
+All ten jobs are built. Finish the review remarks of jobs 3 and 10 and join them. Then a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
