@@ -15,7 +15,7 @@ Captured fields and approval
 
 ## Done, with proof
 
-Server part: commit 560cdfc4, not pushed yet. Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
+Server part and screens: commits 560cdfc4, 849af710 and a follow-up, not pushed yet. Two second reviews done, findings fixed. Calling browser tests: 11 of 11. First numbers: Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
 
 ## Left
 
@@ -24,6 +24,8 @@ Screens, second review, full tests, push. Then 100 CA-0 test calls for "Done whe
 ## Decisions
 
 - 26 December 2026: automatic writing is a setting per agent and is off until the owner decides. Staff approve every field.
+- 26 December 2026: a value counts as confirmed only when the agent asked for that value alone and the caller plainly said yes. When unsure, staff decide. Automatic writes will be rare; measure on the 100 test calls before loosening the rule.
+- For ca2-c: the agent prompt must read back one value at a time.
 
 ## Next step
 
