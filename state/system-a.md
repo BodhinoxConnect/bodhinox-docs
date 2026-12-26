@@ -10,8 +10,8 @@
 |---|---|---|
 | Waves | Small launch fixes, branch `a/fix/launch-access-privacy` | LIVE 26 December 2026: web and worker SUCCESS on Railway. [Pull request 292](https://github.com/BodhinoxConnect/bodhinox_chat/pull/292). Merged as b71255ca on 26 December 2026, tag live-before-launch-fixes-2026-12-26, backup before-launch-fixes-2026-12-26. Left: the Facebook Page check on a test Page with two people (docs/deployment/railway.md) |
 | Waves | Wave 50 (custom roles), branch `a/feat/custom-roles` | Merged as bc97b00bb on 26 December 2026 ([pull request 298](https://github.com/BodhinoxConnect/bodhinox_chat/pull/298)), switch off, tag live-before-wave-50-2026-12-26, backup before-wave-50-2026-12-26. LIVE 26 December 2026: web and worker SUCCESS on Railway |
-| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server, screens and translations built, draft [pull request 299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299). Screen and server fixes done, rechecked (d1cf23674). Main with wave 50 merged in, SMS follows custom roles (15d3ce394). Release after wave 51 |
-| Waves | Wave 51, first part (public API additions, v3.2-e), branch `a/feat/api-v1-extras` on top of wave 50's branch | Bulk contact update built (f13e03f5f) and reviewed, small fixes to come; files built (8211b71b9) and reviewed; lists, segments and documents built (29ce1722e) and reviewed; fixes from the first two reviews done (62355e4c6) and rechecked; all fixes and extra tests done, last review finding fixed, main (41b7a43c9) merged in (6422e8f6b). [Pull request 310](https://github.com/BodhinoxConnect/bodhinox_chat/pull/310) open, full GitHub tests running. Released before the second part. Changes `src/app/api/v1/`, `src/lib/api/v1/`, `src/lib/api-keys/`, contact erasure and retention. Merges after wave 50 |
+| Waves | Wave 40 (SMS), branch `a/feat/sms-foundation` | Server, screens and translations built, draft [pull request 299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299). Screen and server fixes done, rechecked (d1cf23674). Main with wave 50 merged in, SMS follows custom roles (15d3ce394), last check running. Next release, after backlog's 301 (decided 26 December 2026) |
+| Waves | Wave 51, first part (public API additions, v3.2-e), branch `a/feat/api-v1-extras` on top of wave 50's branch | Bulk contact update built (f13e03f5f) and reviewed, small fixes to come; files built (8211b71b9) and reviewed; lists, segments and documents built (29ce1722e) and reviewed; fixes from the first two reviews done (62355e4c6) and rechecked; all fixes and extra tests done, last review finding fixed, main (41b7a43c9) merged in (6422e8f6b). [Pull request 310](https://github.com/BodhinoxConnect/bodhinox_chat/pull/310) open, full GitHub tests running; waits for the owner's yes on two CodeQL false alarms (3 and 7). Released before the second part. Changes `src/app/api/v1/`, `src/lib/api/v1/`, `src/lib/api-keys/`, contact erasure and retention. Merges after wave 50 |
 | Waves | Wave 51, second part (team leads, billing admin, roles screen, v3.2-b), branch `a/feat/team-leads-roles` | Server side built and reviewed (dd754a44d); screen fixes for custom roles built (6aa5b8a7e); server fixes from the review running, then the roles screen. Changes `src/lib/inbox/inbox-scope.ts`, `src/lib/teams/`, `src/lib/notifications/emit.ts`, team reports |
 | Waves | Wave 41, first feature (SMS in campaigns and flows, v2.3-b), branch `a/feat/sms-campaigns` on top of wave 40's branch | Started 26 December 2026: migrations, consent, opt-out link, hours |
 | Backlog | A01 and A02 | See [backlog/A01.md](../backlog/A01.md) |
@@ -40,11 +40,13 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-**Waves chat:** finish and release wave 51, then wave 40. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
+**Waves chat:** release wave 40 after backlog's 301, then finish and release wave 51. Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
 ## Waiting for the owner
+
+- Pull request 310 (wave 51, public API): may the CodeQL exception for alerts 3 and 7 also cover it? Both are false alarms; the alerts stay open.
 
 - SMS provider and DLT registration (wave 40). Meta App Review for Messenger (wave 43) and for Instagram publishing (wave 54): both can start now.
 - The open questions in the feature pages. Until the owner says otherwise, the recommended answer is built.
