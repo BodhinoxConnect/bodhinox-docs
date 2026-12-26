@@ -9,7 +9,9 @@
 | Branch | What it is | State |
 |---|---|---|
 | `d/feat/ai-calling-agent-ca1` | CA-1 code, all five features | Code part done, tested and pushed: 96d8cf82e, level with `main` 8da85562c (pull requests 301 and 304 included). Pull request waits for the GitHub sign-in. A real call: not checked |
-| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | Merge after CA-1. ca2-a pushed: 15f975f7. ca2-b built on this laptop with CA-1 96d8cf82e merged in (7c88880dd); full tests and a second review are running. No pull request yet |
+| `d/feat/ai-calling-agent-ca2` | CA-2 CRM brain | ca2-a and ca2-b done, tested and pushed: 39ce223a9. It contains CA-1 96d8cf82e, `main` 8da85562c and the build fix below. ca2-c is being built. Merge after CA-1. Pull request waits for the GitHub sign-in |
+| `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
+| `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Being built, on this laptop only |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
 | `d/fix/dev-reload-loop` | Stops the endless page reload in local development | Pushed, b9d6e906b, level with `main` 8da85562c. Typecheck, lint and the config tests (33) pass. Build and full suite not checked. Pull request waits for the GitHub sign-in |
 | `fix/recording-play-audit` | Logs every play of a call recording | Pushed, 26a1bdab7, level with `main` 8da85562c. Pull request 269 is open. Typecheck, lint, 141 call tests and 105 recording database tests pass. Build and full suite not checked here |
@@ -23,7 +25,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Finish ca2-b: full tests and second review of the merged code, push. Then ca2-c. Follow [the handoff](../waves/ca-1/HANDOFF.md): state, first steps, and the build plan for CA-1 to CA-8.
+Build ca2-c, then ca2-d and ca2-e. Finish, test and push `d/fix/hide-indian-digits`. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
@@ -31,6 +33,7 @@ Finish ca2-b: full tests and second review of the merged code, push. Then ca2-c.
 - Plivo number, LiveKit project and Sarvam account, for CA-0 and the live part of CA-1.
 - In-call actions on real phone calls: how is a call proven while it runs? Plivo's record comes only after the end. Suggested: ask Plivo live during the call. Until then phone calls get no actions.
 - Choose how CA-1 goes live: merge with every switch off, or test on a separate deployment first.
+- Merge order when back: `d/fix/build-type-check-memory`, then CA-1, then CA-2. The small fixes at any time.
 - Run `gh auth login`, so pull requests can be opened from this laptop.
 - Agree to delete the older CA-1 copies.
 - Decide whether the bake-off tools may go on GitHub.

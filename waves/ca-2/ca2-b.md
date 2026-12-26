@@ -1,6 +1,6 @@
 # ca2-b: In-call actions
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Being built
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-2](WAVE.md) | **Size:** L | **Status:** Code done, tested and pushed
 
 ## Goal
 
@@ -20,10 +20,12 @@ In-call actions
 - Voice service up to 2533e6a2f, reviewed once; the later fixes are not reviewed. 680 tests, ruff and mypy pass in Linux.
 - Live providers and real calls: not checked.
 - Four small fixes in a5d634290, and CA-1 96d8cf82e (level with `main` 8da85562c) merged in 7c88880dd. On the merged code: typecheck clean, 1,559 related database tests and 2,680 unit tests pass; every message text of both sides is kept in all 17 languages.
+- Pushed: 39ce223a9. Second reviews of the merge and of the last voice service fixes: nothing left that blocks.
+- Full checks: typecheck and lint clean; 23,312 unit; database 6,015 passed, 1 failed (the unstable `retarget-outcomes` index test, which also fails on `main`); load 36 passed, 11 skipped; browser, 19 affected files, 73 passed, 1 of them on its second try; voice service 703. The build passes at 6 GB.
 
 ## Left
 
-Running on 26 December: one fix in the voice service (the goodbye waits for a running action), a second review of the merge, full tests and build. Then browser tests and push. Later, with ca2-a: two admins who save the same agent's settings at once can overwrite each other.
+A real call and the live providers: not checked. Later, with ca2-a: two admins who save the same agent's settings at once can overwrite each other.
 
 ## Decisions
 
@@ -34,4 +36,4 @@ Running on 26 December: one fix in the voice service (the goodbye waits for a ru
 
 ## Next step
 
-When the full tests and the review are green: browser tests, push, pull request.
+Pull request, when GitHub is signed in. Then the owner decides how a live phone call is proven.
