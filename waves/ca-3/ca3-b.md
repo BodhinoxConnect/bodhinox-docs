@@ -22,12 +22,12 @@ Line onboarding
 - Job 5, what a caller gets when no AI agent can answer: ac3132648. 427 database tests and 1,339 unit tests passed on 05c9e43c8; after the last fix the 85 database and 82 unit tests of the changed part pass. Second review done, its last small improvement is in 622d4f642.
 - Job 7, customer routes: b22c7a508. 66 database tests, 1,889 unit tests and 94 route tests pass; second review done, nothing left.
 - Job 6, fallback in the voice service: b442cd33a. 1,096 tests, ruff and mypy pass. Second review done, nothing left. Real calls: not checked.
-- Job 9, staff console: bd94f0bd6, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Not opened in a browser yet.
+- Job 9, staff console: bd94f0bd6, with Spanish, Portuguese, Korean and Hindi. 13 database tests and 141 screen and language tests pass. Second review and recheck done, nothing left. Opened in a real browser with the joined code, wide and phone size: request, link and dialogs work, focus goes to the result, nothing scrolls sideways.
 - Job 8, customer screens: 9a57629ab, with Spanish, Portuguese, Korean and Hindi. 240 component tests and 5 of 5 new browser tests pass. Second review and recheck done, nothing left.
 - Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review done: no double charge, no negative balance and no deadlock in 40 rounds of parallel runs; its remarks are worked in (9feb2b41f): 507 tests on the real database and 2,418 unit and language tests pass. Recheck done, nothing left (2d7b442c9).
 - Job 3, operator steps and the gate for outgoing calls: 3005a7058. Second review done and its remarks worked in; every step that brings a number into use is refused for a workspace that is being deleted. 290 database tests and 1,537 unit tests pass. Recheck done: 623 tests, nothing left.
-- Job 10, closing, purge and documents: d35e2c7cb on a work branch. 890 database tests (9 new) and 1,707 unit tests of the parts around it pass. Second review done: nothing is lost or left behind by a deletion; five remarks are being worked in.
-- All parts except job 10 are joined: 3005a7058 (the checks named here ran on 4f717970e), on this laptop only. Typecheck and 2,550 unit tests of the calling, console, settings and language parts pass. Database, browser and full tests of the joined code: not run yet.
+- Job 10, closing, purge and documents: ac52598ed. Second review done and its remarks worked in: exactly one staff task per number after a deletion. 1,021 database tests and 2,290 unit tests pass (one old test text was corrected and passes on a repeat). Recheck running.
+- All ten jobs are joined: 19a4a6bf8, on this laptop only. Typecheck passes. Database, browser and full tests of the joined code: not run yet. Review of the whole feature: running.
 
 ## Left
 
@@ -45,4 +45,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-All ten jobs are built. Finish the review remarks of job 10 and join it. Then a review of the whole feature and the full tests. No provider account exists yet, so all tests use a stand-in.
+Work in the remarks of the review of the whole feature, then the full tests, lint, build and browser tests, then push. No provider account exists yet, so all tests use a stand-in.
