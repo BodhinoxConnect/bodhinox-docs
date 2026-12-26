@@ -1,6 +1,6 @@
 # ca3-b: Line onboarding
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** In progress
 
 ## Goal
 
@@ -15,16 +15,20 @@ Line onboarding
 
 ## Done, with proof
 
-Nothing yet.
+- Design checked against the ca3-a code (649358b1e), 26 December 2026. Kept on System D's laptop.
 
 ## Left
 
-Everything in Design.
+Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 provider adapter and check job, 3 operator steps and outbound gate, 4 number rent, 5 fallback in the app, 6 fallback in the voice service, 7 customer routes, 8 customer screens, 9 console, 10 closing, purge and documents. Order: 1; then 2, 5, 7; 4 after 5; 3 after 2 and 4; 6 after 5; 8 after 7; 9 after 1; 10 last.
 
 ## Decisions
 
-None yet.
+- Guided and by hand first: staff set up accounts, papers and numbers with the phone company. The app reads the state and refuses unsafe steps.
+- No customer credentials and no papers are stored in the app. This replaces "credentials are encrypted" in Design.
+- Every line has a fallback: a spoken message and a task for staff. Forwarding only to a number that staff have tested, never when the balance or a limit stops the call.
+- Number rent comes only from free money in the ca3-a ledger, once per line and month. No price means no rent. A number is never given back automatically.
+- Only a super admin can record the AI calling declaration.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Job 1, the database. No provider account exists yet, so all tests use a stand-in.
