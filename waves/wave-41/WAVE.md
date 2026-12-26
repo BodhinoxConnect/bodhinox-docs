@@ -7,14 +7,14 @@
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
 | [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | In progress | - |
-| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | Not started | - |
+| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | In progress | - |
 
 ## Plan
 
 - **Needs first:** Wave 40 merged. v2.3-c also after wave 50, because both change sign-in and access.
 - **Side by side:** The two features can be built side by side. Not beside wave 42.
 - **Workers:** guardian: sending, opt-out, login codes, migrations. Builder: wizard and flow step. Maker: texts. Tester: extra tests. See the feature pages.
-- **Migration date:** 20270413; v2.3-b uses 10xxxx, v2.3-c uses 20xxxx. Check it against `main` again before the merge.
+- **Migration date:** 20270413; v2.3-b uses 10xxxx, v2.3-c uses 1500xx. Check it against `main` again before the merge.
 - **Owner supplies:** Promotional and login-code templates, the opt-out link domain on the DLT list, five test phones, Bodhinox's own SMS values on Railway.
 
 **Files shared with other work:**
