@@ -14,7 +14,7 @@ System A, please note: B01 also changes flow types, trigger pickers, flow action
 
 ## Next step
 
-B01 is joined in pull request 309 (`b/feat/b01-all`), reviewed and ready to merge, all its GitHub tests passed. B02 is being built on top of it: pull request 311 is reviewed and ready to merge, 335 is ready to merge (pull request 314), 329 a is built (pull request 315, in review), 333 is built (pull request 317, in review), 75 and the rest of 329 are being built, then 340. B03 is designed ([B03](../backlog/B03.md)): only bookings (330) is built. B04 is designed ([B04](../backlog/B04.md)); its sending steps start after product templates (75). B05 is designed ([B05](../backlog/B05.md)): 73 and the first part of 70 can start before B04. Then the next batch in order. Nothing goes live from 29 December 2026 to 1 January 2027.
+B01 is joined in pull request 309 (`b/feat/b01-all`), reviewed and ready to merge, all its GitHub tests passed. B02 is being built on top of it: pull request 311 is reviewed and ready to merge, 335 is ready to merge (pull request 314), 329 a is reviewed (pull request 315), 333 is built (pull request 317, in review), 75 and the rest of 329 are being built, then 340. B03 is designed ([B03](../backlog/B03.md)): only bookings (330) is built. B04 is designed ([B04](../backlog/B04.md)); its sending steps start after product templates (75). B05 is designed ([B05](../backlog/B05.md)): 73 and the first part of 70 can start before B04. Then the next batch in order. Nothing goes live from 29 December 2026 to 1 January 2027.
 
 Still ask the owner first: keys, Railway, Meta or Razorpay settings, spending money, deleting data. Leave such a part out, list it under "Waiting for the owner", and go on.
 
@@ -22,7 +22,7 @@ Do not take features from [System A's page](../backlog/system-a.md).
 
 ## Merge order for the owner
 
-One after the other, top first. Every pull request with a base other than `main` moves to `main` when the one before it is merged; check the migration dates again before each merge.
+One after the other, top first. Each branch contains the ones above it, so they merge in this order without conflicts; all of them point at `main`. Check the migration dates again before each merge.
 
 - **These come before System A's list** ([MERGE-LIST](../MERGE-LIST.md)): the database changes here are dated 20270410, System A's from 20270411. If one of System A's is merged first, stop and ask this chat for new dates.
 - Always choose **Create a merge commit**, never squash or rebase: the later branches contain the earlier ones.
@@ -30,8 +30,9 @@ One after the other, top first. Every pull request with a base other than `main`
 | Order | Pull request | Contains | State on 26 December 2026 |
 |---|---|---|---|
 | 1 | [311](https://github.com/BodhinoxConnect/bodhinox_chat/pull/311) | B02: Shopify keys. First, because its migration date is earlier than B01's | Ready |
-| 2 | [309](https://github.com/BodhinoxConnect/bodhinox_chat/pull/309) | B01: all five payment and order features | Ready |
-| 3 | [314](https://github.com/BodhinoxConnect/bodhinox_chat/pull/314) | B02: product reviews (335) | Ready (2e8d8b12f). One phone call browser test failed once and passed when run again |
+| 2 | [309](https://github.com/BodhinoxConnect/bodhinox_chat/pull/309) | B01: all five payment and order features | Reviewed. 311 joined in (748d249bd), GitHub tests running again |
+| 3 | [314](https://github.com/BodhinoxConnect/bodhinox_chat/pull/314) | B02: product reviews (335) | Reviewed. 309 and 311 joined in (eccc46c90), GitHub tests running again |
+| 4 | [315](https://github.com/BodhinoxConnect/bodhinox_chat/pull/315) | B02: ready-made Shopify order flows (329, first part) | Reviewed. The three above joined in (ea03643d4), GitHub tests running again |
 
 Do not merge 291, 295, 296, 297 and 300: 309 contains them.
 
