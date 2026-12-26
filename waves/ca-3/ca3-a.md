@@ -20,7 +20,7 @@ Wallet and metering
 - Job 2, hold and settling: 859926ac3, 072dd9d27 (this laptop only). 34 of 34 new database tests, 16 existing database test files and 283 unit tests pass. Full tests still to come.
 - Job 3, top-up: 90e63021e, ec726c161 (this laptop only). 20 of 20 new database tests, the existing billing tests and the typecheck pass, with a stand-in for the payment company. Real payments not checked.
 - Review remarks on jobs 1 to 3 worked in: d66cb624a, 3ccf5e215, 5aa4ecd9b (this laptop only). Wallet tests 24 of 24, top-up 22 of 22, settling 36 of 36, tenant isolation 46 of 46, typecheck pass. Rechecked by the reviewer: nothing left to fix.
-- Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review running.
+- Job 4, staff console: 8e0472a66, 841f57e39 (this laptop only). 6 of 6 new database tests, 566 unit and screen tests, typecheck pass. Three of the screen tests pass only with the new texts, which job 5 adds. Second review done, remarks being worked in.
 
 ## Left
 
@@ -35,6 +35,7 @@ One pull request, alone, on `d/feat/ai-calling-agent-ca3-a`:
 - The whole longest call is held before the call is answered, so a balance never ends during a call. A low balance makes the call shorter; below 2 minutes it is refused.
 - A call is charged once, in a job, after the phone company confirms it, by the smaller of the two lengths. Never charged: browser tests, unanswered calls, failures on our side, calls that are not confirmed.
 - Top-up is a one-time payment order in the existing payment window, not an add-on: an add-on is billed later, so it would be credit. Only the signed webhook credits it.
+- Free credit is never paid out in cash: paid money counts as spent first (System D default, the owner can change it).
 - Shadow metering needs no table; it is a report from stored rows. `voice_seconds` in the usage ledger is left out, because `voice_calls` has it.
 - Without a price, or with the switch off, calls behave as today and nothing is charged. No price is written in code or documents.
 
@@ -45,4 +46,4 @@ Real payment events, what a refused caller hears, real call lengths, and the mat
 ## Next step
 
 - Jobs 1 to 3 had their second review on 26 December 2026; its remarks are worked in and rechecked. Runbook: a part refund before the credit needs a credit by staff.
-- Job 4 is being reviewed, job 5 is being built. Then its review, and job 6.
+- Job 4 was reviewed on 26 December 2026; the remarks are being worked in. Job 5 is being built. Then its review, and job 6.
