@@ -18,6 +18,7 @@ All on this laptop only, not pushed. The full test run comes after job 11.
 
 - Job 1, database: 5580d2cc2. 14 database test files (256 tests), 84 unit tests and typecheck pass. Second review: nothing serious; its two small points are fixed in e971b5d5d on `-ca3-d1-tables` (67 database tests, with both kinds of table owner).
 - Job 2, opt-out in the call, app side: fd69dc284. 305 database tests in 13 files, 285 unit tests, typecheck and lint pass. Second review: nothing serious; the phrase rules are being made stricter on `-ca3-d1-phrases`. Native readers of the Hindi and Telugu phrases, and the real voice service against the app: not checked.
+- Job 3, the list, erasure and keeping time: 4ab13f20b and 3163771cf. 227 database tests after the last code change, 1,890 unit tests, typecheck and lint pass. Second review is running.
 - Jobs 4 and 5, opt-out by voice and by key 9 in the voice service: 2bcdc4daa, 5e9926cc3, b1343c168, 00f349a3c on `-ca3-d1-service`. 1,188 tests, ruff and mypy pass. Reviewed, fixed and rechecked. A real phone: not checked.
 - Job 6, terms and sector question: 9a86c6f39 on `-ca3-d1-terms`. Its database tests, 2,013 unit tests, typecheck and build pass. Second review is done; its points are fixed in b1f60f7c7 on `-ca3-d1-terms-fix` (216 database tests; all 24,331 unit tests pass, one time-out only on a repeat). Rechecked; its last point is fixed in 495fd0193 (all line and terms database tests, lint and typecheck pass). The browser test of the number form fails until job 9 adds the sector question.
 - Job 7, complaints of the workspace: 5eee1ea20 on `-ca3-d1-terms`. 102 database tests (one mistake in a new test fixed, its file repeated 5 times), 5,476 unit tests, typecheck and lint pass. Second review: nothing serious; its points are being fixed with job 3.
@@ -27,7 +28,7 @@ All on this laptop only, not pushed. The full test run comes after job 11.
 
 First half, for calls in, on `d/feat/ai-calling-agent-ca3-d1` (this laptop only, starts from ca3-b d308bb0a8): 1 database; 2 opt-out in the call, app side; 3 list, erasure and keeping time; 4 opt-out by voice in the voice service; 5 opt-out by key 9; 6 terms and sector question; 7 complaints of the workspace; 8 complaints for our staff; 9 customer screens; 10 console; 11 languages and documents.
 
-Of these, 3 and 10 are being built; 9 and 11 are not started.
+Of these, 9 and 10 are being built; 11 is not started.
 
 Second half, with outgoing calls: the gate that every dial must pass.
 
@@ -40,4 +41,4 @@ Second half, with outgoing calls: the gate that every dial must pass.
 
 ## Next step
 
-Jobs 1, 2 and 4 to 7 are joined on `d/feat/ai-calling-agent-ca3-d1` (80b880da3). Finish jobs 3 and 10, the reviews of 2, 3, 8 and 10 and the last fix of 6, then jobs 9 and 11.
+Jobs 1 to 7 are joined on `d/feat/ai-calling-agent-ca3-d1` (780ec077c). Finish jobs 9 and 10, the phrase rules of 2, and the reviews of 3, 8, 9 and 10, then job 11 and the full test run.
