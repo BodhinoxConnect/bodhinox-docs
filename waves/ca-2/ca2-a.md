@@ -15,11 +15,11 @@ Captured fields and approval
 
 ## Done, with proof
 
-Server part and screens: commits 560cdfc4, 849af710 and a follow-up, not pushed yet. Two second reviews done, findings fixed. Calling browser tests: 11 of 11. First numbers: Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
+Server part and screens: commits 560cdfc4, 849af710, ff3d8bfd and e3cd0206, not pushed yet. Two second reviews done, findings fixed. Calling browser tests: 11 of 11. First numbers: Database tests of the changed areas passed (voice, tenancy, privacy, contacts, needs review: 1,784 in the largest run; 21 in the new file). Full test runs, build and browser tests: not checked. Quality of a real AI model: not checked.
 
 ## Left
 
-Screens, second review, full tests, push. Then 100 CA-0 test calls for "Done when".
+Put it on top of CA-1 9fc49423, fit it to custom staff roles (approving a value also needs the right to change contacts), full tests, push. Then 100 CA-0 test calls for "Done when".
 
 ## Decisions
 
@@ -29,4 +29,4 @@ Screens, second review, full tests, push. Then 100 CA-0 test calls for "Done whe
 
 ## Next step
 
-Server part, then screens, second review, tests and push on `d/feat/ai-calling-agent-ca2`.
+Finish the update to CA-1 9fc49423, then full tests and push on `d/feat/ai-calling-agent-ca2`.
