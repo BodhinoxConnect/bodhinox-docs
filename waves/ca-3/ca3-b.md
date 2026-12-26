@@ -27,7 +27,7 @@ Line onboarding
 - Job 4, number rent: a58fb1f6d. 28 new database tests, 484 database tests of the parts around it and 2,679 unit tests pass. Second review done: no double charge, no negative balance and no deadlock in 40 rounds of parallel runs; its remarks are worked in (9feb2b41f): 507 tests on the real database and 2,418 unit and language tests pass. Recheck done, nothing left (2d7b442c9).
 - Job 3, operator steps and the gate for outgoing calls: 3005a7058. Second review done and its remarks worked in; every step that brings a number into use is refused for a workspace that is being deleted. 290 database tests and 1,537 unit tests pass. Recheck done: 623 tests, nothing left.
 - Job 10, closing, purge and documents: ac52598ed. Second review done and its remarks worked in: exactly one staff task per number after a deletion. 1,021 database tests and 2,290 unit tests pass (one old test text was corrected and passes on a repeat). Recheck done, its last remark is in 49bc6ab65.
-- All ten jobs are joined: 49bc6ab65, on this laptop only. Typecheck passes. Database, browser and full tests of the joined code: not run yet. Review of the whole feature: nothing serious; staff tasks for waiting customers, a rule for unpaid months and one test over the whole life of a number are being added.
+- All ten jobs are joined: 49bc6ab65, on this laptop only. Typecheck passes. Database, browser and full tests of the joined code: not run yet. Review of the whole feature: nothing serious; its remarks are worked in, checked a second time and joined: d308bb0a8. New: a staff task when a customer wants to give a number back or takes back an approved request, a rule for months that are unpaid when a workspace is being deleted, and one test over the whole life of a number. Voice service on the joined code: 1,096 tests, ruff and mypy pass. Full tests of d308bb0a8: running.
 
 ## Left
 
@@ -45,4 +45,4 @@ Ten jobs on `d/feat/ai-calling-agent-ca3-b` (starts from ca3-a): 1 database, 2 p
 
 ## Next step
 
-Work in the remarks of the review of the whole feature, then the full tests, lint, build and browser tests, then push. No provider account exists yet, so all tests use a stand-in.
+Full tests, lint, build and browser tests of d308bb0a8, then push. No provider account exists yet, so all tests use a stand-in.
