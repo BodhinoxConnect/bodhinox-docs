@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-ca3-b, line onboarding: eight of ten jobs are built and joined; job 3 is next, then job 10 and the full tests.
+ca3-b, line onboarding: nine of ten jobs are built; job 10 is being built, then the review of the whole feature and the full tests.
