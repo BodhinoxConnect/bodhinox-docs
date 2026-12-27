@@ -35,15 +35,16 @@ First half, for calls in, on `d/feat/ai-calling-agent-ca3-d1` (this laptop only,
 
 All built, tested and pushed. Left: the pull request.
 
-Second half, with outgoing calls: the gate that every dial must pass.
+Second half, for outgoing calls, on `d/feat/ai-calling-agent-ca3-d2` (this laptop only, starts from ca3-c bf8546451), designed on 27 December 2026: 1 database (being built); 2 the rules; 3 do-not-call list for calls out, also for all workspaces; 4 trunk check and consent for our own test call; 5 wiring and texts; 6 console; 7 documents; 8 whole check.
 
 ## Decisions
 
 - The do-not-call list is kept by phone number, so it also covers callers who are no contact.
 - Somebody on the list who calls in is still answered.
 - WhatsApp opt-out and do-not-call are two separate wishes.
+- The rules for calls out can only stop a call. No source of consent counts for a customer until the owner approves one, so the second half calls no customer.
 - A line of a customer cannot go live before the calling terms are accepted. The text comes from the owner.
 
 ## Next step
 
-Pull request of the first half (waits for the GitHub sign-in). Second half after ca3-c has its dial path.
+Pull request of the first half (waits for the GitHub sign-in). Second half: job 1, then 2, 3 and 4 side by side.
