@@ -24,13 +24,13 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 - Job 7, erasure, retention and merging: 17a114b95 on `d/feat/ai-calling-agent-ca3-c-erasure`. Its own and the connected database tests, 53 unit tests, typecheck and eslint pass. Reviewed, fixes in 86d1fafbe.
 - Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass. Texts in es, pt, ko and hi: e09180347, 358 unit and language tests pass; native readers: not checked. Reviewed, fixes in 86d1fafbe. In a browser: not checked.
 - Jobs 7 and 8 joined into `d/feat/ai-calling-agent-ca3-c`: 838e8bdd8, with all translations d482d1624. 1,151 unit and language tests of the parts it touches pass.
-- Job 5, proof from Plivo's record and lookup: 0ac9abe4c, 9f6659b46 (with the four small points of the second look). 398 database tests on a new database, typecheck and eslint pass. Reviewed, fixes in 6b768b160 (every connected database test, 2,374 unit and document tests, typecheck and eslint pass, a few on a repeat); recheck in progress. Plivo's real answers: not checked.
+- Job 5, proof from Plivo's record and lookup: 0ac9abe4c, 9f6659b46 (with the four small points of the second look). 398 database tests on a new database, typecheck and eslint pass. Reviewed, fixes in 6b768b160 (every connected database test, 2,374 unit and document tests, typecheck and eslint pass, a few on a repeat); rechecked: nothing serious; its two small points fixed in bf8546451 (177 database tests, 99 unit tests, typecheck and eslint pass; each rule removed on purpose is noticed). Plivo's real answers: not checked.
 - Job 9, documents and switches: f45c2bed8. 56 tests of the lists pass.
 - Job 6, voice service: 1a240a376, 3e32f7d11 (answering machines), 69160540a, 29087e6ef. Reviewed. All 1,296 tests, lint, format and types pass on f45c2bed8. Real calls, Sarvam's judgement of machines, native readers: not checked.
 
 ## Left
 
-recheck of 5; the whole check.
+the whole check (started on bf8546451).
 
 ## Decisions
 
@@ -42,4 +42,4 @@ First test call by us: with a separate test workspace of ours that goes the cust
 
 ## Next step
 
-Recheck of job 5, then the whole check, on `d/feat/ai-calling-agent-ca3-c`.
+The whole check, then push, `d/feat/ai-calling-agent-ca3-c`.

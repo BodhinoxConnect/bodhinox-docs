@@ -31,7 +31,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Outgoing calls, [ca3-c](../waves/ca-3/ca3-c.md): finish the review of the dial, review the clean-up part and the review list, join them, then build the proof of a call. After that the second half of ca3-d, then ca3-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+Outgoing calls, [ca3-c](../waves/ca-3/ca3-c.md): built and reviewed; the whole check runs on bf8546451, then push. After that the second half of ca3-d, then ca3-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
