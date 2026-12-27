@@ -1,6 +1,6 @@
 # ca3-c: Outbound dialling
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** Not started
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** In progress
 
 ## Goal
 
@@ -14,16 +14,18 @@ Outbound dialling
 
 ## Done, with proof
 
-Nothing yet.
+Nothing yet. The detailed design is written and read through (27 December 2026).
 
 ## Left
 
-Everything in Design.
+Everything in Design, in nine jobs: 1 tables (in progress), 2 gate and switches, 3 LiveKit and internal API, 4 the dial, 5 proof and lookup, 6 voice service, 7 erasure and retention, 8 review list and texts, 9 documents and the whole check.
 
 ## Decisions
 
-None yet.
+- Until the second half of ca3-d no customer can be dialled: no role of the app may create a request, the rules function refuses everything, the switch is off, and no line has an outbound trunk.
+- One live call per phone number, not per contact, so merging contacts keeps working.
+- An unclear dial always goes to a person. A missing record never counts as "not dialled".
 
 ## Next step
 
-Read Design, check it against the code, then start the branch. A detailed design is being written (27 December 2026).
+Finish job 1 on `d/feat/ai-calling-agent-ca3-c` (this laptop only, starts from ca3-f 9e9c2bcdd).

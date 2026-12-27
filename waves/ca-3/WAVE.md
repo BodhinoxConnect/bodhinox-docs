@@ -16,7 +16,7 @@
 |---|---|---|---|
 | [ca3-a](ca3-a.md) | Wallet and metering | L | Code done, pushed, waits for merge |
 | [ca3-b](ca3-b.md) | Line onboarding | L | Code done, pushed, waits for merge |
-| [ca3-c](ca3-c.md) | Outbound dialling | L | Not started |
+| [ca3-c](ca3-c.md) | Outbound dialling | L | In progress |
 | [ca3-d](ca3-d.md) | Compliance gate | M | First half (calls in) pushed |
 | [ca3-e](ca3-e.md) | Lead call-back and manual calls | M | Not started |
 | [ca3-f](ca3-f.md) | Pilot kit | S | In progress |
