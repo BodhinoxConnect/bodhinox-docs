@@ -14,11 +14,17 @@ Outbound dialling
 
 ## Done, with proof
 
-Nothing yet. The detailed design is written and read through (27 December 2026).
+All on this laptop only. Typecheck and lint of the joined branch: not run yet.
+
+- Design: written and read through (27 December 2026).
+- Job 1, tables: febbf8bd9, 6ea4051c1. 15 table tests pass; reviewed.
+- Job 2, gate and switches: 50a5738c0, review fixes 85c59cb4f. 49 unit and 86 database tests pass.
+- Job 3, LiveKit and internal API: 96b4ab9c0, joined in 432ea50c2. Reviewed; review fixes in progress.
+- Job 6, voice service: 1a240a376, 3e32f7d11 (answering machines), 69160540a, 29087e6ef. 1,284 tests pass, 1 waits for the contract change of job 3. Reviewed. Real calls, Sarvam's judgement of machines, native readers: not checked.
 
 ## Left
 
-Everything in Design, in nine jobs: 1 tables (in progress), 2 gate and switches, 3 LiveKit and internal API, 4 the dial, 5 proof and lookup, 6 voice service, 7 erasure and retention, 8 review list and texts, 9 documents and the whole check.
+Review fixes of job 3; then 4 the dial, 5 proof and lookup, 7 erasure and retention, 8 review list and texts, 9 documents and the whole check.
 
 ## Decisions
 
@@ -28,4 +34,4 @@ Everything in Design, in nine jobs: 1 tables (in progress), 2 gate and switches,
 
 ## Next step
 
-Finish job 1 on `d/feat/ai-calling-agent-ca3-c` (this laptop only, starts from ca3-f 9e9c2bcdd).
+Finish job 3's fixes on `d/feat/ai-calling-agent-ca3-c`, merge `-ca3-c-service` into it, typecheck and lint, then job 4.

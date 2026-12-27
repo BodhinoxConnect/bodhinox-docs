@@ -19,7 +19,7 @@
 | [ca3-c](ca3-c.md) | Outbound dialling | L | In progress |
 | [ca3-d](ca3-d.md) | Compliance gate | M | First half (calls in) pushed |
 | [ca3-e](ca3-e.md) | Lead call-back and manual calls | M | Not started |
-| [ca3-f](ca3-f.md) | Pilot kit | S | In progress |
+| [ca3-f](ca3-f.md) | Pilot kit | S | Code done, pushed, waits for merge |
 
 ## Decisions
 
@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-ca3-f, the pilot kit. ca3-d, first half, is pushed (d8c0693ac).
+ca3-c, outgoing calls. The pilot kit, ca3-f, is pushed (9e9c2bcdd).

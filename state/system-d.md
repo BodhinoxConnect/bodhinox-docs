@@ -14,7 +14,8 @@
 | `d/feat/ai-calling-agent-ca3-a` | ca3-a, prepaid balance | Code done, tested and pushed: 649358b1e. It contains CA-2 9dc3a57b7 and `main` 8da85562c. Merge after CA-2. Pull request waits for the GitHub sign-in. Real payments and real calls: not checked |
 | `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | Code done, tested and pushed: d308bb0a8. It contains ca3-a 649358b1e and `main` 8da85562c. Merge after ca3-a. Pull request waits for the GitHub sign-in. Real numbers and calls: not checked |
 | `d/feat/ai-calling-agent-ca3-d1` | ca3-d, first half: do-not-call list, opt-out in the call, complaints, terms | Code done, reviewed, tested and pushed: d8c0693ac. It contains ca3-b d308bb0a8 and `main` 8da85562c. Merge after ca3-b. Pull request waits for the GitHub sign-in. Real calls: not checked |
-| `d/feat/ai-calling-agent-ca3-f` | ca3-f, pilot kit | On this laptop only. All parts built: figures, weekly sheet, console tab, staff guide. Both reviews found no blocker; their smaller points are being fixed. Full test run: not run yet |
+| `d/feat/ai-calling-agent-ca3-f` | ca3-f, pilot kit | Code done, reviewed, tested and pushed: 9e9c2bcdd. It contains ca3-d1 d8c0693ac and `main` 8da85562c. Merge after ca3-d1. Pull request waits for the GitHub sign-in. Real calls: not checked |
+| `d/feat/ai-calling-agent-ca3-c`, `-ca3-c-livekit`, `-ca3-c-service` | ca3-c, outgoing calls | On this laptop only, starts from ca3-f. Being built, see [ca3-c](../waves/ca-3/ca3-c.md). Nobody can be dialled |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -30,7 +31,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-The pilot kit, [ca3-f](../waves/ca-3/ca3-f.md): weekly sheet, console tab, runbook, review, full test run, push. Then outgoing calls (ca3-c). Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+Outgoing calls, [ca3-c](../waves/ca-3/ca3-c.md): join the app and voice service parts, typecheck, then build the dial itself. After that the second half of ca3-d, then ca3-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
@@ -42,7 +43,7 @@ The pilot kit, [ca3-f](../waves/ca-3/ca3-f.md): weekly sheet, console tab, runbo
 - The text of the calling terms for customers. Until it is there, no customer's number can go live; our own can.
 - Rejected and cancelled number requests keep the legal name while the workspace exists. Should it be removed after some time?
 - The workspace export holds no calling data yet. Is that acceptable for the pilot?
-- Merge order when back: `d/fix/build-type-check-memory`, then CA-1, then CA-2, then ca3-a, then ca3-b, then ca3-d1. The small fixes at any time.
+- Merge order when back: `d/fix/build-type-check-memory`, then CA-1, then CA-2, then ca3-a, then ca3-b, then ca3-d1, then ca3-f. The small fixes at any time.
 - Run `gh auth login`, so pull requests can be opened from this laptop.
 - Agree to delete the older CA-1 copies.
 - Decide whether the bake-off tools may go on GitHub.
