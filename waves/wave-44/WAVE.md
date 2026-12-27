@@ -1,12 +1,12 @@
 # Wave 44
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** In progress since 27 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-g](v2.3-g.md) | Messenger in flows, automations and the AI | M | Not started | - |
+| [v2.3-g](v2.3-g.md) | Messenger in flows, automations and the AI | M | In progress | - |
 | [v2.3-h](v2.3-h.md) | RCS sending through the SMS provider | M | Not started, on hold | - |
 
 ## Plan
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. After waves 42 and 43 are live: start v2.3-g. Leave v2.3-h alone.
+v2.3-g is being built on top of pull request 362 (branches `a/feat/messenger-automation` and `a/feat/messenger-flows`), merged by the owner after it. Leave v2.3-h alone.

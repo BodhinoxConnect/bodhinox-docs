@@ -47,7 +47,7 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-**Waves chat:** build wave 43 (wave 42 is ready: pull requests 349, 356). Keep all branches up to date with main. No merges (see Now). Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
+**Waves chat:** finish wave 43 (pull request 362: all built and reviewed, waits for the full GitHub tests) and build wave 44 (`a/feat/messenger-automation`, `a/feat/messenger-flows`; wave 42 is ready: pull requests 349, 356). Keep all branches up to date with main. No merges (see Now). Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
