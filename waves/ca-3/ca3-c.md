@@ -22,7 +22,7 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 - Job 3, LiveKit and internal API: 96b4ab9c0, review fixes 2bf91bcf9. 224 unit and 275 database tests of the parts it touches pass. Reviewed.
 - Job 4, the dial: 8cc527965. 46 tests of its own, 526 connected database tests and 1,710 unit tests pass; typecheck passes. Reviewed: one call gave at most one dial in every crash and race tried. Review fixes for jobs 4, 7 and 8: 86d1fafbe, 1,707 database tests, typecheck and eslint pass; second look done: all findings closed, WhatsApp sending unchanged, four small points closed in 9f6659b46.
 - Job 7, erasure, retention and merging: 17a114b95 on `d/feat/ai-calling-agent-ca3-c-erasure`. Its own and the connected database tests, 53 unit tests, typecheck and eslint pass. Reviewed, fixes in 86d1fafbe.
-- Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass. Texts in es, pt, ko and hi: e09180347, 358 unit and language tests pass; native readers: not checked. Reviewed, fixes in 86d1fafbe. In a browser: not checked.
+- Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass. Texts in es, pt, ko and hi: e09180347, 358 unit and language tests pass; native readers: not checked. Reviewed, fixes in 86d1fafbe. In a browser: its new test passes (caf6ead69), computer and phone, light and dark.
 - Jobs 7 and 8 joined into `d/feat/ai-calling-agent-ca3-c`: 838e8bdd8, with all translations d482d1624. 1,151 unit and language tests of the parts it touches pass.
 - Job 5, proof from Plivo's record and lookup: 0ac9abe4c, 9f6659b46 (with the four small points of the second look). 398 database tests on a new database, typecheck and eslint pass. Reviewed, fixes in 6b768b160 (every connected database test, 2,374 unit and document tests, typecheck and eslint pass, a few on a repeat); rechecked: nothing serious; its two small points fixed in bf8546451 (177 database tests, 99 unit tests, typecheck and eslint pass; each rule removed on purpose is noticed). Plivo's real answers: not checked.
 - Job 9, documents and switches: f45c2bed8. 56 tests of the lists pass.
@@ -30,7 +30,7 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 
 ## Left
 
-the whole check (started on bf8546451).
+the browser tests, then push. Whole check on bf8546451: typecheck, lint, build, 6,849 database tests, 36 load tests pass; 4 of 24,621 unit tests failed because of an outdated stand-in in one test file, fixed in 91f0ca502, that file passes.
 
 ## Decisions
 

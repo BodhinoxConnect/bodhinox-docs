@@ -35,7 +35,7 @@ First half, for calls in, on `d/feat/ai-calling-agent-ca3-d1` (this laptop only,
 
 All built, tested and pushed. Left: the pull request.
 
-Second half, for outgoing calls, on `d/feat/ai-calling-agent-ca3-d2` (this laptop only, starts from ca3-c bf8546451), designed on 27 December 2026: 1 database (being built); 2 the rules; 3 do-not-call list for calls out, also for all workspaces; 4 trunk check and consent for our own test call; 5 wiring and texts; 6 console; 7 documents; 8 whole check.
+Second half, for outgoing calls, on `d/feat/ai-calling-agent-ca3-d2` (this laptop only, starts from ca3-c bf8546451), designed on 27 December 2026: 1 database, built: 532051ac8 (123 new and changed, 426 connected database tests, 98 with a plain table owner, 88 unit tests, typecheck and eslint pass), second review running; being built now: 2 the rules; 3 do-not-call list for calls out, also for all workspaces; 4 trunk check and consent for our own test call; 5 wiring and texts; 6 console; 7 documents; 8 whole check.
 
 ## Decisions
 
@@ -47,4 +47,4 @@ Second half, for outgoing calls, on `d/feat/ai-calling-agent-ca3-d2` (this lapto
 
 ## Next step
 
-Pull request of the first half (waits for the GitHub sign-in). Second half: job 1, then 2, 3 and 4 side by side.
+Pull request of the first half (waits for the GitHub sign-in). Second half: finish and review jobs 2, 3 and 4, then job 5 joins them.
