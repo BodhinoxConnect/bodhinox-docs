@@ -1,13 +1,13 @@
 # Wave 42
 
-**Status:** In progress. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Ready to merge. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
 | [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Ready to merge | [Pull request 349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), green at 834593d7a |
-| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | In progress | Branch `a/feat/fallback-email` |
+| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Ready to merge | [Pull request 356](https://github.com/BodhinoxConnect/bodhinox_chat/pull/356), green at efa079723 |
 
 ## Plan
 
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-v2.3-d waits for the owner's merge. v2.3-e is built and reviewed; its joined branch is being tested, then its pull request.
+v2.3-d waits for the owner's merge. v2.3-e too (pull request 356, after 349).
