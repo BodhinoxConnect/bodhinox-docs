@@ -1,12 +1,12 @@
 # Wave 43
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** In progress. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-f](v2.3-f.md) | Facebook Messenger in the inbox | L | Not started | - |
+| [v2.3-f](v2.3-f.md) | Facebook Messenger in the inbox | L | In progress | - |
 
 ## Plan
 
@@ -36,4 +36,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-Building waits for the owner's go. After the owner says go: piece A, `src/lib/meta/page-subscription.ts` and its test.
+Pieces A and B are being built (see the feature page).

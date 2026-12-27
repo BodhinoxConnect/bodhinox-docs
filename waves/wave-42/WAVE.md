@@ -6,8 +6,8 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | In progress | - |
-| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Not started | - |
+| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Ready to merge | [Pull request 349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), green at 834593d7a |
+| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | In progress | Branch `a/feat/fallback-email` |
 
 ## Plan
 
@@ -34,4 +34,4 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
-v2.3-d is being built on branch `a/feat/send-fallback` (see its page), then v2.3-e.
+v2.3-d waits for the owner's merge. v2.3-e is built and reviewed; its joined branch is being tested, then its pull request.
