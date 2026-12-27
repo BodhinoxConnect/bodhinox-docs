@@ -16,7 +16,7 @@ Order: medium features first (B01 to B18), as the owner asked, then small, then 
 | B04 | Campaigns: sending control | 6 medium | Design: [B04](B04.md). 95, 79, 71, 92 and 74 are ready to merge (330, 334, 335, 342, 353); 81 is next |
 | B05 | Campaigns: more message types | 7 medium | Designed: [B05](B05.md), not built. To build: 70, 73, 69. Not possible: 93. Owner decides: 94, 80, 91 |
 | B06 | Reports: team, customers and spend | 6 medium | Designed: [B06](B06.md) |
-| B07 | Reports: clicks, bots and posts | 7 medium | Designed, step 1 ready to merge (pull request 345), step 2 (316) ready to merge (pull request 347), step 3 (314) ready to merge (pull request 350), step 4 (313 a) ready to merge (pull request 354), step 5 (327 b) being built |
+| B07 | Reports: clicks, bots and posts | 7 medium | Designed, step 1 ready to merge (pull request 345), step 2 (316) ready to merge (pull request 347), step 3 (314) ready to merge (pull request 350), step 4 (313 a) ready to merge (pull request 354), step 5 (327 b) ready to merge (pull request 358) |
 | B08 | Instagram: triggers and account safety | 6 medium | Not started |
 | B09 | Instagram: richer messages, and link page | 7 medium | Not started |
 | B10 | Ads: leads and results sent back to Meta | 5 medium | Not started |
