@@ -1,6 +1,6 @@
 # ca3-d: Compliance gate
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** M | **Status:** First half in progress
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** M | **Status:** First half pushed; second half with outgoing calls
 
 ## Goal
 
@@ -14,7 +14,7 @@ Compliance gate
 
 ## Done, with proof
 
-All on this laptop only, not pushed. The full test run of d8c0693ac is running.
+First half pushed: d8c0693ac on `d/feat/ai-calling-agent-ca3-d1`, level with `main` 8da85562c. Full run on it: typecheck, lint, build, 6,620 database tests, 36 load tests, 24,493 unit tests (one time-out passes alone), 1,188 voice service tests; browser: 22 files, 89 pass, one contact-list test timed out and passes three times alone. Real calls and native readers: not checked.
 
 - Job 1, database: 5580d2cc2. 14 database test files (256 tests), 84 unit tests and typecheck pass. Second review: nothing serious; its two small points are fixed in e971b5d5d on `-ca3-d1-tables` (67 database tests, with both kinds of table owner).
 - Job 2, opt-out in the call, app side: fd69dc284. 305 database tests in 13 files, 285 unit tests, typecheck and lint pass. Second review: nothing serious; the phrase rules were improved and rechecked, final in c4b6857cf on `-ca3-d1-phrases` (229 unit tests; 179 of 191 clear wishes found, 29 of 152 other sentences wrongly matched). They stay as they are until a native reader and real calls. Native readers of the Hindi and Telugu phrases, and the real voice service against the app: not checked.
@@ -33,7 +33,7 @@ All on this laptop only, not pushed. The full test run of d8c0693ac is running.
 
 First half, for calls in, on `d/feat/ai-calling-agent-ca3-d1` (this laptop only, starts from ca3-b d308bb0a8): 1 database; 2 opt-out in the call, app side; 3 list, erasure and keeping time; 4 opt-out by voice in the voice service; 5 opt-out by key 9; 6 terms and sector question; 7 complaints of the workspace; 8 complaints for our staff; 9 customer screens; 10 console; 11 languages and documents.
 
-All built and joined. Left: the full test run, browser tests, push.
+All built, tested and pushed. Left: the pull request.
 
 Second half, with outgoing calls: the gate that every dial must pass.
 
@@ -46,4 +46,4 @@ Second half, with outgoing calls: the gate that every dial must pass.
 
 ## Next step
 
-Full test run and browser tests of `d/feat/ai-calling-agent-ca3-d1` (d8c0693ac), then push. Pull request waits for the GitHub sign-in.
+Pull request of the first half (waits for the GitHub sign-in). Second half after ca3-c has its dial path.

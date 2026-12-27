@@ -17,7 +17,7 @@
 | [ca3-a](ca3-a.md) | Wallet and metering | L | Code done, pushed, waits for merge |
 | [ca3-b](ca3-b.md) | Line onboarding | L | Code done, pushed, waits for merge |
 | [ca3-c](ca3-c.md) | Outbound dialling | L | Not started |
-| [ca3-d](ca3-d.md) | Compliance gate | M | First half (calls in) in progress |
+| [ca3-d](ca3-d.md) | Compliance gate | M | First half (calls in) pushed |
 | [ca3-e](ca3-e.md) | Lead call-back and manual calls | M | Not started |
 | [ca3-f](ca3-f.md) | Pilot kit | S | In progress |
 
@@ -27,4 +27,4 @@ None yet.
 
 ## Next step
 
-ca3-d, first half: do-not-call list, opt-out in the call, complaints, terms. Then ca3-f, the pilot kit.
+ca3-f, the pilot kit. ca3-d, first half, is pushed (d8c0693ac).
