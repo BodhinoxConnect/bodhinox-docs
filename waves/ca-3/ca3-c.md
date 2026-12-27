@@ -20,15 +20,16 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 - Job 1, tables: febbf8bd9, 6ea4051c1. 15 table tests pass; reviewed.
 - Job 2, gate and switches: 50a5738c0, review fixes 85c59cb4f. 49 unit and 86 database tests pass.
 - Job 3, LiveKit and internal API: 96b4ab9c0, review fixes 2bf91bcf9. 224 unit and 275 database tests of the parts it touches pass. Reviewed.
-- Job 4, the dial: 8cc527965. 46 tests of its own, 526 connected database tests and 1,710 unit tests pass; typecheck passes. Reviewed: one call gave at most one dial in every crash and race tried. Review fixes for jobs 4, 7 and 8: 86d1fafbe, 1,707 database tests, typecheck and eslint pass; second look done: all findings closed, WhatsApp sending unchanged, four small points left for a follow-up commit.
+- Job 4, the dial: 8cc527965. 46 tests of its own, 526 connected database tests and 1,710 unit tests pass; typecheck passes. Reviewed: one call gave at most one dial in every crash and race tried. Review fixes for jobs 4, 7 and 8: 86d1fafbe, 1,707 database tests, typecheck and eslint pass; second look done: all findings closed, WhatsApp sending unchanged, four small points closed in 9f6659b46.
 - Job 7, erasure, retention and merging: 17a114b95 on `d/feat/ai-calling-agent-ca3-c-erasure`. Its own and the connected database tests, 53 unit tests, typecheck and eslint pass. Reviewed, fixes in 86d1fafbe.
 - Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass. Texts in es, pt, ko and hi: e09180347, 358 unit and language tests pass; native readers: not checked. Reviewed, fixes in 86d1fafbe. In a browser: not checked.
 - Jobs 7 and 8 joined into `d/feat/ai-calling-agent-ca3-c`: 838e8bdd8, with all translations d482d1624. 1,151 unit and language tests of the parts it touches pass.
+- Job 5, proof from Plivo's record and lookup: 0ac9abe4c, 9f6659b46 (with the four small points of the second look). 398 database tests on a new database, typecheck and eslint pass. Review in progress. Plivo's real answers: not checked.
 - Job 6, voice service: 1a240a376, 3e32f7d11 (answering machines), 69160540a, 29087e6ef. Reviewed. Real calls, Sarvam's judgement of machines, native readers: not checked.
 
 ## Left
 
-four small points of the second look; 5 proof and lookup (in progress); 9 documents and the whole check.
+review of 5; 9 documents (in progress); the operations page must not count calls that were never dialled as not confirmed; the whole check.
 
 ## Decisions
 
@@ -38,4 +39,4 @@ four small points of the second look; 5 proof and lookup (in progress); 9 docume
 
 ## Next step
 
-Job 5, then job 9, on `d/feat/ai-calling-agent-ca3-c`.
+Review of job 5 and its fixes, then the whole check, on `d/feat/ai-calling-agent-ca3-c`.
