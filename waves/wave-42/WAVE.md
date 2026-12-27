@@ -6,8 +6,8 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Ready to merge | [Pull request 349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), green at 834593d7a |
-| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Ready to merge | [Pull request 356](https://github.com/BodhinoxConnect/bodhinox_chat/pull/356), green at efa079723 |
+| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Ready to merge | [Pull request 349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), green at 834593d7a; inbox fix of 352 joined (979ed749f), tests running again |
+| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Ready to merge | [Pull request 356](https://github.com/BodhinoxConnect/bodhinox_chat/pull/356), green at efa079723; inbox fix of 352 joined (1c2e1ce13), tests running again |
 
 ## Plan
 
