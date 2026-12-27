@@ -20,13 +20,15 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 - Job 1, tables: febbf8bd9, 6ea4051c1. 15 table tests pass; reviewed.
 - Job 2, gate and switches: 50a5738c0, review fixes 85c59cb4f. 49 unit and 86 database tests pass.
 - Job 3, LiveKit and internal API: 96b4ab9c0, review fixes 2bf91bcf9. 224 unit and 275 database tests of the parts it touches pass. Reviewed.
-- Job 4, the dial: 8cc527965. 46 tests of its own, 526 connected database tests and 1,710 unit tests pass; typecheck passes. Review in progress.
-- Job 7, erasure, retention and merging: 17a114b95 on `d/feat/ai-calling-agent-ca3-c-erasure`. Its own and the connected database tests, 53 unit tests, typecheck and eslint pass. Not reviewed yet.
+- Job 4, the dial: 8cc527965. 46 tests of its own, 526 connected database tests and 1,710 unit tests pass; typecheck passes. Reviewed: one call gave at most one dial in every crash and race tried. Fixes from the review in progress.
+- Job 7, erasure, retention and merging: 17a114b95 on `d/feat/ai-calling-agent-ca3-c-erasure`. Its own and the connected database tests, 53 unit tests, typecheck and eslint pass. Review in progress.
+- Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass; 4 language tests wait for the translations. Review in progress. In a browser: not checked.
+- Jobs 7 and 8 joined into `d/feat/ai-calling-agent-ca3-c`: 838e8bdd8.
 - Job 6, voice service: 1a240a376, 3e32f7d11 (answering machines), 69160540a, 29087e6ef. Reviewed. Real calls, Sarvam's judgement of machines, native readers: not checked.
 
 ## Left
 
-review of 4 and its fixes; review of 7; then 5 proof and lookup, 8 review list and texts (in progress), 9 documents and the whole check.
+fixes of 4; review of 7 and 8; translations; then 5 proof and lookup, 9 documents and the whole check.
 
 ## Decisions
 
@@ -36,4 +38,4 @@ review of 4 and its fixes; review of 7; then 5 proof and lookup, 8 review list a
 
 ## Next step
 
-Review of job 4, then job 5 on `d/feat/ai-calling-agent-ca3-c`; merge `-ca3-c-erasure` (job 7) and `-ca3-c-list` (job 8) into it.
+Finish the fixes of job 4 and the review of jobs 7 and 8, then job 5 on `d/feat/ai-calling-agent-ca3-c`.
