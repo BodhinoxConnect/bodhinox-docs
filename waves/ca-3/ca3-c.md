@@ -25,11 +25,12 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 - Job 8, review list and texts: 45339f886 on `d/feat/ai-calling-agent-ca3-c-list`. 91 database tests, typecheck and eslint pass. Texts in es, pt, ko and hi: e09180347, 358 unit and language tests pass; native readers: not checked. Reviewed, fixes in 86d1fafbe. In a browser: not checked.
 - Jobs 7 and 8 joined into `d/feat/ai-calling-agent-ca3-c`: 838e8bdd8, with all translations d482d1624. 1,151 unit and language tests of the parts it touches pass.
 - Job 5, proof from Plivo's record and lookup: 0ac9abe4c, 9f6659b46 (with the four small points of the second look). 398 database tests on a new database, typecheck and eslint pass. Review in progress. Plivo's real answers: not checked.
+- Job 9, documents and switches: f45c2bed8. 56 tests of the lists pass.
 - Job 6, voice service: 1a240a376, 3e32f7d11 (answering machines), 69160540a, 29087e6ef. Reviewed. Real calls, Sarvam's judgement of machines, native readers: not checked.
 
 ## Left
 
-review of 5; 9 documents (in progress); the operations page must not count calls that were never dialled as not confirmed; the whole check.
+review of 5; the operations page must not count calls that were never dialled as not confirmed; the whole check.
 
 ## Decisions
 
