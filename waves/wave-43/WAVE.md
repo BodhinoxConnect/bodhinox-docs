@@ -1,12 +1,12 @@
 # Wave 43
 
-**Status:** In progress. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Ready to merge. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-f](v2.3-f.md) | Facebook Messenger in the inbox | L | In progress | - |
+| [v2.3-f](v2.3-f.md) | Facebook Messenger in the inbox | L | Ready to merge | [362](https://github.com/BodhinoxConnect/bodhinox_chat/pull/362) at 7f02dc7b1, [360](https://github.com/BodhinoxConnect/bodhinox_chat/pull/360) |
 
 ## Plan
 
