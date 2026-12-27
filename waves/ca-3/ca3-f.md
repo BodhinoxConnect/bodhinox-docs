@@ -12,11 +12,15 @@ Pilot kit
 
 ## Done, with proof
 
-- Job 12, database: ad17ed7fe. 170 database tests, 76 with the other kind of table owner, 229 unit tests, typecheck and lint pass. Second review in progress.
+- Job 12, database: ad17ed7fe. 170 database tests, 76 with the other kind of table owner, 229 unit tests, typecheck and lint pass. Reviewed; fixes in 001646b85 (57 database tests with each kind of owner, 499 unit tests pass), recheck in progress.
+- Job 13, weekly sheet: bfc75c0e0. 42 database and 355 unit tests pass; 2 browser tests pass (keyboard, Arabic on a phone, lost answer while saving). Reviewed, no blocker; smaller points being fixed.
+- Job 14, console tab Pilot: ad8fd2c1c, 1178b3a1b. Unit tests, typecheck and lint pass; seen in a real browser at 1280 and 390 wide, light and dark, with invented data.
+- Languages: b636506df (Spanish, Portuguese, Korean, Hindi). 255 language tests pass. Native readers: not checked.
+- Job 15, runbook and documents: 07946593c.
 
 ## Left
 
-Jobs on `d/feat/ai-calling-agent-ca3-f` (this laptop only, starts from ca3-d): 12 database (built); 13 weekly sheet (in progress); 14 console tab Pilot (in progress); 15 runbook, languages, documents.
+Review fixes, translations of changed texts, full test run, push. Branch: `d/feat/ai-calling-agent-ca3-f` (this laptop only, starts from ca3-d). Real calls: not checked.
 
 ## Decisions
 
@@ -25,4 +29,4 @@ Jobs on `d/feat/ai-calling-agent-ca3-f` (this laptop only, starts from ca3-d): 1
 
 ## Next step
 
-Finish 13 and 14, then 15, the review of the whole and the full test run.
+Merge the review fixes, then the full test run and the push.

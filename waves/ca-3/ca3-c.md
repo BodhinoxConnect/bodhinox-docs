@@ -26,4 +26,4 @@ None yet.
 
 ## Next step
 
-Read Design, check it against the code on a fresh `main`, then start the branch.
+Read Design, check it against the code, then start the branch. A detailed design is being written (27 December 2026).
