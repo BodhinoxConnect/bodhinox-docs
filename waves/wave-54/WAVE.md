@@ -6,7 +6,7 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-d](v3.3-d.md) | Create and schedule Instagram posts, reels and stories | L | Server side being built | - |
+| [v3.3-d](v3.3-d.md) | Create and schedule Instagram posts, reels and stories | L | Built, in review | [373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft |
 
 ## Plan
 

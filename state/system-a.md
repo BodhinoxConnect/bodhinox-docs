@@ -30,11 +30,11 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Work | Branch, commit | Done | Running or left |
 |---|---|---|---|
 | Pull request 370 | `a/fix/link-keeps-stop`, 55c4c0c24 | READY: reviewed three times, findings fixed, all GitHub checks green | Waits for the owner's merge |
-| Wave 44 | `a/feat/messenger-flows`, 815b4598e (pull request 371, draft) | Pieces A, B, C built | Running: review of C (`a/fix/messenger-flow-review`), D (AI replies), E (screens, `a/feat/messenger-screens`). Left: join 370 through `a/feat/messenger-automation` (91910fd14), F, G |
+| Wave 44 | `a/feat/messenger-flows`, 815b4598e (pull request 371, draft) | Pieces A, B, C built | E (screens, `a/feat/messenger-screens`, 3255858de) built. Running: review of C (`a/fix/messenger-flow-review`), D (AI replies), translations. Left: join 370 through `a/feat/messenger-automation` (91910fd14), F, G |
 | Wave 52, v3.3-c | `a/feat/instagram-multi-connect`, 62a97352e | Built, reviewed, fixed | Screens to look at, translations |
 | Wave 52, v3.3-a | `a/feat/comment-keywords`, from 840418852 | | Running: server side. Left: review, screens, translations |
 | Wave 53, v3.4-b | `a/feat/ai-contact-details`, fedb690cd | Server side built | Running: review. Left: screens, translations. v3.3-b starts after v3.3-a |
-| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Part 1 (tables, permission, Meta calls, upload) built and tested at 95edcb973. Running: its review; publishing and routes (`a/feat/instagram-publish-worker`); screens (`a/feat/instagram-posts-screens`) |
+| Wave 54, v3.3-d | `a/feat/instagram-posts-screens`, a58f5b0d4 ([pull request 373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft, on top of wave 52) | Everything built and joined: tables, upload, publishing, routes, screens, 12 languages | Running: two reviews (`a/feat/instagram-publishing`, `a/feat/instagram-publish-worker`), first look in a browser, full GitHub tests. Left: join the review fixes, App Review guide |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
