@@ -52,7 +52,9 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 3. Finish 52, then 53 and 54, then 55 and 56, and 57 alone ([BUILDING.md](../BUILDING.md)). "Merged first" in the wave pages now means "in the branch below", because the owner merges everything later.
 4. Each wave: tests, review by a second worker, screens looked at, all GitHub tests green, a row in MERGE-LIST.md, this page updated. No merge into `main`.
 
-**No merges into main since 26 December 2026, 09:00 (owner):** "do NOT merge anything into main. Work on the branch for each task, raise the pull request, and keep every branch up to date with main and ready to merge. I will merge them all into main at once after I am back."
+**Changed by the owner on 30 December 2026:** "after the waves completed merge all the build backlogs and completed waves merge to main". When waves 44 and 52 to 57 are complete, the waves chat of System A merges the built backlog and wave pull requests itself, one at a time, by the steps below. Until then nothing is merged. Pull requests of Systems B and C stay with their own chats and the owner; 324 stays unmerged.
+
+**No merges into main since 26 December 2026, 09:00 (owner), until then:** "do NOT merge anything into main. Work on the branch for each task, raise the pull request, and keep every branch up to date with main and ready to merge. I will merge them all into main at once after I am back."
 
 Order, dates and state of every pull request of both chats: [MERGE-LIST.md](../MERGE-LIST.md).
 

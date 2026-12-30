@@ -2,6 +2,8 @@
 
 Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The owner merges everything after coming back. Each chat keeps its own rows up to date.
 
+**Changed by the owner on 30 December 2026:** "after the waves completed merge all the build backlogs and completed waves merge to main". When waves 44 and 52 to 57 are complete, the waves chat of System A merges the built backlog and wave pull requests itself, one at a time, by the steps below. Until then nothing is merged. Pull requests of Systems B and C stay with their own chats and the owner; 324 stays unmerged.
+
 ## Before you start
 
 1. Merge from top to bottom. The database changes are dated in this order.
