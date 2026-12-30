@@ -1,6 +1,6 @@
 # Wave 53
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** In progress since 30 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 

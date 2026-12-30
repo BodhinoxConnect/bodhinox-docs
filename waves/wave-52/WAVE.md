@@ -6,7 +6,7 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | Not started | - |
+| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | In progress | - |
 | [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | In progress | - |
 
 ## Plan
