@@ -1,13 +1,13 @@
 # Wave 52
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** In progress since 30 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
 | [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | Not started | - |
-| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | Not started | - |
+| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | In progress | - |
 
 ## Plan
 
