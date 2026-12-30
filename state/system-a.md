@@ -39,7 +39,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Wave 55, v3.4-a | `a/feat/hot-leads-screens`, 1fa70e02a ([pull request 380](https://github.com/BodhinoxConnect/bodhinox_chat/pull/380), draft, on top of wave 54) | Server side built and reviewed, three findings fixed; screens built and looked at, browser tests 4 of 4; 12 languages; waves 53 and 54 joined | GitHub tests running on 1fa70e02a. Left: the calendar joins, the new `main`, pull request ready |
 | Wave 55, v3.3-e | `a/feat/post-calendar` (4c1668e1d), `a/feat/post-calendar-screens` | Server side built; 1,118 unit tests and 9 database test files pass | Running: second review, screens |
 | Wave 56, v3.4-d | `a/feat/ai-crm-deals` (3ef475722), `a/feat/ai-crm-deals-screens` | Server side built; 1,030 unit test runs and 18 new database tests pass | Running: second review, screens |
-| Wave 56, v3.4-c | `a/feat/auto-translate` (54f7a0c82), `a/feat/auto-translate-screens` | Server side built and reviewed (6f91bf1b1), three findings fixed | Running: screens |
+| Wave 56, v3.4-c | `a/feat/auto-translate-screens`, 4ff2e7e6d ([pull request 381](https://github.com/BodhinoxConnect/bodhinox_chat/pull/381), draft, on top of wave 55) | Server side built and reviewed, three findings fixed; screens built and looked at, browser tests 4 of 4; 12 languages; waves 53 to 55 (hot leads) joined | GitHub tests running on 4ff2e7e6d. Left: v3.4-d joins, the new `main`, pull request ready |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
