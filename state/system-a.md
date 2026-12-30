@@ -39,7 +39,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Wave 55, v3.4-a | `a/feat/hot-leads` (396db3265), `a/feat/hot-leads-screens` (03b1c0591) | Server side built and reviewed, three findings fixed; screens built; 12 languages | Running: a look at the screens, browser test. Left: join on wave 54, GitHub tests, pull request |
 | Wave 55, v3.3-e | `a/feat/post-calendar`, from 21fd4ef1f (53 and 54 joined) | Started 30 December 2026 | Running: server side |
 | Wave 56, v3.4-d | `a/feat/ai-crm-deals`, from 9b36ad330 | Started 30 December 2026 | Running: server side |
-| Wave 56, v3.4-c | `a/feat/auto-translate`, on top of wave 55's screens | Started 30 December 2026 | Running: server side |
+| Wave 56, v3.4-c | `a/feat/auto-translate` (54f7a0c82), `a/feat/auto-translate-screens` | Server side built, 997 unit and 26 new database tests pass | Running: second review, screens |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
