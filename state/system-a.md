@@ -25,16 +25,16 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Being built (4) | 44, 52, 53, 54: see the table below. RCS (v2.3-h) stays on hold |
 | Not started (3) | [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
 
-**The waves in work, 30 December 2026.** Everything has its switch off. No pull request here is ready to merge yet.
+**The waves in work, 30 December 2026.** Everything has its switch off. Wave 54 goes first (owner, 30 December 2026: "finish this features on priority").
 
 | Work | Branch, commit | Done | Running or left |
 |---|---|---|---|
-| Pull request 370 | `a/fix/link-keeps-stop`, 55c4c0c24 | Reviewed three times, findings fixed | GitHub tests running, no failure so far |
+| Pull request 370 | `a/fix/link-keeps-stop`, 55c4c0c24 | READY: reviewed three times, findings fixed, all GitHub checks green | Waits for the owner's merge |
 | Wave 44 | `a/feat/messenger-flows`, 815b4598e (pull request 371, draft) | Pieces A, B, C built | Running: review of C (`a/fix/messenger-flow-review`), D (AI replies), E (screens, `a/feat/messenger-screens`). Left: join 370 through `a/feat/messenger-automation` (91910fd14), F, G |
 | Wave 52, v3.3-c | `a/feat/instagram-multi-connect`, 62a97352e | Built, reviewed, fixed | Screens to look at, translations |
 | Wave 52, v3.3-a | `a/feat/comment-keywords`, from 840418852 | | Running: server side. Left: review, screens, translations |
 | Wave 53, v3.4-b | `a/feat/ai-contact-details`, fedb690cd | Server side built | Running: review. Left: screens, translations. v3.3-b starts after v3.3-a |
-| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Running: first half of the server side (data, permissions, upload, Meta calls). Left: worker and publishing, screens |
+| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Tables, permission and Meta calls pushed (ff3403ded), not reviewed. Running: upload and tests; the publishing worker and routes (`a/feat/instagram-publish-worker`). Left: screens, review |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
@@ -42,7 +42,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 
 **Next steps of the new waves chat, in order**
 
-1. Pull request 370: when GitHub is green on 55c4c0c24, set its row in MERGE-LIST.md to READY.
+1. Wave 54 first: publishing worker and routes, screens, review, pull request, App Review guide.
 2. Wave 44: join the pieces, translations, browser test, full GitHub tests, then pull request 371 ready on top of 362.
 3. Finish 52, then 53 and 54, then 55 and 56, and 57 alone ([BUILDING.md](../BUILDING.md)). "Merged first" in the wave pages now means "in the branch below", because the owner merges everything later.
 4. Each wave: tests, review by a second worker, screens looked at, all GitHub tests green, a row in MERGE-LIST.md, this page updated. No merge into `main`.
