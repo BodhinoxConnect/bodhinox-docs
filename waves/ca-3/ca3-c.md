@@ -1,6 +1,6 @@
 # ca3-c: Outbound dialling
 
-**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** In progress
+**Version:** [AI Calling Agent](../../versions/ai-calling-agent.md) | **Wave:** [CA-3](WAVE.md) | **Size:** L | **Status:** Code done, pushed, waits for merge
 
 ## Goal
 
@@ -14,7 +14,7 @@ Outbound dialling
 
 ## Done, with proof
 
-All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 voice service tests pass.
+Pushed on 30 December 2026: `d/feat/ai-calling-agent-ca3-c` at caf6ead69, level with `main` 8da85562c. Joined branch 74475ed3a: typecheck, lint and all 1,289 voice service tests pass.
 
 - Design: written and read through (27 December 2026).
 - Job 1, tables: febbf8bd9, 6ea4051c1. 15 table tests pass; reviewed.
@@ -30,7 +30,7 @@ All on this laptop only. Joined branch 74475ed3a: typecheck, lint and all 1,289 
 
 ## Left
 
-the browser tests, then push. Whole check on bf8546451: typecheck, lint, build, 6,849 database tests, 36 load tests pass; 4 of 24,621 unit tests failed because of an outdated stand-in in one test file, fixed in 91f0ca502, that file passes.
+Pull request (waits for the GitHub sign-in). Whole check: typecheck, lint, build, 6,849 database tests and 36 load tests pass on bf8546451; 4 of 24,621 unit tests failed because of an outdated stand-in in one test file, fixed in 91f0ca502, that file passes. Browser tests, 24 files: 90 passed, 2 Arabic screen tests passed on the second try, 1 contact list test failed; it and the Arabic tests were then run alone twice and passed (the Arabic desktop one once more on a second try). Real calls: not checked.
 
 ## Decisions
 
@@ -42,4 +42,4 @@ First test call by us: with a separate test workspace of ours that goes the cust
 
 ## Next step
 
-The whole check, then push, `d/feat/ai-calling-agent-ca3-c`.
+The calling rules, [ca3-d](ca3-d.md).

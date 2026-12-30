@@ -15,8 +15,8 @@
 | `d/feat/ai-calling-agent-ca3-b` | ca3-b, line onboarding | Code done, tested and pushed: d308bb0a8. It contains ca3-a 649358b1e and `main` 8da85562c. Merge after ca3-a. Pull request waits for the GitHub sign-in. Real numbers and calls: not checked |
 | `d/feat/ai-calling-agent-ca3-d1` | ca3-d, first half: do-not-call list, opt-out in the call, complaints, terms | Code done, reviewed, tested and pushed: d8c0693ac. It contains ca3-b d308bb0a8 and `main` 8da85562c. Merge after ca3-b. Pull request waits for the GitHub sign-in. Real calls: not checked |
 | `d/feat/ai-calling-agent-ca3-f` | ca3-f, pilot kit | Code done, reviewed, tested and pushed: 9e9c2bcdd. It contains ca3-d1 d8c0693ac and `main` 8da85562c. Merge after ca3-d1. Pull request waits for the GitHub sign-in. Real calls: not checked |
-| `d/feat/ai-calling-agent-ca3-c`, `-ca3-c-livekit`, `-ca3-c-service`, `-ca3-c-erasure`, `-ca3-c-list` | ca3-c, outgoing calls | On this laptop only, starts from ca3-f. Being built, see [ca3-c](../waves/ca-3/ca3-c.md). Nobody can be dialled |
-| `d/feat/ai-calling-agent-ca3-d2` | ca3-d, second half: the rules every outgoing call must pass | On this laptop only, starts from ca3-c. Database part built; the rules are being built, see [ca3-d](../waves/ca-3/ca3-d.md) |
+| `d/feat/ai-calling-agent-ca3-c` | ca3-c, outgoing calls | Code done, reviewed, tested and pushed: caf6ead69, level with `main` 8da85562c. Merge after ca3-f. Pull request waits for the GitHub sign-in. Nobody can be dialled. Real calls: not checked |
+| `d/feat/ai-calling-agent-ca3-d2` | ca3-d, second half: the rules every outgoing call must pass | On this laptop only, starts from ca3-c. Database part built and reviewed (532051ac8). Rules, do-not-call list and phone line parts: written in part, not committed, not reviewed, see [ca3-d](../waves/ca-3/ca3-d.md) |
 | `d/fix/build-type-check-memory` | The production build checks the types of the app only, so it stays inside its 6 GB | Pushed, 1d46bc55b, on `main` 8da85562c. Build at 6 GB, config tests (41) pass, and a wrong type in the app still stops the build. Full suite not run: only build settings changed. Merge this one first. Pull request waits for the GitHub sign-in |
 | `d/fix/hide-indian-digits` | Masks numbers in every digit set of the app's languages before an AI call | Pushed, b9153a45d, level with `main` 8da85562c. All unit tests (two files on a repeat, time-outs on a busy laptop) and typecheck pass; database tests (5,580), load, lint and build pass on cd0e911d, after which only this rule file and its test changed. Real provider call not checked. Pull request waits for the GitHub sign-in |
 | `d/feat/voice-bakeoff-tools` | CA-0 test tools | To finish. Only on this laptop: it names supplier prices, so the owner decides about pushing |
@@ -32,7 +32,7 @@ Book_App: `main` matches GitHub. One stash, "separate accounts for everyone (sto
 
 ## Next step
 
-Outgoing calls, [ca3-c](../waves/ca-3/ca3-c.md): built and reviewed; the whole check runs on bf8546451, then push. After that the second half of ca3-d, then ca3-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
+The second half of ca3-d, [ca3-d](../waves/ca-3/ca3-d.md): finish, test and review the rules, do-not-call and phone line parts, join them, then wire them in. After that ca3-e. Plan: [the handoff](../waves/ca-1/HANDOFF.md).
 
 ## Waiting for the owner
 
