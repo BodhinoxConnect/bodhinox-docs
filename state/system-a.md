@@ -34,7 +34,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Wave 52, v3.3-c | `a/feat/instagram-multi-connect`, 62a97352e | Built, reviewed, fixed | Screens to look at, translations |
 | Wave 52, v3.3-a | `a/feat/comment-keywords`, from 840418852 | | Running: server side. Left: review, screens, translations |
 | Wave 53, v3.4-b | `a/feat/ai-contact-details`, fedb690cd | Server side built | Running: review. Left: screens, translations. v3.3-b starts after v3.3-a |
-| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Tables, permission and Meta calls pushed (ff3403ded), not reviewed. Running: upload and tests; the publishing worker and routes (`a/feat/instagram-publish-worker`). Left: screens, review |
+| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Part 1 (tables, permission, Meta calls, upload) built and tested at 95edcb973. Running: its review; publishing and routes (`a/feat/instagram-publish-worker`); screens (`a/feat/instagram-posts-screens`) |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
