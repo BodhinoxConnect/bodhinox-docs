@@ -20,7 +20,8 @@ The owner asked for System B's work to go live the same day, during the release 
 - [313](https://github.com/BodhinoxConnect/bodhinox_chat/pull/313) (Instagram photo retry) is merged (be8587056) and deployed on web and worker.
 - Before them: database backups `before-system-b-2026-12-30` and `before-ig-photo-retry-2026-12-30`, tags `live-before-system-b-2026-12-30` and `live-before-ig-photo-retry-2026-12-30`.
 - System A: pull request 370 changes `src/lib/contacts/identity-link.ts`, which 313 also changed. Bring `main` in before merging it.
-- Open: [375](https://github.com/BodhinoxConnect/bodhinox_chat/pull/375) (313 c, source of checkout links) contains [374](https://github.com/BodhinoxConnect/bodhinox_chat/pull/374) (313 b, clicks per button). Both reviewed and fit to merge with `CLICK_DETAILS_ENABLED` off; merge after the tests of 375 pass and the owner says so. If 375 merges before draft 364, 364 needs new migration times. Not tried in a browser. Before the switch goes on: privacy text, see the runbook.
+- [375](https://github.com/BodhinoxConnect/bodhinox_chat/pull/375) with [374](https://github.com/BodhinoxConnect/bodhinox_chat/pull/374) (313 b and c, click tracking) is merged (bb8bc191a) and deployed on web and worker, after the owner's approval. Backup `before-click-tracking-2026-12-30`, tag `live-before-click-tracking-2026-12-30`. `CLICK_DETAILS_ENABLED` is off; before it goes on: privacy text and the steps in the runbook. Not tried in a browser. Draft 364 now needs new migration times (later than 20270411090100).
+- Next of the partly built features: 70 b (needs draft 369 finished first). 95 cannot be built yet (Meta beta).
 
 "Next step" below and the merge order table are history where they say "ready to merge": those pull requests are live.
 
