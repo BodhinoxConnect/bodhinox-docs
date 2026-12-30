@@ -12,7 +12,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 
 | Chat | Work | State |
 |---|---|---|
-| New waves chat | Waves 44, 52, 53, 54, 55, 56, 57 and the review of pull request 370 | Takes over from the old waves chat |
+| New waves chat | Waves 44, 52, 53, 54, 55, 56, 57 and the review of pull request 370 | Working since 30 December 2026 |
 | Old waves chat ("Alpha_Plan all remaining waves") | None | Stopped 27 December 2026 at the weekly limit. Do not start it again: two chats would change the same files |
 | Backlog chat ("Alpha_Backlog Waves System A") | A06 part 2 (367), A07 and on | Stopped the same day. The owner has not restarted it |
 
@@ -22,8 +22,19 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 |---|---|
 | Live (46) | 1 to 39, 35.1, 45 to 50. Wave 50 with its switch off |
 | Ready, the owner merges (5) | 51 (310, 328), 40 (299), 41 (332, 340), 42 (349, 356), 43 (360, 362) |
-| Being built (1) | 44: pieces A and B of [v2.3-g](../waves/wave-44/v2.3-g.md) are built and joined at 902cff4c9 on `a/feat/messenger-flows` (worktree `wave-44-flows`), pushed, no pull request yet. RCS stays on hold |
-| Not started (6) | [52](../waves/wave-52/WAVE.md), [53](../waves/wave-53/WAVE.md), [54](../waves/wave-54/WAVE.md), [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
+| Being built (4) | 44, 52, 53, 54: see the table below. RCS (v2.3-h) stays on hold |
+| Not started (3) | [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
+
+**The waves in work, 30 December 2026.** Everything has its switch off. No pull request here is ready to merge yet.
+
+| Work | Branch, commit | Done | Running or left |
+|---|---|---|---|
+| Pull request 370 | `a/fix/link-keeps-stop`, 55c4c0c24 | Reviewed three times, findings fixed | GitHub tests running, no failure so far |
+| Wave 44 | `a/feat/messenger-flows`, 815b4598e (pull request 371, draft) | Pieces A, B, C built | Running: review of C (`a/fix/messenger-flow-review`), D (AI replies), E (screens, `a/feat/messenger-screens`). Left: join 370 through `a/feat/messenger-automation` (91910fd14), F, G |
+| Wave 52, v3.3-c | `a/feat/instagram-multi-connect`, 62a97352e | Built, reviewed, fixed | Screens to look at, translations |
+| Wave 52, v3.3-a | `a/feat/comment-keywords`, from 840418852 | | Running: server side. Left: review, screens, translations |
+| Wave 53, v3.4-b | `a/feat/ai-contact-details`, fedb690cd | Server side built | Running: review. Left: screens, translations. v3.3-b starts after v3.3-a |
+| Wave 54, v3.3-d | `a/feat/instagram-publishing`, from 840418852 | | Running: first half of the server side (data, permissions, upload, Meta calls). Left: worker and publishing, screens |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
@@ -31,9 +42,9 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 
 **Next steps of the new waves chat, in order**
 
-1. Finish the second review of pull request 370 (5e0dfeaec, all GitHub checks green) and fix what it finds. Wave 44 already contains its commits, so bring any fix into it.
-2. Wave 44: pieces C, D, E, F, G in the worktree `wave-44-flows`, then the pull request on top of 362.
-3. Wave 52, each new wave on top of the one before. Then 53 and 54, 55 and 56, and 57 alone ([BUILDING.md](../BUILDING.md)). "Merged first" in the wave pages now means "in the branch below", because the owner merges everything later.
+1. Pull request 370: when GitHub is green on 55c4c0c24, set its row in MERGE-LIST.md to READY.
+2. Wave 44: join the pieces, translations, browser test, full GitHub tests, then pull request 371 ready on top of 362.
+3. Finish 52, then 53 and 54, then 55 and 56, and 57 alone ([BUILDING.md](../BUILDING.md)). "Merged first" in the wave pages now means "in the branch below", because the owner merges everything later.
 4. Each wave: tests, review by a second worker, screens looked at, all GitHub tests green, a row in MERGE-LIST.md, this page updated. No merge into `main`.
 
 **No merges into main since 26 December 2026, 09:00 (owner):** "do NOT merge anything into main. Work on the branch for each task, raise the pull request, and keep every branch up to date with main and ready to merge. I will merge them all into main at once after I am back."
