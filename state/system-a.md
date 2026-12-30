@@ -38,8 +38,8 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Wave 54, v3.3-d | `a/feat/instagram-posts-screens`, 8227ae41b ([pull request 373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft, on top of wave 52) | Built, reviewed, screens looked at, 12 languages, posting can be limited to chosen workspaces (`IG_PUBLISHING_ACCOUNTS`), App Review guide written; the fix for the one red browser test (wave 52's) is joined | All GitHub tests green at 8227ae41b. Now on top of wave 53 (bfd7e41a6), GitHub tests running on it. Left: the new `main`, pull request ready |
 | Wave 55, v3.4-a | `a/feat/hot-leads` (396db3265), `a/feat/hot-leads-screens` (03b1c0591) | Server side built and reviewed, three findings fixed; screens built; 12 languages | Running: a look at the screens, browser test. Left: join on wave 54, GitHub tests, pull request |
 | Wave 55, v3.3-e | `a/feat/post-calendar` (4c1668e1d), `a/feat/post-calendar-screens` | Server side built; 1,118 unit tests and 9 database test files pass | Running: second review, screens |
-| Wave 56, v3.4-d | `a/feat/ai-crm-deals`, 3ef475722 | Server side built; 1,030 unit test runs and 18 new database tests pass | Running: second review. Left: screens |
-| Wave 56, v3.4-c | `a/feat/auto-translate` (54f7a0c82), `a/feat/auto-translate-screens` | Server side built, 997 unit and 26 new database tests pass | Running: second review, screens |
+| Wave 56, v3.4-d | `a/feat/ai-crm-deals` (3ef475722), `a/feat/ai-crm-deals-screens` | Server side built; 1,030 unit test runs and 18 new database tests pass | Running: second review, screens |
+| Wave 56, v3.4-c | `a/feat/auto-translate` (54f7a0c82), `a/feat/auto-translate-screens` | Server side built and reviewed (6f91bf1b1), three findings fixed | Running: screens |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
