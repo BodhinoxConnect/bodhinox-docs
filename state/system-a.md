@@ -6,7 +6,7 @@
 
 ### Handoff, 30 December 2026
 
-The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 57. This section is newer than the table below. Checked against git and GitHub on 30 December 2026; `main` is still 8da85562c.
+The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 57. This section is newer than the table below. 30 December 2026, 18:04: the owner merged System B's pull requests, `main` is now be8587056; System A's branches must take it in ([MERGE-LIST.md](../MERGE-LIST.md)).
 
 **Who does what**
 
