@@ -1,13 +1,13 @@
 # Wave 55
 
-**Status:** Not started. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Being built since 30 December 2026 (v3.4-a first). Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
 | [v3.3-e](v3.3-e.md) | Post calendar, and the auto DM attached before publishing | M | Not started | - |
-| [v3.4-a](v3.4-a.md) | Hot-lead alerts, routing and scoring rules | M | Not started | - |
+| [v3.4-a](v3.4-a.md) | Hot-lead alerts, routing and scoring rules | M | Being built | `a/feat/hot-leads` |
 
 ## Plan
 

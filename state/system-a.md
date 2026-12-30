@@ -22,7 +22,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 |---|---|
 | Live (46) | 1 to 39, 35.1, 45 to 50. Wave 50 with its switch off |
 | Ready, the owner merges (5) | 51 (310, 328), 40 (299), 41 (332, 340), 42 (349, 356), 43 (360, 362) |
-| Being built (4) | 44, 52, 53, 54: see the table below. RCS (v2.3-h) stays on hold |
+| Being built (5) | 44, 52, 53, 54, 55: see the table below. RCS (v2.3-h) stays on hold |
 | Not started (3) | [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
 
 **The waves in work, 30 December 2026.** Everything has its switch off. Wave 54 goes first (owner, 30 December 2026: "finish this features on priority").
@@ -36,6 +36,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Wave 52, v3.3-a | `a/feat/comment-keywords-screens`, 2419a3b48 (contains e025fbf96) | Server side built, reviewed, fixed; screens built, 578 tests pass | Running: translations. Left: look at the screens and browser test, final wave 44, full GitHub tests, pull request |
 | Wave 53, v3.4-b | `a/feat/ai-contact-details`, f9f2636e7 | Server side built and reviewed, five findings fixed; screens built (29 tests); 12 languages | Running: look at the screens, browser test. Left: full GitHub tests. v3.3-b: server side running on `a/feat/default-reply-options` |
 | Wave 54, v3.3-d | `a/feat/instagram-posts-screens`, a19e6ca94 ([pull request 373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft, on top of wave 52) | Built, reviewed, fixed, screens looked at (computer, phone, dark), 12 languages, App Review guide written | Running: limit posting to chosen workspaces; join waves 44 and 52. Left: all GitHub tests green, the new `main`, pull request ready |
+| Wave 55, v3.4-a | `a/feat/hot-leads`, from f9f2636e7 | Started 30 December 2026 | Running: server side. Then review, screens, translations. v3.3-e waits for 53 and 54 |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
