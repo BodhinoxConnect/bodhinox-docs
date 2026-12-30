@@ -22,21 +22,23 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 |---|---|
 | Live (46) | 1 to 39, 35.1, 45 to 50. Wave 50 with its switch off |
 | Ready, the owner merges (5) | 51 (310, 328), 40 (299), 41 (332, 340), 42 (349, 356), 43 (360, 362) |
-| Being built (5) | 44, 52, 53, 54, 55: see the table below. RCS (v2.3-h) stays on hold |
-| Not started (3) | [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
+| Being built (6) | 44, 52, 53, 54, 55, 56: see the table below. RCS (v2.3-h) stays on hold |
+| Not started (1) | [57](../waves/wave-57/WAVE.md): planned |
 
 **The waves in work, 30 December 2026.** Everything has its switch off. Wave 54 goes first (owner, 30 December 2026: "finish this features on priority").
 
 | Work | Branch, commit | Done | Running or left |
 |---|---|---|---|
 | Pull request 370 | `a/fix/link-keeps-stop`, c0243b94b | READY: reviewed three times, findings fixed, new `main` joined, all GitHub checks green | Waits for the owner's merge |
-| Wave 44 | `a/feat/messenger-flows`, d8d3ff0aa (pull request 371, draft) | All pieces built (flows, AI, screens, docs, browser test); A to D reviewed; screens looked at; browser tests 8 of 8 | Running: review of screens and docs. Left: the new `main` from below, full GitHub tests, pull request ready |
+| Wave 44 | `a/feat/messenger-flows`, 8ead537ad (pull request 371, draft) | All pieces built and reviewed, findings fixed; screens looked at; browser tests 8 of 8 | Left: the new `main` from below, full GitHub tests, pull request ready |
 | New `main` into the branches | `a/sync/main-chain` | 370, 310 and 299 done | Running: 312, 316, 323, 325, 328, 332, 340. Then 336 to 362, then the waves. The owner agreed on 30 December 2026 to update the backlog pull requests too, on GitHub only: the worktrees `a03-*` and `a04-*` stay untouched, so their local branches will be behind |
 | Wave 52, v3.3-a and v3.3-c | `a/feat/comment-keywords`, 7c873b618 ([pull request 376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), draft, on top of wave 44) | Built, reviewed, fixed; screens looked at in a browser; 4 browser tests pass; 12 languages; wave 44 (d8d3ff0aa) joined | GitHub tests running on 7c873b618. Left: last fixes of wave 44, the new `main`, pull request ready |
-| Wave 53, v3.4-b | `a/feat/ai-contact-details`, f9f2636e7 | Server side built and reviewed, five findings fixed; screens built (29 tests); 12 languages | Running: look at the screens, browser test. Left: join with v3.3-b, full GitHub tests, pull request |
+| Wave 53, v3.4-b | `a/feat/ai-contact-details`, fc45c0481 (v3.3-b joined) | Server side built and reviewed, five findings fixed; screens built and looked at, browser test 2 of 2; 12 languages | Left: v3.3-b's translations, full GitHub tests, pull request of the wave |
 | Wave 53, v3.3-b | `a/feat/default-reply-screens`, 22f124f10 (contains the server side ed59c922c and waves 44 and 52) | Server side built and reviewed, three findings fixed; screens built; 675 unit and 4 browser tests pass | Running: translations. Left: look at the other screens |
 | Wave 54, v3.3-d | `a/feat/instagram-posts-screens`, 8227ae41b ([pull request 373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft, on top of wave 52) | Built, reviewed, screens looked at, 12 languages, posting can be limited to chosen workspaces (`IG_PUBLISHING_ACCOUNTS`), App Review guide written; the fix for the one red browser test (wave 52's) is joined | GitHub tests running on 8227ae41b. Left: the new `main`, pull request ready |
-| Wave 55, v3.4-a | `a/feat/hot-leads`, 9b36ad330 | Server side built, 22 new and 349 existing database tests pass | Running: second review, and screens on `a/feat/hot-leads-screens`. Then translations and a look at the screens. v3.3-e waits for 53 and 54 |
+| Wave 55, v3.4-a | `a/feat/hot-leads`, 9b36ad330 | Server side built, 22 new and 349 existing database tests pass | Running: second review, and screens on `a/feat/hot-leads-screens`. Then translations and a look at the screens |
+| Wave 55, v3.3-e | `a/feat/post-calendar`, from 21fd4ef1f (53 and 54 joined) | Started 30 December 2026 | Running: server side |
+| Wave 56, v3.4-d | `a/feat/ai-crm-deals`, from 9b36ad330 | Started 30 December 2026 | Running: server side. v3.4-c waits for v3.4-a's screens |
 
 **Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
 
