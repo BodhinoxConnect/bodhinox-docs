@@ -22,7 +22,7 @@ The owner asked for System B's work to go live the same day, during the release 
 - System A: pull request 370 changes `src/lib/contacts/identity-link.ts`, which 313 also changed. Bring `main` in before merging it.
 - Open: [374](https://github.com/BodhinoxConnect/bodhinox_chat/pull/374) (313 b, clicks per button on the campaign page, switch off). Reviewed, not merged. Next: 313 c.
 
-The merge order table below is history.
+"Next step" below and the merge order table are history where they say "ready to merge": those pull requests are live.
 
 ## Next step
 
