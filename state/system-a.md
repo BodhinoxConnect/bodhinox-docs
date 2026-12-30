@@ -30,7 +30,7 @@ The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 
 | Work | Branch, commit | Done | Running or left |
 |---|---|---|---|
 | Pull request 370 | `a/fix/link-keeps-stop`, 55c4c0c24 | READY: reviewed three times, findings fixed, all GitHub checks green | Waits for the owner's merge |
-| Wave 44 | `a/feat/messenger-flows`, 815b4598e (pull request 371, draft) | Pieces A, B, C built | E (screens, `a/feat/messenger-screens`, 3255858de) built. Running: review of C (`a/fix/messenger-flow-review`), D (AI replies), translations. Left: join 370 through `a/feat/messenger-automation` (91910fd14), F, G |
+| Wave 44 | `a/feat/messenger-flows`, a5720f609 (pull request 371, draft) | Pieces A to E built (flows, AI replies, screens); fixes from the review of C and pull request 370 joined; texts in 12 languages (c2713a898 on `a/feat/messenger-screens`) | Running: review of D, joining the texts. Left: F (docs, switches), G (browser test), look at the screens, full GitHub tests |
 | Wave 52, v3.3-c | `a/feat/instagram-multi-connect`, 62a97352e | Built, reviewed, fixed | Screens to look at, translations |
 | Wave 52, v3.3-a | `a/feat/comment-keywords`, from 840418852 | | Running: server side. Left: review, screens, translations |
 | Wave 53, v3.4-b | `a/feat/ai-contact-details`, fedb690cd | Server side built | Running: review. Left: screens, translations. v3.3-b starts after v3.3-a |
