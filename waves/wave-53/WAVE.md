@@ -34,4 +34,6 @@ Open questions for the owner, each with a recommended answer, are in the feature
 
 ## Next step
 
+Owner, 30 December 2026: build it. It starts on the branch of the wave before it, without waiting for a merge. The older note:
+
 Building waits for the owner's go. After wave 52 is merged: start both features.

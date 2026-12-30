@@ -4,6 +4,38 @@
 
 ## Now
 
+### Handoff, 30 December 2026
+
+The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 57. This section is newer than the table below. Checked against git and GitHub on 30 December 2026; `main` is still 8da85562c.
+
+**Who does what**
+
+| Chat | Work | State |
+|---|---|---|
+| New waves chat | Waves 44, 52, 53, 54, 55, 56, 57 and the review of pull request 370 | Takes over from the old waves chat |
+| Old waves chat ("Alpha_Plan all remaining waves") | None | Stopped 27 December 2026 at the weekly limit. Do not start it again: two chats would change the same files |
+| Backlog chat ("Alpha_Backlog Waves System A") | A06 part 2 (367), A07 and on | Stopped the same day. The owner has not restarted it |
+
+**Waves: 58 in all**
+
+| State | Waves |
+|---|---|
+| Live (46) | 1 to 39, 35.1, 45 to 50. Wave 50 with its switch off |
+| Ready, the owner merges (5) | 51 (310, 328), 40 (299), 41 (332, 340), 42 (349, 356), 43 (360, 362) |
+| Being built (1) | 44: pieces A and B of [v2.3-g](../waves/wave-44/v2.3-g.md) are built and joined at 902cff4c9 on `a/feat/messenger-flows` (worktree `wave-44-flows`), pushed, no pull request yet. RCS stays on hold |
+| Not started (6) | [52](../waves/wave-52/WAVE.md), [53](../waves/wave-53/WAVE.md), [54](../waves/wave-54/WAVE.md), [55](../waves/wave-55/WAVE.md), [56](../waves/wave-56/WAVE.md), [57](../waves/wave-57/WAVE.md): planned |
+
+**Backlog:** System A has A01 live with switches off, A02 to A06 mostly ready, A07 in work ([list](../backlog/system-a.md)). System B: [state/system-b.md](system-b.md). Nothing of System B is merged; its pull requests go before ours ([MERGE-LIST.md](../MERGE-LIST.md)).
+
+**Do not touch:** three worktrees hold uncommitted backlog work that exists only on this laptop: `a03-find-tools` (27 files, 2 commits not pushed), `a04-close-rules` (19 files), `a03-team-tools` (11 files).
+
+**Next steps of the new waves chat, in order**
+
+1. Finish the second review of pull request 370 (5e0dfeaec, all GitHub checks green) and fix what it finds. Wave 44 already contains its commits, so bring any fix into it.
+2. Wave 44: pieces C, D, E, F, G in the worktree `wave-44-flows`, then the pull request on top of 362.
+3. Wave 52, each new wave on top of the one before. Then 53 and 54, 55 and 56, and 57 alone ([BUILDING.md](../BUILDING.md)). "Merged first" in the wave pages now means "in the branch below", because the owner merges everything later.
+4. Each wave: tests, review by a second worker, screens looked at, all GitHub tests green, a row in MERGE-LIST.md, this page updated. No merge into `main`.
+
 **No merges into main since 26 December 2026, 09:00 (owner):** "do NOT merge anything into main. Work on the branch for each task, raise the pull request, and keep every branch up to date with main and ready to merge. I will merge them all into main at once after I am back."
 
 Order, dates and state of every pull request of both chats: [MERGE-LIST.md](../MERGE-LIST.md).
@@ -47,7 +79,7 @@ Rules for all systems are in `main` since 25 December 2026: `docs/systems/` (pul
 
 **Building now (owner, 26 December 2026: "Build all 10"):** batch A01, ten everyday chat tools. State and exact next step: [backlog/A01.md](../backlog/A01.md). After it, all other batches in order (owner, same day): [backlog/system-a.md](../backlog/system-a.md).
 
-**Waves chat:** wave 43 is ready (pull requests 360, 362); build wave 44 (`a/feat/messenger-automation`, `a/feat/messenger-flows`; wave 42 is ready: pull requests 349, 356). Keep all branches up to date with main. No merges (see Now). Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
+**Waves chat:** see the handoff of 30 December 2026 at the top. Before that: wave 43 is ready (pull requests 360, 362); build wave 44 (`a/feat/messenger-automation`, `a/feat/messenger-flows`; wave 42 is ready: pull requests 349, 356). Keep all branches up to date with main. No merges (see Now). Then the order in [BUILDING.md](../BUILDING.md). Nothing but launch fixes goes live from 29 December 2026 to 1 January 2027.
 
 The store builder is complete in main; it opens only after a shop address is saved. Not checked live: a published shop and checkout, online payment, buyer sign-in.
 
