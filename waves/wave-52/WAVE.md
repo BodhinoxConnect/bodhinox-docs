@@ -6,8 +6,8 @@
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | In progress | - |
-| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | In progress | - |
+| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | Built, in review on GitHub | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), 7c873b618 |
+| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | Built, in review on GitHub | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), 7c873b618 |
 
 ## Plan
 
