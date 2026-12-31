@@ -1,5 +1,7 @@
 # Backlog: 385 features outside waves 1 to 57
 
+**Changed by the owner, 31 December 2026:** from now on System B and System C build the backlog. System A has finished its part (A01 to A07). What is left and who builds it: **[NOT-BUILT-B-AND-C.md](NOT-BUILT-B-AND-C.md)**. System C takes over the areas of System A below. The AI Calling Agent and the phone apps are for the next version. All features with their state: [ALL-FEATURES.md](ALL-FEATURES.md).
+
 26 December 2026. The work is shared by **area**, so the two computers do not change the same files.
 
 | | [System A, Alpha](system-a.md) | [System B, Bravo](system-b.md) |

@@ -1,5 +1,7 @@
 # Backlog for System A, Alpha
 
+**The owner, 31 December 2026:** System A stops after A07. A08 to A51 go to System C, see [NOT-BUILT-B-AND-C.md](NOT-BUILT-B-AND-C.md).
+
 **Areas:** inbox and team, contacts, chatbots and flows, AI, channels and calling
 
 **Newest rule, the owner, 26 December 2026 about 09:10: do NOT merge anything into `main`.** Work on the branch of each task, open the pull request, keep every branch up to date with `main` and ready to merge; "I will merge them all into main at once after I am back." Do not stop to wait for a review by the owner; own tests and automated reviews stay. This replaces "Yes, merge when green".
