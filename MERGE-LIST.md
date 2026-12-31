@@ -25,9 +25,13 @@ System B's database changes are dated 10 April 2027 and the morning of 11 April 
 
 ## Merge order since the last pass, 31 December 2026
 
-The newest `main` (bb8bc191a) is in every pull request, and so are 370 and 372. **This order replaces the numbers in the table below:** 370 (c0243b94b), 372 (b106e2071), then 310 (8dc57c941), 299 (7e3ffa84b), 312 (2cc785d5e), 316 (cb19b30c4), 323 (f27c600aa), 325 (bbe1280c2), 328 (b1354285b), 332 (565933f1f), 340 (9d175dd91), 336 (43cfa54c7), 341 (d2c65ae3f), 346 (fa894a1e5), 348 (27fb668a2), 352 (a645c2304), 357 (62045f2d3), 349 (3daf757f7), 356 (9761b1ade), 359 (e2ea367ea), 365 (0c8c61f2e), 360 (c781502a4), 362 (8802c01a0), 371 (bd5d76995), 376 (6ae2b2afc), 377 (1b285055b), 373 (7bfe7adee), 380 (6bd561971), 381 (2003bcf38), 382 (ca8c137cd), 367 (726b0b050).
+The newest `main` (bb8bc191a) is in every pull request, and so are 370 and 372. **This order replaces the numbers in the table below:** 370 (c0243b94b), 372 (b106e2071), then 310 (cede532e8), 299 (7e3ffa84b), 312 (2cc785d5e), 316 (cb19b30c4), 323 (f27c600aa), 325 (bbe1280c2), 328 (b1354285b), 332 (565933f1f), 340 (9d175dd91), 336 (43cfa54c7), 341 (d2c65ae3f), 346 (fa894a1e5), 348 (27fb668a2), 352 (a645c2304), 357 (62045f2d3), 349 (3daf757f7), 356 (9761b1ade), 359 (e2ea367ea), 365 (0c8c61f2e), 360 (c781502a4), 362 (8802c01a0), 371 (bd5d76995), 376 (6ae2b2afc), 377 (1b285055b), 373 (7bfe7adee), 380 (6bd561971), 381 (2003bcf38), 382 (ca8c137cd), 367 (726b0b050).
 
 New: 365 goes before 362, because 362 and everything above it now contain it; 367 goes last, it contains 382. Tried in this order without a real merge: no conflict at any step. Laptop: 25,118 quick tests pass on 382 and 5,041 on 367, all 1,046 migrations run from an empty database. GitHub is testing all of them again; merge only on green.
+
+**Merging since 31 December 2026, 07:13, by the waves chat, with the owner's yes** (also to CodeQL alerts 3, 5, 7, 11, 22 and 37, all already open on `main`). One at a time, each with a tag; a backup before each step, the newest six stay. Nobody else merges into `main` until this is done. System B's 369 and 379 come after, and need new migration dates then.
+
+- 370: merged (8982b10b4), release running.
 
 ## Order
 
