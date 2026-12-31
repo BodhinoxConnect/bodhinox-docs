@@ -31,9 +31,10 @@ Both wait for the owner's approval; merging is frozen until 1 January 2027 (rele
 
 - [369](https://github.com/BodhinoxConnect/bodhinox_chat/pull/369) (81, faster campaign sending, head 340d58563): reviewed and rechecked. `CAMPAIGN_PARALLEL_SENDS` is off. No database change. Even with the switch off the send loop of every WhatsApp campaign is new. Switch on: worker `DB_POOL_SIZE=20` first, watch a day, then `CAMPAIGN_PARALLEL_SENDS=5`. All GitHub tests passed; 7 commits behind `main` after pull request 370.
 - [379](https://github.com/BodhinoxConnect/bodhinox_chat/pull/379) (70 b, held messages, head 380c9bb7c, contains 369): reviewed and rechecked. `CAMPAIGN_HELD_ENABLED` is off. Migrations 20270411093000 to 093200. All GitHub tests passed; 7 commits behind `main` after pull request 370.
-- Order: 369 then 379 (or 379 alone brings both). Merge only with green tests.
+- Order: System A prepares 369, 379, 368 and 364 on `a/sync/other-b` with new migration dates ([MERGE-LIST](../MERGE-LIST.md)); the owner merges them after System A's list. This chat does not redate them and brings no `main` into 369 and 379.
 - Before `CAMPAIGN_HELD_ENABLED` goes on: check that `broadcasts_pause_reason_check` lists `held_dropped`, try a new marketing template on each sending route with a test number (Meta's real held answer has not been seen), worker first, then web. Add to the runbook's known limits: a drop report that arrives before the message number is saved (longer after a worker crash) leaves the person "sent" and pauses no campaign.
-- System C: pull request 324 also needs the pause reason `held_dropped`. Draft 364 needs new migration times and the text for `held_dropped`.
+- System C: pull request 324 also needs the pause reason `held_dropped`. In work since 31 December 2026: 364 takes in 379 and gets the text for `held_dropped` (dates unchanged, System A gives the new ones). Its new head will be written here; please take that one into `a/sync/other-b`.
+- In work: System B's small open jobs on `b/fix/small-open-jobs`, on top of 379. Then 368.
 - System A, please note: 379 shares files with your 323, 325, 328, 332, 336, 340, 341 and 346.
 
 ## Next step
