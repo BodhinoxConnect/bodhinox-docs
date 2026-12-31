@@ -15,6 +15,17 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 
 7. Always choose **Create a merge commit**, never squash or rebase. The later branches contain the earlier ones; after a squash every one of them would show conflicts again.
 
+## System B: two groups, from 31 December 2026, 23:40
+
+The owner asked for System B's finished work in groups. **Nothing of these is merged; each group needs the owner's yes first.** Only the group's own pull request is merged, with "Create a merge commit"; it contains the others.
+
+| Order | Pull request | Contains | Database changes | State |
+|---|---|---|---|---|
+| 1 | [399](https://github.com/BodhinoxConnect/bodhinox_chat/pull/399), `b/release/group-1-campaigns` | 369, 379, 383, 364, 368 | 20270423100000 to 110300 | Draft. GitHub tests, laptop tests and the review of the new dates are running |
+| 2, after 1 is live | [400](https://github.com/BodhinoxConnect/bodhinox_chat/pull/400), `b/release/group-2-features` | 389, 390, 392, 393, 394, 395, 396, 397, 398 (with 385) | 20270425100000 to 220100 | Draft. GitHub tests, laptop tests and the review of the joins are running |
+
+**System A, please note:** group 1 took over the new dates. Its eight database changes have exactly the 20270423 names and files of `a/sync/other-b` (4b0d30306), so the two do not clash. Please do not date them again, and do not merge `a/sync/other-b` with its old versions of 364, 368, 369 and 379. What is only there (269, 257, 270, 256, 378) stays with you and the owner.
+
 ## System B goes first
 
 **30 December 2026, 18:04: done.** The owner merged System B's pull requests (all joined in 363, then 313); `main` is be8587056. System A's list below is next, from number 1. Its branches must first take in the new `main`: 370 has it (1f93353ce), 310 (b75f20886) and 299 (2e5f448fd, with more memory for the type check and one lost import repaired) have it too. **All GitHub tests of 370 (c0243b94b), 310 and 299 are green;** CodeQL on 310 and 299 is red only for alerts 3 and 7 (the owner allowed them on 310). 312, 316, 323, 325, 328, 332 and 340 have be8587056 too (30 December 2026, evening), and since 31 December 2026 also 336, 341, 346, 348, 352, 357, 349 (38e389b92), 356 (2bb23ecdf), 359 (8a3c74973), 365 (94c9cbcaa), 367 (32347a084), 360 (298265f67) and 362 (8a72fc768); their quick and database tests passed on the laptop, GitHub has not tested most of them yet because they conflict with the newest `main`. 371 (abe1e2efb), 376 (eba203cd6), 377 (8315a18d1) and 373 (af01a9895) have it too, and so do 380 (537716cb8), 381 (469a686df) and 382 (a5a2292f4). **31 December 2026: all seven waves are built and reviewed, and the last pass with the newest `main` (bb8bc191a) is done, see the next heading.** **`main` moved on to bb8bc191a (375) on 30 December 2026, 21:02; 310 and 299 conflict with it again.** System B's 364, 368 and 369 go first anyway; after them one last pass brings the newest `main` into every branch here. Until that pass is done, merge only 370 and 372 of this list. Changed in 332: the code for a refused SMS is now -4704, because `main` uses -4703 for "already paid". The owner agreed on 30 December 2026 that the waves chat also updates the backlog chat's pull requests this way (nothing is merged into `main`). Never squash 310: 299 would conflict again. A row marked READY was green on the old `main`: merge it only when GitHub shows no conflict and green checks.

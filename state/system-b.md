@@ -58,6 +58,15 @@ Nothing here is merged. New switches are off.
 - [398](https://github.com/BodhinoxConnect/bodhinox_chat/pull/398) (302, own pictures and videos on the link page, e9f05a6bf): built, reviewed and the review points fixed; GitHub tests running. Comes after 385. Migrations 20270425220000 and 20270425220100.
 - The rest is built in groups, one pull request per group, two builders side by side. In work: group 3 (367, 259, 362) on `b/feat/b20-member-ai-limits`, group 4 (179, 180, 186, 55) on `b/feat/b24-forms-and-alerts`. Then group 5 (254, 270, 304, 72), 6 (280, 290, 364 invoices, 56), 7 (338, 69, 297), 8 (61, 62), 9 (87, 357, 276). Migration days: 20270426 for group 3 up to 20270502 for group 9. A second session joins the finished pull requests.
 
+## Merge order now, 31 December 2026, 23:40 (merge chat)
+
+This replaces the older orders on this page. Nothing is merged without the owner's yes to the group.
+
+1. [399](https://github.com/BodhinoxConnect/bodhinox_chat/pull/399), group 1: contains 369, 379, 383, 364 (960def9b8) and 368 (a8f2ff795). The older line "System A gives the new dates" no longer holds: the dates are 20270423100000 to 110300, the same names and files as on `a/sync/other-b`.
+2. [400](https://github.com/BodhinoxConnect/bodhinox_chat/pull/400), group 2, after group 1 is live: contains 389, 390, 392, 393, 394, 395, 396, 397 (b28edf346) and 398 (e9f05a6bf, with 385).
+
+Only the merge chat changes these two branches. A later change to one of the features above must be told to it.
+
 ## Next step
 
 **31 December 2026, 17:00: the old chat stopped here; a new chat goes on with the new model rules** ([MODEL-RULES-SETUP](../MODEL-RULES-SETUP.md)). Everything is committed and pushed, no worker is running, nothing is merged. Handoff on the Bravo laptop: `E:\bodhinox_chat\reports\HANDOFF-bravo-partly-built-2027.md`.
