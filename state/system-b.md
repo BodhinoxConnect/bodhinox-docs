@@ -67,6 +67,14 @@ This replaces the older orders on this page. Nothing is merged without the owner
 
 Only the merge chat changes these two branches. A later change to one of the features above must be told to it.
 
+**1 January 2027, 02:05:** heads 2e5bf087d (399) and 5d5331f6f (400), both pushed, both drafts until GitHub is green; nothing is merged, backed up or tagged. The app's code did not change in this step, only tests that depended on the date or on chance:
+
+- Database tests, also red on `main` and on every branch without the repair: the campaign daily limit (a fixed date, 1 January 2027), the local time campaign (red in the last minutes before midnight in India), the WhatsApp spend report (red from 00:00 to 05:30 India time on the first of a month). The repairs are in 399; take them from there.
+- Instagram limits (394), only in 400: the test for 7 days had no margin.
+- Browser tests: loading flows from a file (a double click could end after the answer), and seven flow tests now wait up to 60 seconds for "saved", because the development server sometimes stops to build. The live app does not build.
+
+For group 2: `INSTAGRAM_LIMIT_PROTECTION_ENABLED` stays off until the follow-up of 394 (group 5), `LINK_PAGE_GALLERY_ENABLED` until the owner has answered two questions. Live without a new switch: the number list as CSV, the date filter of form answers and the sharing fields of link pages.
+
 ## Next step
 
 **31 December 2026, 17:00: the old chat stopped here; a new chat goes on with the new model rules** ([MODEL-RULES-SETUP](../MODEL-RULES-SETUP.md)). Everything is committed and pushed, no worker is running, nothing is merged. Handoff on the Bravo laptop: `E:\bodhinox_chat\reports\HANDOFF-bravo-partly-built-2027.md`.
