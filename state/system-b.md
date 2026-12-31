@@ -62,7 +62,8 @@ Both wait for the owner's approval; merging is frozen until 1 January 2027 (rele
 
 - **383**: head 99590dad3, contains `main` a8f30f3e2. The join and the last SMS fix are reviewed clean; database, unit and campaign tests pass on the laptop; GitHub is finishing.
 - **364**: head e69685919, contains 383, 379 and `main` a8f30f3e2. The join is reviewed; one text fault for SMS campaigns is fixed. Unit and database tests pass on the laptop; GitHub is testing.
-- **368**: head 57a0db47a (draft), contains 364. A second review and GitHub tests are running.
+- **368**: head 95d43a4df (draft), contains 364. Reviewed, findings fixed and rechecked; member access, sequence, campaign and cross-tenant database tests pass on the laptop. GitHub is testing.
+- **332** (payment request with item lines and an expiry date): being built, branch `b/feat/b21-payment-request-items`, folder `b03-bookings`, migrations from 20270425200000.
 - **307 (385), 65 (393), 189 (395)**: `main` a8f30f3e2 is in. Each had one red browser part in a test of another area (calls, orders, flow editor, pipeline); those parts run again.
 - Order for the owner: 369, 379, 383, 364, 368. The others stand alone.
 
