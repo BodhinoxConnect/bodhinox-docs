@@ -37,10 +37,12 @@ New: 365 goes before 362, because 362 and everything above it now contain it; 36
 
 - 370: merged (8982b10b4), **not live**: the database tests on `main` failed, so Railway skipped the release. Not the fault of 370: the test of the WhatsApp spend report had figures for 30 days only and fails on every 31st. Repaired in 372 (12edb3f50, 35 of 35 tests pass on the laptop). 370 goes live together with 372.
 - 372: merged at 08:33 (0961bfdb9), backup before-replay-respects-stop-2026-12-31, tag live-before-replay-respects-stop-2026-12-31. **LIVE** 09:13, together with 370: web and worker SUCCESS on Railway.
-- 310: merged at 09:16 (d2f2d2084), backup before-api-v1-extras-2026-12-31, tag live-before-api-v1-extras-2026-12-31. `main` is being tested.
+- 310: merged at 09:16 (d2f2d2084), backup before-api-v1-extras-2026-12-31, tag live-before-api-v1-extras-2026-12-31. **LIVE** 10:09.
+- 299: merged 31 December 2026, 11:03, backup before-sms-foundation-2026-12-31, tag live-before-sms-foundation-2026-12-31. `main` is being tested.
+- Beside the line: [391](https://github.com/BodhinoxConnect/bodhinox_chat/pull/391), documents only, the new model rules. Goes in between two others when its checks are green; no backup or tag needed.
 - 380, 381, 382 and 367 got a small test repair at 08:53: the calendar test pressed Enter before the day picker had moved its focus. No app code changed.
 - After 367: [384](https://github.com/BodhinoxConnect/bodhinox_chat/pull/384), `a/fix/a06-late-changes`, the late A06 changes. Draft, no database changes. Reviewed: no serious fault; waits for GitHub's tests.
-- After 384: [388](https://github.com/BodhinoxConnect/bodhinox_chat/pull/388), `a/feat/a07-contacts`, A07. Draft, dates 20270422200000 to 200300, in review; the addresses are still to be joined.
+- After 384: [388](https://github.com/BodhinoxConnect/bodhinox_chat/pull/388), `a/feat/a07-contacts`, A07 with the addresses. Draft, head 218267932, dates 20270422200000 to 200300, both parts reviewed; waits for GitHub's full tests on this head.
 - The repair and the new `main` are in every pull request since 08:00; only that test file changed. **Heads now:** 310 (376eb644f), 299 (8805adae8), 312 (a50e10a3e), 316 (9cff02b30), 323 (bc29b68bf), 325 (4e86bd72a), 328 (7649772fd), 332 (df20ae863), 340 (57084e098), 336 (f0c064f72), 341 (7470067aa), 346 (3991c6847), 348 (0016e2e9e), 352 (702749edf), 357 (4da9d808a), 349 (f54d82a25), 356 (d7405423e), 359 (bdfbfb79c), 365 (e5958a642), 360 (3d0a35268), 362 (0edfdb7da), 371 (0d0271ef5), 376 (0bd4301ae), 377 (a6dea4ae7), 373 (42ca02c15), 380 (36d297af0), 381 (f7040fb9d), 382 (b9347aee8), 367 (579614c3b). These replace the heads above. GitHub shows no conflict any more. 310 has no conflict with the new `main`, so it goes as it is.
 
 ## Order
