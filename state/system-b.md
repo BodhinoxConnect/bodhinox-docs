@@ -66,7 +66,7 @@ Nothing here is merged. New switches are off.
 
 **1 January 2027, 05:25 (newer than the lines above):**
 
-- Group 3, [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), head 2020c262c: the last fix is in, all GitHub checks green, **ready**. Migrations 20270426100000 to 100200. Merge it before group 4.
+- Group 3, [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), head 2020c262c: the last fix is in, all GitHub checks green on that head. **Draft again:** it conflicts with groups 1 and 2, so group 2 (400) is being joined into it. Only after 400 is live. Migrations 20270426100000 to 100200. Merge it before group 4.
 - Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179, 180, 186 (alerts for forms and low ratings, `FORM_ALERTS_ENABLED`) and 55 (Facebook leads to a Google Sheet, `AD_LEAD_SHEET_ENABLED`) are built and reviewed; the review points of 186 and 55 are being fixed. Migrations 20270427100000 to 130200.
 - Group 5, `b/feat/b25-instagram-selling`: the follow-up of 394 is in and reviewed; 254 (picture card opener, skip the opener, `IG_COMMENT_SELLING_ENABLED`) is built and reviewed, fixes follow; 270 is being built. Then 304 and 72.
 
