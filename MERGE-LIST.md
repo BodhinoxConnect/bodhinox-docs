@@ -41,9 +41,9 @@ New: 365 goes before 362, because 362 and everything above it now contain it; 36
 - 299: merged 31 December 2026, 11:03, backup before-sms-foundation-2026-12-31, tag live-before-sms-foundation-2026-12-31. **LIVE** 11:46: web and worker SUCCESS on Railway.
 - **Since 31 December 2026, 11:45: in 4 groups (the owner: "Yes, 4 groups"; replaces "one at a time").** Only the last pull request of a group is merged; it contains the others, checked by commit. Before each group a new database backup and tag; after it `main` green and web and worker SUCCESS on Railway.
   - Group 1: merge 341 (7470067aa). Contains 312, 316, 323, 325, 328, 332, 340, 336. **Merged 11:50** (de6b90320), backup before-group-1-2026-12-31, tag live-before-group-1-2026-12-31. **LIVE** 12:39.
-  - Group 2: merge 365 (e5958a642). Contains 346, 348, 352, 357, 349, 356, 359. **Merged 12:40** (e20cfa818), backup before-group-2-2026-12-31, tag live-before-group-2-2026-12-31. `main` is being tested.
-  - Group 3: merge 367 (579614c3b). Contains 360, 362, 371, 376, 377, 373, 380, 381, 382.
-  - Group 4: merge 388 (218267932). Contains 384. Then 391 (documents).
+  - Group 2: merge 365 (e5958a642). Contains 346, 348, 352, 357, 349, 356, 359. **Merged 12:40** (e20cfa818), backup before-group-2-2026-12-31, tag live-before-group-2-2026-12-31. **LIVE** 13:17.
+  - Group 3: merge 367 (new head 1c8a7c0b5; one test line changed because the code scan named it, GitHub tests again since 13:20). Backup before-group-3-2026-12-31 is made. Contains 360, 362, 371, 376, 377, 373, 380, 381, 382.
+  - Group 4: merge 388 (new head 6545ec572, with the new 367 and the same change in a second test). Contains 384. Then 391 (documents).
   - All four join with `main` without conflicts; no database change needs its own release.
 - Beside the line: [391](https://github.com/BodhinoxConnect/bodhinox_chat/pull/391), documents only, the new model rules. Goes in between two others when its checks are green; no backup or tag needed.
 - 380, 381, 382 and 367 got a small test repair at 08:53: the calendar test pressed Enter before the day picker had moved its focus. No app code changed.

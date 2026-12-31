@@ -8,7 +8,7 @@
 
 All seven waves (44, 52 to 57) are built, reviewed and looked at. The waves chat now merges System A's pull requests into `main` in 4 groups (the owner, 31 December 2026: "Yes, 4 groups"). Order, heads and progress: [MERGE-LIST.md](../MERGE-LIST.md), "Merge order since the last pass".
 
-- Live: 370, 372, 310, 299 and group 1 (312 to 341). Now: group 2 (346 to 365) is merged (12:40) and `main` is being tested. Next step: group 3 (367), group 4 (388, then 391).
+- Live: 370, 372, 310, 299, group 1 (312 to 341) and group 2 (346 to 365). Now: 367 got a small test repair (1c8a7c0b5) and GitHub tests it again. Next step: merge group 3 (367), group 4 (388, then 391).
 - Then late A06 changes (`a/fix/a06-late-changes`) and A07 (`a/feat/a07-contacts`, [backlog/A07.md](../backlog/A07.md)), both built and reviewed.
 - New model rules for every system: [MODEL-RULES-SETUP.md](../MODEL-RULES-SETUP.md). System A has them; its pull request 391 waits for its checks.
 - Paused by the owner: preparing the pull requests of Systems B, C and D.
