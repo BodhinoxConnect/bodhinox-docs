@@ -8,17 +8,19 @@
 
 Order: small features first (A01 to A10), then medium, then large.
 
+All 385 features of both systems with their state: [ALL-FEATURES.md](ALL-FEATURES.md).
+
 ## Batches
 
 | Batch | What | Features | Status |
 |---|---|---|---|
 | [A01](A01.md) | Everyday chat tools | 10 small | LIVE 26 December 2026, switches off |
-| [A02](A02.md) | Writing and sending in a chat | 10 small | Building |
-| [A03](A03.md) | Finding chats and working as a team | 10 small | Building |
-| [A04](A04.md) | Automatic replies, closing and labels | 10 small | Building, part 1 in pull request 341 |
-| [A05](A05.md) | Flows: starting them and new steps | 9 small | Building |
-| [A06](A06.md) | Flows: managing them, and entry links | 11 small | Planned |
-| A07 | Contacts: table, tags and files | 9 small | Planned 27 December 2026, see [A07.md](A07.md); building starts next |
+| [A02](A02.md) | Writing and sending in a chat | 10 small | Built, merging one at a time (316, 323) |
+| [A03](A03.md) | Finding chats and working as a team | 10 small | Built, merging one at a time (336, 346) |
+| [A04](A04.md) | Automatic replies, closing and labels | 10 small | Built, merging one at a time (341, 348, 352) |
+| [A05](A05.md) | Flows: starting them and new steps | 9 small | Built, merging one at a time (325) |
+| [A06](A06.md) | Flows: managing them, and entry links | 11 small | Built, merging one at a time (359, 365, 367) |
+| A07 | Contacts: table, tags and files | 9 small | Being built since 31 December 2026, see [A07.md](A07.md) |
 | A08 | Contacts: groups, sources and consent | 8 small | Not started |
 | A09 | AI: how it speaks and when it stops | 8 small | Not started |
 | A10 | AI: small helpers | 8 small | Not started |
