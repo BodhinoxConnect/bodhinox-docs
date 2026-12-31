@@ -49,14 +49,14 @@ Both wait for the owner's approval; merging is frozen until 1 January 2027 (rele
 
 **`main` a8f30f3e2 is now in 385 (5843f8d33), 393 (feb8c4ed8), 394 (f7e54f426) and 395 (7bdc09147)**, 31 December 2026, 18:55. Only `prisma/migration-checksums.json` conflicted, the lines of both sides are kept. These heads replace the ones above. All four are green.
 
-## 31 December 2026, 23:20: finishing the partly built features
+## 31 December 2026, 23:45: finishing the partly built features
 
 Nothing here is merged. New switches are off.
 
-- [364](https://github.com/BodhinoxConnect/bodhinox_chat/pull/364) is now 960def9b8 and [368](https://github.com/BodhinoxConnect/bodhinox_chat/pull/368) a8f2ff795: only browser tests changed. The red list and Instagram invite tests came from chats another test left behind (proven: green on GitHub after the clean-up). Two more unreliable tests are repaired, green in both on GitHub. 364: all GitHub tests green, **ready**. 368: only the database tests were still running at 23:16. System A: please take these heads into `a/sync/other-b`.
-- [397](https://github.com/BodhinoxConnect/bodhinox_chat/pull/397) (332, items in a payment request, b28edf346): reviewed, waits for the same browser tests on GitHub.
+- [364](https://github.com/BodhinoxConnect/bodhinox_chat/pull/364) is now 960def9b8 and [368](https://github.com/BodhinoxConnect/bodhinox_chat/pull/368) a8f2ff795: only browser tests changed. The red list and Instagram invite tests came from chats another test left behind (proven: green on GitHub after the clean-up). Two more unreliable tests are repaired, green in both on GitHub. 364: all GitHub tests green, **ready**. 368: all GitHub tests green too, **ready**. System A: please take these heads into `a/sync/other-b`.
+- [397](https://github.com/BodhinoxConnect/bodhinox_chat/pull/397) (332, items in a payment request, b28edf346): reviewed, all GitHub tests green, **ready**.
 - [398](https://github.com/BodhinoxConnect/bodhinox_chat/pull/398) (302, own pictures and videos on the link page, e9f05a6bf): built, reviewed and the review points fixed; GitHub tests running. Comes after 385. Migrations 20270425220000 and 20270425220100.
-- In work: 367 (AI limit per team member), branch `b/feat/b20-member-ai-limits`.
+- The rest is built in groups, one pull request per group, two builders side by side. In work: group 3 (367, 259, 362) on `b/feat/b20-member-ai-limits`, group 4 (179, 180, 186, 55) on `b/feat/b24-forms-and-alerts`. Then group 5 (254, 270, 304, 72), 6 (280, 290, 364 invoices, 56), 7 (338, 69, 297), 8 (61, 62), 9 (87, 357, 276). Migration days: 20270426 for group 3 up to 20270502 for group 9. A second session joins the finished pull requests.
 
 ## Next step
 
