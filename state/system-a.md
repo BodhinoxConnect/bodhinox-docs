@@ -4,6 +4,14 @@
 
 ## Now
 
+### Merging, 31 December 2026 (newer than everything below)
+
+All seven waves (44, 52 to 57) are built, reviewed and looked at. The waves chat now merges System A's pull requests into `main` one at a time. Order, heads and progress: [MERGE-LIST.md](../MERGE-LIST.md), "Merge order since the last pass".
+
+- Now: 372, which also brings 370 live. Then 310, 299 and so on up to 367.
+- Then late A06 changes (`a/fix/a06-late-changes`) and A07 (`a/feat/a07-contacts`, [backlog/A07.md](../backlog/A07.md)), both in work.
+- Paused by the owner: preparing the pull requests of Systems B, C and D.
+
 ### Handoff, 30 December 2026
 
 The owner asked for a new chat that completes the 7 pending waves: 44 and 52 to 57. This section is newer than the table below. 30 December 2026, 18:04: the owner merged System B's pull requests, `main` is now be8587056; System A's branches must take it in ([MERGE-LIST.md](../MERGE-LIST.md)).
