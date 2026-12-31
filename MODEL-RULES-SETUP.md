@@ -14,6 +14,22 @@
 
 If a worker fails once, the next stronger one takes the job.
 
+## If a chat is building something right now
+
+No work has to be thrown away. Do this first, then the steps below.
+
+1. In the chat that is working, set the model menu to **Opus** and the effort to **medium**. This lowers the use at once, also before the update.
+2. Send this message to it:
+
+   > Finish the step you are in, do not start a new one, and start no new workers. Commit and push your work to its own branch. Write what is done, what is left and the next step on our state page and the feature page. Then tell me the branch, the last commit and that nothing is left uncommitted or running.
+
+3. Wait for its answer. Only then close Claude and follow the steps below.
+4. After the `/system` line, send this in the new chat:
+
+   > Read our state page and the feature page it names, check the branch and last commit, and continue from "Next step". Follow the new model rules.
+
+Do not continue in the old chat: two chats would change the same files.
+
 ## Steps
 
 Do these on each laptop, in PowerShell.
