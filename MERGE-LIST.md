@@ -21,8 +21,8 @@ The owner asked for System B's finished work in groups. **Nothing of these is me
 
 | Order | Pull request | Contains | Database changes | State |
 |---|---|---|---|---|
-| 1 | [399](https://github.com/BodhinoxConnect/bodhinox_chat/pull/399), `b/release/group-1-campaigns` | 369, 379, 383, 364, 368 | 20270423100000 to 110300 | Draft, head 2e5bf087d. Review clean, code scan clean. GitHub tests it again since 1 January 2027, 02:05, after repairs of tests only |
-| 2, after 1 is live | [400](https://github.com/BodhinoxConnect/bodhinox_chat/pull/400), `b/release/group-2-features` | 389, 390, 392, 393, 394, 395, 396, 397, 398 (with 385) | 20270425100000 to 220100 | Draft, head 5d5331f6f. Review clean, code scan clean, all browser tests were green. GitHub tests it again since 1 January 2027, 02:05, after repairs of tests only |
+| 1 | [399](https://github.com/BodhinoxConnect/bodhinox_chat/pull/399), `b/release/group-1-campaigns` | 369, 379, 383, 364, 368 | 20270423100000 to 110300 | **READY**, head 2e5bf087d. Review and code scan clean, all GitHub checks green on 1 January 2027, 02:50. **Waits for the owner's yes** |
+| 2, after 1 is live | [400](https://github.com/BodhinoxConnect/bodhinox_chat/pull/400), `b/release/group-2-features` | 389, 390, 392, 393, 394, 395, 396, 397, 398 (with 385) | 20270425100000 to 220100 | **READY**, head 5d5331f6f. Review and code scan clean, all GitHub checks green on 1 January 2027, 02:50. **Waits for the owner's yes, and for group 1 to be live** |
 
 **System A, please note:** group 1 took over the new dates. Its eight database changes have exactly the 20270423 names and files of `a/sync/other-b` (4b0d30306), so the two do not clash. Please do not date them again, and do not merge `a/sync/other-b` with its old versions of 364, 368, 369 and 379. What is only there (269, 257, 270, 256, 378) stays with you and the owner.
 
