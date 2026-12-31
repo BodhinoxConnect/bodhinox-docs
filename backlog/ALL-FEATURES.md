@@ -9,19 +9,19 @@
 | 🟡 Built, not merged | 0 | 3 | 3 |
 | ⬜ Not started | 125 | 164 | 289 |
 
-**How to read "Completed" for System A:** A01 is live. A02 to A06 are built and go into `main` one at a time. A07 is marked completed as the owner asked, but it is still being built. Some features were built smaller than first planned; the batch pages say what was left out. Most new features are switched off until the owner turns them on.
+**How to read "Completed" for System A:** A01 is live. A02 to A07 are live since 31 December 2026. Two small parts of A07 are not built yet: the import history screen (163) and WhatsApp unsubscribe for many contacts (172). They need System C's pull requests 318 and 320 in `main` first. Some features were built smaller than first planned; the batch pages say what was left out. Most new features are switched off until the owner turns them on.
 
 ## System A: batches
 
 | Batch | What | Features | Completed | Status |
 |---|---|---|---|---|
 | A01 | Everyday chat tools | 10 | 10 | ✅ Live |
-| A02 | Writing and sending in a chat | 10 | 10 | ✅ Completed, going into `main` |
-| A03 | Finding chats and working as a team | 10 | 10 | ✅ Completed, going into `main` |
-| A04 | Automatic replies, closing and labels | 10 | 10 | ✅ Completed, going into `main` |
-| A05 | Flows: starting them and new steps | 9 | 9 | ✅ Completed, going into `main` |
-| A06 | Flows: managing them, and entry links | 11 | 10 | ✅ Completed, going into `main` |
-| A07 | Contacts: table, tags and files | 9 | 9 | ✅ Completed (being built now) |
+| A02 | Writing and sending in a chat | 10 | 10 | ✅ Live |
+| A03 | Finding chats and working as a team | 10 | 10 | ✅ Live |
+| A04 | Automatic replies, closing and labels | 10 | 10 | ✅ Live |
+| A05 | Flows: starting them and new steps | 9 | 9 | ✅ Live |
+| A06 | Flows: managing them, and entry links | 11 | 10 | ✅ Live |
+| A07 | Contacts: table, tags and files | 9 | 9 | ✅ Live, two small parts left |
 | A08 | Contacts: groups, sources and consent | 8 | 0 | ⬜ Not started |
 | A09 | AI: how it speaks and when it stops | 8 | 0 | ⬜ Not started |
 | A10 | AI: small helpers | 8 | 0 | ⬜ Not started |
@@ -93,90 +93,90 @@
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 220 | Send photos, videos, audio and documents in chat | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 241 | Link preview in text messages | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 244 | Send location, contact cards and stickers | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 201 | Record and send voice notes | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 226 | Delivery and read status on each message | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 209 | Show customers that you are typing | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 234 | Shared file library for chats | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 200 | Pictures and files inside saved replies | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 214 | Personal and shared saved replies | ✅ Completed | Built, going into `main` (pull request 316, 323) |
-| 232 | Send a template to one person from the inbox | ✅ Completed | Built, going into `main` (pull request 316, 323) |
+| 220 | Send photos, videos, audio and documents in chat | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 241 | Link preview in text messages | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 244 | Send location, contact cards and stickers | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 201 | Record and send voice notes | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 226 | Delivery and read status on each message | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 209 | Show customers that you are typing | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 234 | Shared file library for chats | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 200 | Pictures and files inside saved replies | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 214 | Personal and shared saved replies | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
+| 232 | Send a template to one person from the inbox | ✅ Completed | Live since 31 December 2026 (pull request 316, 323) |
 
 ### A03: Finding chats and working as a team
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 233 | Send returning customers to the same agent | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 235 | Show the agent name to the customer | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 236 | Tell an agent when a chat is assigned to them | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 202 | Add team members | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 207 | See which teammates are online | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 216 | Rearrange or hide parts of the inbox | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 196 | Saved custom inbox views | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 205 | Keyboard shortcuts and quick actions | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 195 | Search all chats and message text | ✅ Completed | Built, going into `main` (pull request 336, 346) |
-| 222 | Unread counts and notification centre | ✅ Completed | Built, going into `main` (pull request 336, 346) |
+| 233 | Send returning customers to the same agent | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 235 | Show the agent name to the customer | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 236 | Tell an agent when a chat is assigned to them | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 202 | Add team members | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 207 | See which teammates are online | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 216 | Rearrange or hide parts of the inbox | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 196 | Saved custom inbox views | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 205 | Keyboard shortcuts and quick actions | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 195 | Search all chats and message text | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
+| 222 | Unread counts and notification centre | ✅ Completed | Live since 31 December 2026 (pull request 336, 346) |
 
 ### A04: Automatic replies, closing and labels
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 237 | Automatic holding reply when a customer waits too long | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 203 | Close quiet chats automatically | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 229 | Record why a chat was closed | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 198 | Labels on chats | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 206 | Rules that tag, flag or archive messages automatically | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 238 | Automatic labels that sort incoming chats | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 224 | Choose which messages open a chat in the inbox | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 197 | Follow-up reminders on chats | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 218 | Schedule or repeat a chat message | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
-| 249 | Inbox stays in step with Instagram | ✅ Completed | Built, going into `main` (pull request 341, 348, 352) |
+| 237 | Automatic holding reply when a customer waits too long | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 203 | Close quiet chats automatically | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 229 | Record why a chat was closed | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 198 | Labels on chats | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 206 | Rules that tag, flag or archive messages automatically | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 238 | Automatic labels that sort incoming chats | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 224 | Choose which messages open a chat in the inbox | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 197 | Follow-up reminders on chats | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 218 | Schedule or repeat a chat message | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
+| 249 | Inbox stays in step with Instagram | ✅ Completed | Live since 31 December 2026 (pull request 341, 348, 352) |
 
 ### A05: Flows: starting them and new steps
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 140 | Agents start a flow with one button | ✅ Completed | Built, going into `main` (pull request 325) |
-| 139 | Act just before the 24-hour reply window closes | ✅ Completed | Built, going into `main` (pull request 325) |
-| 118 | Start a flow when contact tags, fields, lists or stage change | ✅ Completed | Built, going into `main` (pull request 325) |
+| 140 | Agents start a flow with one button | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 139 | Act just before the 24-hour reply window closes | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 118 | Start a flow when contact tags, fields, lists or stage change | ✅ Completed | Live since 31 December 2026 (pull request 325) |
 | 136 | Opt customers in or out from a bot | ✅ Completed | The app had it already, nothing to build |
-| 141 | Bot creates a unique coupon or booking code | ✅ Completed | Built, going into `main` (pull request 325) |
-| 126 | Check answers and ask again if wrong | ✅ Completed | Built, going into `main` (pull request 325) |
-| 120 | Branch a flow on answers, tags, fields or actions | ✅ Completed | Built, going into `main` (pull request 325) |
-| 121 | Control how often a customer can enter a flow | ✅ Completed | Built, going into `main` (pull request 325) |
-| 116 | Send media, location, contact card or template from a flow | ✅ Completed | Built, going into `main` (pull request 325) |
+| 141 | Bot creates a unique coupon or booking code | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 126 | Check answers and ask again if wrong | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 120 | Branch a flow on answers, tags, fields or actions | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 121 | Control how often a customer can enter a flow | ✅ Completed | Live since 31 December 2026 (pull request 325) |
+| 116 | Send media, location, contact card or template from a flow | ✅ Completed | Live since 31 December 2026 (pull request 325) |
 
 ### A06: Flows: managing them, and entry links
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 115 | Visual flow builder | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 123 | Manage flows: on or off, drafts, tags and overview | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 127 | Copy an automation | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
+| 115 | Visual flow builder | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 123 | Manage flows: on or off, drafts, tags and overview | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 127 | Copy an automation | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
 | 128 | Flow actions on contacts and chats | ⬜ Not started | Moved to batch A11: it needs the new chat status first |
-| 130 | Organise and search automations | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 135 | Choose which automation wins when several match | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 145 | Rules that run when something changes on a contact | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 146 | Time messages by hours, time zone or a saved date | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 100 | Tracked DM links that start a chosen flow | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 107 | Help setting up a WhatsApp username | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
-| 112 | Manage collaboration post invites | ✅ Completed | Built, going into `main` (pull request 359, 365, 367) |
+| 130 | Organise and search automations | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 135 | Choose which automation wins when several match | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 145 | Rules that run when something changes on a contact | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 146 | Time messages by hours, time zone or a saved date | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 100 | Tracked DM links that start a chosen flow | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 107 | Help setting up a WhatsApp username | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
+| 112 | Manage collaboration post invites | ✅ Completed | Live since 31 December 2026 (pull request 359, 365, 367) |
 
 ### A07: Contacts: table, tags and files
 
 | No. | Feature | Status | Note |
 |---|---|---|---|
-| 149 | Export contacts including usernames | ✅ Completed | Being built now |
-| 155 | Work with customers who show a username instead of a phone number | ✅ Completed | Being built now |
-| 163 | Import report showing which rows failed | ✅ Completed | Being built now; this one needs System C in `main` first |
-| 172 | Bulk actions on contacts | ✅ Completed | Being built now |
-| 150 | Manage tags: colours, descriptions and clean-up | ✅ Completed | Being built now |
-| 152 | Delete or archive contacts | ✅ Completed | Being built now |
-| 176 | Saved views of the contact table | ✅ Completed | Being built now |
-| 175 | Save several addresses per contact | ✅ Completed | Being built now |
-| 170 | Automatic activity details on each contact | ✅ Completed | Being built now |
+| 149 | Export contacts including usernames | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 155 | Work with customers who show a username instead of a phone number | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 163 | Import report showing which rows failed | ✅ Completed | Refused rows can be downloaded right after an import, as before. **Not built yet:** the import history; it needs System C's 320 in `main` |
+| 172 | Bulk actions on contacts | ✅ Completed | Live since 31 December 2026 (pull request 388). **Not built yet:** WhatsApp unsubscribe for many; it needs System C's 318 in `main` |
+| 150 | Manage tags: colours, descriptions and clean-up | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 152 | Delete or archive contacts | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 176 | Saved views of the contact table | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 175 | Save several addresses per contact | ✅ Completed | Live since 31 December 2026 (pull request 388) |
+| 170 | Automatic activity details on each contact | ✅ Completed | Live since 31 December 2026 (pull request 388) |
 
 ### A08: Contacts: groups, sources and consent
 

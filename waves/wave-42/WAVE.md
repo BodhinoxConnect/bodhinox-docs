@@ -1,13 +1,13 @@
 # Wave 42
 
-**Status:** Ready to merge. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Ready to merge | [Pull request 349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), green at 979ed749f; 357 joined at 7fc867bfd, green |
-| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Ready to merge | [Pull request 356](https://github.com/BodhinoxConnect/bodhinox_chat/pull/356), green at 1c2e1ce13; 357 joined at 7b92ddc6a, noon test corrected, all GitHub checks green at 014d6812e except CodeQL (six old alerts) |
+| [v2.3-d](v2.3-d.md) | Fallback engine, with SMS as the first fallback | L | Live, 31 December 2026 | [349](https://github.com/BodhinoxConnect/bodhinox_chat/pull/349), main e20cfa818, live 13:17 |
+| [v2.3-e](v2.3-e.md) | Email as the second fallback | S | Live, 31 December 2026 | [356](https://github.com/BodhinoxConnect/bodhinox_chat/pull/356), main e20cfa818, live 13:17 |
 
 ## Plan
 

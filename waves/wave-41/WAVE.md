@@ -1,13 +1,13 @@
 # Wave 41
 
-**Status:** v2.3-b ready for the owner's merge ([pull request 332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332), 74a26a604); v2.3-c ready too, 7182e7715 ([pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340)). Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | Ready to merge | [pull request 332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332) |
-| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | Ready to merge | [pull request 340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340) |
+| [v2.3-b](v2.3-b.md) | SMS in campaigns and flows, with opt-out | M | Live, 31 December 2026 | [332](https://github.com/BodhinoxConnect/bodhinox_chat/pull/332), main de6b90320, live 12:39 |
+| [v2.3-c](v2.3-c.md) | Login codes by SMS | S | Live, 31 December 2026 | [340](https://github.com/BodhinoxConnect/bodhinox_chat/pull/340), main de6b90320, live 12:39 |
 
 ## Plan
 

@@ -1,12 +1,12 @@
 # Wave 40
 
-**Status:** Building (server side done, screens left). Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-a](v2.3-a.md) | SMS foundation with India DLT details | L | Building | Branch `a/feat/sms-foundation`, not pushed |
+| [v2.3-a](v2.3-a.md) | SMS foundation with India DLT details | L | Live, 31 December 2026 | [299](https://github.com/BodhinoxConnect/bodhinox_chat/pull/299), live 11:46 |
 
 ## Plan
 

@@ -4,14 +4,15 @@
 
 ## Now
 
-### Merging, 31 December 2026 (newer than everything below)
+### All live, 31 December 2026, 17:10 (newer than everything below)
 
-All seven waves (44, 52 to 57) are built, reviewed and looked at. The waves chat now merges System A's pull requests into `main` in 4 groups (the owner, 31 December 2026: "Yes, 4 groups"). Order, heads and progress: [MERGE-LIST.md](../MERGE-LIST.md), "Merge order since the last pass".
+All waves of System A are live, except RCS (v2.3-h, on hold), and so is its backlog part A01 to A07. `main` is a8f30f3e2: its tests are green, web and worker are SUCCESS on Railway. The main folder on this laptop is at the same commit. Proof for each step: [MERGE-LIST.md](../MERGE-LIST.md), "Merge order since the last pass".
 
-- Live: 370, 372, 310, 299, group 1 (312 to 341) and group 2 (346 to 365). Group 3 (367 and its nine, 2510a60df) is LIVE since 15:32. Railway missed that merge; its release was started by hand (redeploy with the commit id, web and worker). 391 (a17e9b968) is LIVE since 16:19. The main folder on this laptop is at the same commit. Group 4 (384 and 388, a8f30f3e2) is merged at 16:29 after backup before-group-4-2026-12-31; waiting for the tests on main and the Railway release (it has started). Next step: when it is live, finish the pages and the main folder.
-- Then late A06 changes (`a/fix/a06-late-changes`) and A07 (`a/feat/a07-contacts`, [backlog/A07.md](../backlog/A07.md)), both built and reviewed.
-- New model rules for every system: [MODEL-RULES-SETUP.md](../MODEL-RULES-SETUP.md). System A has them, and pull request 391 is live.
-- Paused by the owner: preparing the pull requests of Systems B, C and D.
+- **Not checked:** the new features were not clicked through on the live site, and not tried with real SMS, Instagram, Facebook or CRM accounts.
+- **Left:** two small parts of A07 ([backlog/A07.md](../backlog/A07.md)): the import history and WhatsApp unsubscribe for many contacts. They wait until the owner has merged System C's 318 and 320.
+- **Next step:** nothing until then. The owner merges Systems B and C.
+- Paused by the owner, not finished: `a/sync/other-b` and `a/sync/other-c`, the preparation for Systems B and C. Keep them.
+- Model rules for every system: [MODEL-RULES-SETUP.md](../MODEL-RULES-SETUP.md).
 
 ### Handoff, 30 December 2026
 

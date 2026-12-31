@@ -1,13 +1,13 @@
 # Wave 56
 
-**Status:** In progress since 30 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.4-c](v3.4-c.md) | Automatic translation of chats | M | Not started | - |
-| [v3.4-d](v3.4-d.md) | The AI reads the outside CRM and moves deals in our pipeline | M | Not started | - |
+| [v3.4-c](v3.4-c.md) | Automatic translation of chats | M | Live, 31 December 2026 | [381](https://github.com/BodhinoxConnect/bodhinox_chat/pull/381), main 2510a60df, live 15:32 |
+| [v3.4-d](v3.4-d.md) | The AI reads the outside CRM and moves deals in our pipeline | M | Live, 31 December 2026 | [381](https://github.com/BodhinoxConnect/bodhinox_chat/pull/381), main 2510a60df, live 15:32 |
 
 ## Plan
 

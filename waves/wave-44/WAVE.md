@@ -1,12 +1,12 @@
 # Wave 44
 
-**Status:** In progress since 27 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** v2.3-g is live since 31 December 2026. v2.3-h (RCS) stays on hold. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v2.3-g](v2.3-g.md) | Messenger in flows, automations and the AI | M | In progress | - |
+| [v2.3-g](v2.3-g.md) | Messenger in flows, automations and the AI | M | Live, 31 December 2026 | [371](https://github.com/BodhinoxConnect/bodhinox_chat/pull/371), main 2510a60df, live 15:32 |
 | [v2.3-h](v2.3-h.md) | RCS sending through the SMS provider | M | Not started, on hold | - |
 
 ## Plan

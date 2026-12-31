@@ -1,12 +1,12 @@
 # Wave 54
 
-**Status:** Being built since 30 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-d](v3.3-d.md) | Create and schedule Instagram posts, reels and stories | L | Built, in review | [373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), draft |
+| [v3.3-d](v3.3-d.md) | Create and schedule Instagram posts, reels and stories | L | Live, 31 December 2026 | [373](https://github.com/BodhinoxConnect/bodhinox_chat/pull/373), main 2510a60df, live 15:32 |
 
 ## Plan
 

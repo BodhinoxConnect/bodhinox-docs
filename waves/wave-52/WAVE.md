@@ -1,13 +1,13 @@
 # Wave 52
 
-**Status:** In progress since 30 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | Built, in review on GitHub | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), 7c873b618 |
-| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | Built, in review on GitHub | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), 7c873b618 |
+| [v3.3-a](v3.3-a.md) | Better comment keywords, and 5 public reply wordings | M | Live, 31 December 2026 | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), main 2510a60df, live 15:32 |
+| [v3.3-c](v3.3-c.md) | Connect several Instagram accounts in one go | S | Live, 31 December 2026 | [376](https://github.com/BodhinoxConnect/bodhinox_chat/pull/376), main 2510a60df, live 15:32 |
 
 ## Plan
 

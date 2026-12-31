@@ -1,13 +1,13 @@
 # Wave 55
 
-**Status:** Being built since 30 December 2026 (v3.4-a first). Planned and checked against `main` (f44955fb) on 26 December 2026.
+**Status:** Live since 31 December 2026. Planned and checked against `main` (f44955fb) on 26 December 2026.
 
 ## Features
 
 | Feature | What it is | Size | Status | Proof |
 |---|---|---|---|---|
-| [v3.3-e](v3.3-e.md) | Post calendar, and the auto DM attached before publishing | M | Not started | - |
-| [v3.4-a](v3.4-a.md) | Hot-lead alerts, routing and scoring rules | M | Being built | `a/feat/hot-leads` |
+| [v3.3-e](v3.3-e.md) | Post calendar, and the auto DM attached before publishing | M | Live, 31 December 2026 | [380](https://github.com/BodhinoxConnect/bodhinox_chat/pull/380), main 2510a60df, live 15:32 |
+| [v3.4-a](v3.4-a.md) | Hot-lead alerts, routing and scoring rules | M | Live, 31 December 2026 | [380](https://github.com/BodhinoxConnect/bodhinox_chat/pull/380), main 2510a60df, live 15:32 |
 
 ## Plan
 
