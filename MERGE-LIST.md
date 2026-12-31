@@ -38,7 +38,13 @@ New: 365 goes before 362, because 362 and everything above it now contain it; 36
 - 370: merged (8982b10b4), **not live**: the database tests on `main` failed, so Railway skipped the release. Not the fault of 370: the test of the WhatsApp spend report had figures for 30 days only and fails on every 31st. Repaired in 372 (12edb3f50, 35 of 35 tests pass on the laptop). 370 goes live together with 372.
 - 372: merged at 08:33 (0961bfdb9), backup before-replay-respects-stop-2026-12-31, tag live-before-replay-respects-stop-2026-12-31. **LIVE** 09:13, together with 370: web and worker SUCCESS on Railway.
 - 310: merged at 09:16 (d2f2d2084), backup before-api-v1-extras-2026-12-31, tag live-before-api-v1-extras-2026-12-31. **LIVE** 10:09.
-- 299: merged 31 December 2026, 11:03, backup before-sms-foundation-2026-12-31, tag live-before-sms-foundation-2026-12-31. `main` is being tested.
+- 299: merged 31 December 2026, 11:03, backup before-sms-foundation-2026-12-31, tag live-before-sms-foundation-2026-12-31. `main` green 11:42, Railway is releasing.
+- **Since 31 December 2026, 11:45: in 4 groups (the owner: "Yes, 4 groups"; replaces "one at a time").** Only the last pull request of a group is merged; it contains the others, checked by commit. Before each group a new database backup and tag; after it `main` green and web and worker SUCCESS on Railway.
+  - Group 1: merge 341 (7470067aa). Contains 312, 316, 323, 325, 328, 332, 340, 336.
+  - Group 2: merge 365 (e5958a642). Contains 346, 348, 352, 357, 349, 356, 359.
+  - Group 3: merge 367 (579614c3b). Contains 360, 362, 371, 376, 377, 373, 380, 381, 382.
+  - Group 4: merge 388 (218267932). Contains 384. Then 391 (documents).
+  - All four join with `main` without conflicts; no database change needs its own release.
 - Beside the line: [391](https://github.com/BodhinoxConnect/bodhinox_chat/pull/391), documents only, the new model rules. Goes in between two others when its checks are green; no backup or tag needed.
 - 380, 381, 382 and 367 got a small test repair at 08:53: the calendar test pressed Enter before the day picker had moved its focus. No app code changed.
 - After 367: [384](https://github.com/BodhinoxConnect/bodhinox_chat/pull/384), `a/fix/a06-late-changes`, the late A06 changes. Draft, no database changes. Reviewed: no serious fault; waits for GitHub's tests.
