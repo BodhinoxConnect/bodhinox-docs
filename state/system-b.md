@@ -60,8 +60,8 @@ Nothing here is merged. New switches are off.
 
 **1 January 2027, 03:45:**
 
-- Group 3, draft [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), `b/feat/b20-member-ai-limits`: 367 (AI limit per team member, `MEMBER_AI_LIMITS_ENABLED`), 259 (13 quick replies on Instagram, no switch), 362 (guide for a number with another provider, `NUMBER_MOVE_GUIDE_ENABLED`). Built, reviewed, review points fixed; a recheck and the GitHub tests are running. Migrations 20270426100000 to 100060. Merge it before group 4.
-- Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179 (ticket after a form, `FLOW_TICKET_STEP_ENABLED`) built, reviewed and fixed; 180 (form reports, `FORM_REPORTS_ENABLED`) built and reviewed, points being fixed. Then 186 and 55. Migrations 20270427100000 to 110300 so far.
+- Group 3, draft [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), `b/feat/b20-member-ai-limits`: 367 (AI limit per team member, `MEMBER_AI_LIMITS_ENABLED`), 259 (13 quick replies on Instagram, no switch), 362 (guide for a number with another provider, `NUMBER_MOVE_GUIDE_ENABLED`). Built, reviewed, fixed and rechecked; one small fix is left (transcript tries at the limit), GitHub is testing. Migrations 20270426100000 to 100060. Merge it before group 4.
+- Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179 (ticket after a form, `FLOW_TICKET_STEP_ENABLED`) built, reviewed and fixed; 180 (form reports, `FORM_REPORTS_ENABLED`) built, reviewed and fixed, a recheck is running. 186 and 55 are being built. Migrations 20270427100000 to 110300 so far.
 - Group 5, `b/feat/b25-instagram-selling`, built on group 2 (400): first the follow-up of 394, then 254, 270, 304 and 72.
 
 ## Merge order now, 31 December 2026, 23:40 (merge chat)
