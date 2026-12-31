@@ -8,7 +8,7 @@
 
 All seven waves (44, 52 to 57) are built, reviewed and looked at. The waves chat now merges System A's pull requests into `main` in 4 groups (the owner, 31 December 2026: "Yes, 4 groups"). Order, heads and progress: [MERGE-LIST.md](../MERGE-LIST.md), "Merge order since the last pass".
 
-- Live: 370, 372, 310, 299, group 1 (312 to 341) and group 2 (346 to 365). Now: 367 (1c8a7c0b5) is green except one database test that failed by chance; those tests run again since 14:03. 388 (6545ec572) is all green and contains 367. The test itself is repaired in 391 (d82adf4f6). Next step: merge group 3 (367), group 4 (388, then 391).
+- Live: 370, 372, 310, 299, group 1 (312 to 341) and group 2 (346 to 365). Now: group 3 (367 and its nine) is merged at 14:36 as 2510a60df; waiting for the tests on main. Railway did not start a release by itself (none 5 minutes after the merge; group 2 took 12 seconds): check its list when main is green, and start the release of 2510a60df then if it is still missing. 388 (6545ec572) is all green and contains 367. The test itself is repaired in 391 (d82adf4f6). Next step: when group 3 is live, merge group 4 (388, then 391).
 - Then late A06 changes (`a/fix/a06-late-changes`) and A07 (`a/feat/a07-contacts`, [backlog/A07.md](../backlog/A07.md)), both built and reviewed.
 - New model rules for every system: [MODEL-RULES-SETUP.md](../MODEL-RULES-SETUP.md). System A has them; its pull request 391 waits for its checks.
 - Paused by the owner: preparing the pull requests of Systems B, C and D.
