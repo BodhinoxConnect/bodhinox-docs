@@ -32,6 +32,7 @@ New: 365 goes before 362, because 362 and everything above it now contain it; 36
 **Merging since 31 December 2026, 07:13, by the waves chat, with the owner's yes** (also to CodeQL alerts 3, 5, 7, 11, 22 and 37, all already open on `main`). One at a time, each with a tag; a backup before each step, the newest six stay. Nobody else merges into `main` until this is done. System B's 369 and 379 come after, and need new migration dates then.
 
 - 370: merged (8982b10b4), release running.
+- GitHub shows 310 and most above it as "conflicting" since then. No real conflict: with two common ancestors GitHub compares `prisma/migration-checksums.json` against the wrong one. After 372 is in, join `main` into 310 (no file changes); 299 and above then have one ancestor, tried on the laptop.
 
 ## Order
 
