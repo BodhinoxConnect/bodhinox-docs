@@ -86,6 +86,8 @@ This replaces the older orders on this page. Nothing is merged without the owner
 
 Only the merge chat changes these two branches. A later change to one of the features above must be told to it.
 
+**1 January 2027, 10:30: group 1 is LIVE.** 399 was merged at 09:42 as 46d19df22 with the owner's yes, which was for group 1 only. Web and worker run it since 10:24. Backup before-b-group-1-2027-01-01, tag live-before-b-group-1-2027-01-01. Group 2 (400) is next and waits for its own yes.
+
 **1 January 2027, 02:05:** heads 2e5bf087d (399) and 5d5331f6f (400), both pushed; all GitHub checks green at 02:50 and both marked ready, waiting for the owner's yes; nothing is merged, backed up or tagged. The app's code did not change in this step, only tests that depended on the date or on chance:
 
 - Database tests, also red on `main` and on every branch without the repair: the campaign daily limit (a fixed date, 1 January 2027), the local time campaign (red in the last minutes before midnight in India), the WhatsApp spend report (red from 00:00 to 05:30 India time on the first of a month). The repairs are in 399; take them from there.
