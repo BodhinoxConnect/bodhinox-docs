@@ -86,6 +86,12 @@ This replaces the older orders on this page. Nothing is merged without the owner
 
 Only the merge chat changes these two branches. A later change to one of the features above must be told to it.
 
+**1 January 2027, 11:45, building (newer than 09:20):**
+
+- **Group 5** (254, 270, 304, 72) is joined with groups 1 to 4: draft pull request [403](https://github.com/BodhinoxConnect/bodhinox_chat/pull/403), head 55a1b5228, reviewed, nothing blocks. Its GitHub tests are running. Merge only after 402 is live.
+- **Group 6** (280, 290, 56): built, reviewed and repaired; the last repairs run, then it is joined with group 5. **Group 7:** 69 is being built, then 297.
+- **Every branch, please note:** the unit test `src/lib/payments/payu.test.ts` has a fixed date (1 January 2027, 10:00 India time) and fails since then, also on `main`. Only the test is wrong. The cure is its line 75 in 55a1b5228.
+
 **1 January 2027, 10:30: group 1 is LIVE.** 399 was merged at 09:42 as 46d19df22 with the owner's yes, which was for group 1 only. Web and worker run it since 10:24. Backup before-b-group-1-2027-01-01, tag live-before-b-group-1-2027-01-01. Group 2 (400) is next and waits for its own yes.
 
 **1 January 2027, 02:05:** heads 2e5bf087d (399) and 5d5331f6f (400), both pushed; all GitHub checks green at 02:50 and both marked ready, waiting for the owner's yes; nothing is merged, backed up or tagged. The app's code did not change in this step, only tests that depended on the date or on chance:
