@@ -70,6 +70,12 @@ Nothing here is merged. New switches are off.
 - Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179, 180, 186 (`FORM_ALERTS_ENABLED`) and 55 (`AD_LEAD_SHEET_ENABLED`) are built, reviewed and repaired. Groups 1 to 3 are being joined into it; then one more review and the pull request. Migrations 20270427100000 to 130200.
 - Group 5, `b/feat/b25-instagram-selling`: 394 follow-up, 254 and 270 are built and reviewed (both behind `IG_COMMENT_SELLING_ENABLED`); 254 is repaired, the points of 270 are being fixed. Migrations 20270428100000 to 200100. Then 304 and 72.
 
+**1 January 2027, 09:20 (newer than the lines above):**
+
+- Group 4, [402](https://github.com/BodhinoxConnect/bodhinox_chat/pull/402), head 08bb97ad7: **green and ready**, groups 1 to 3 joined in, all reviewed. **Merge only after 401 is live.** Migrations 20270427100000 to 130200. Switches (off): `FLOW_TICKET_STEP_ENABLED`, `FORM_REPORTS_ENABLED`, `FORM_ALERTS_ENABLED` and `AD_LEAD_SHEET_ENABLED` (the last two: worker first, then web).
+- Group 5, `b/feat/b25-instagram-selling`, no pull request yet: 254 and 270 repaired and rechecked, last small repairs running; 304 (`PRODUCT_CARDS_ENABLED`) and 72 (`CAMPAIGN_AUDIENCE_LIMITS_ENABLED`) are built, review to come. Migrations 20270428100000 to 300100.
+- Group 6, `b/feat/b26-api-health-and-assistant`, built on group 3: 280 (`API_V1_REPORTS_ENABLED`) is built, 290 is being built, 56 follows. Migrations from 20270429100000.
+
 ## Merge order now, 31 December 2026, 23:40 (merge chat)
 
 This replaces the older orders on this page. Nothing is merged without the owner's yes to the group.
