@@ -187,3 +187,9 @@ Do not merge 291, 295, 296, 297 and 300: 309 contains them.
 1. **Shopify is not in use yet** (checked 26 December 2026: the connection is off). The owner says the app is not public. The Shopify dates of 1 and 15 January 2027 therefore touch no live shop, and no exception to the release freeze is needed.
 2. **Before Shopify goes live, choose how merchants connect.** Shopify's custom app reaches [one store, or stores of one Plus organization](https://shopify.dev/docs/apps/launch/distribution); many merchants need a public app. That needs Shopify's review, [fixed server addresses](https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist) (Railway: [Pro plan, web and worker](https://docs.railway.com/networking/static-outbound-ips)), self-renewing access (pull request 311) and [approval for customer data](https://shopify.dev/docs/apps/launch/protected-customer-data). The other way, each merchant's own app and key, is not built.
 3. The other owner points are on the pages of [B02](../backlog/B02.md) and [B03](../backlog/B03.md) (payouts, paid communities, product tags, Google approval for Meet links).
+
+## 1 January 2027, 14:25: group 6 ready
+
+- **Group 6 ready, not merged** (280, 290, 56): [405](https://github.com/BodhinoxConnect/bodhinox_chat/pull/405), head ad4e8d063. Reviewed, findings fixed and rechecked; all GitHub tests green. CodeQL is red only for alerts that `main` has too. Merge after 403 is live, with the owner's yes. Switches (off, web): `API_V1_REPORTS_ENABLED`, `API_KEY_ACCESS_LEVELS_ENABLED`, `AD_SALES_GOAL_ENABLED`.
+- **Group 7** (69, 297): built and reviewed; last repairs running, then join and pull request.
+- **Group 8** (62, 61): 62 server part built and reviewed, screens in work; 61 next. **Group 9** (87, 357, 276): not started.
