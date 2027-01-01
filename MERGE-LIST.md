@@ -17,7 +17,7 @@ Since 26 December 2026, about 09:10, no chat on System A merges into `main`. The
 
 ## System B: four groups, from 31 December 2026, 23:40
 
-The owner asked for System B's finished work in groups. The owner has said yes to groups 1 to 4, not to groups 5 and 6; they go live one after the other. Only the group's own pull request is merged, with "Create a merge commit"; it contains the others.
+The owner asked for System B's finished work in groups. The owner has said yes to groups 1 to 4, not to groups 5 to 7; they go live one after the other. Only the group's own pull request is merged, with "Create a merge commit"; it contains the others.
 
 | Order | Pull request | Contains | Database changes | State |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ The owner asked for System B's finished work in groups. The owner has said yes t
 | 4, after 3 is live | [402](https://github.com/BodhinoxConnect/bodhinox_chat/pull/402), `b/feat/b24-forms-and-alerts` | 179, 180, 186, 55 (backlog numbers). **The branch also contains groups 1 to 3: merging it first would put all four live at once** | 20270427100000 to 130200 | **READY**, head 08bb97ad7. Reviewed by its own chat; all GitHub checks green on 1 January 2027. `FLOW_TICKET_STEP_ENABLED`, `FORM_REPORTS_ENABLED`, `FORM_ALERTS_ENABLED` and `AD_LEAD_SHEET_ENABLED` stay off (the last two later: worker first, then web). **The owner said yes on 1 January 2027; the merge chat merges it once group 3 is live** |
 | 5, after 4 is live | [403](https://github.com/BodhinoxConnect/bodhinox_chat/pull/403) | See the pull request. **The branch also contains groups 1 to 4** | 20270428* | **READY**, head 55a1b5228. Reviewed by its own chat; all GitHub checks green on 1 January 2027 (both as its chat reports). `IG_COMMENT_SELLING_ENABLED`, `PRODUCT_CARDS_ENABLED` and `CAMPAIGN_AUDIENCE_LIMITS_ENABLED` stay off. **Waits for the owner's yes, and for group 4 to be live** |
 | 6, after 5 is live | [405](https://github.com/BodhinoxConnect/bodhinox_chat/pull/405), `b/feat/b26-api-health-and-assistant` | See the pull request | 20270429* | **READY**, head ad4e8d063, as its chat reports: GitHub tests green; the code scan is red only for alerts 3, 7 and 42, which are also open on `main`. `API_V1_REPORTS_ENABLED`, `API_KEY_ACCESS_LEVELS_ENABLED` and `AD_SALES_GOAL_ENABLED` stay off. **Waits for the owner's yes, and for group 5 to be live** |
+| 7, after 6 is live | [406](https://github.com/BodhinoxConnect/bodhinox_chat/pull/406), `b/feat/b27-instagram-campaigns-and-pages` | See the pull request. **The branch also contains groups 1 to 6** | 20270430100000 to 200000 | **READY**, head b8ae25268, as its chat reports: GitHub tests green (one browser test, `e2e/ai-crm-deals.spec.ts:87`, failed once and passed on the repeat, cause not known); the code scan is red only for alerts 3, 7 and 42, also open on `main`. `INSTAGRAM_CAMPAIGN_CONTENT_ENABLED` and `PAGE_DESIGN_ENABLED` stay off. **Waits for the owner's yes, and for group 6 to be live** |
 
 **System A, please note:** group 1 took over the new dates. Its eight database changes have exactly the 20270423 names and files of `a/sync/other-b` (4b0d30306), so the two do not clash. Please do not date them again, and do not merge `a/sync/other-b` with its old versions of 364, 368, 369 and 379. What is only there (269, 257, 270, 256, 378) stays with you and the owner.
 
