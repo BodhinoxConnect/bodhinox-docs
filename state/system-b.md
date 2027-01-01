@@ -193,3 +193,9 @@ Do not merge 291, 295, 296, 297 and 300: 309 contains them.
 - **Group 6 ready, not merged** (280, 290, 56): [405](https://github.com/BodhinoxConnect/bodhinox_chat/pull/405), head ad4e8d063. Reviewed, findings fixed and rechecked; all GitHub tests green. CodeQL is red only for alerts that `main` has too. Merge after 403 is live, with the owner's yes. Switches (off, web): `API_V1_REPORTS_ENABLED`, `API_KEY_ACCESS_LEVELS_ENABLED`, `AD_SALES_GOAL_ENABLED`.
 - **Group 7** (69, 297): built and reviewed; last repairs running, then join and pull request.
 - **Group 8** (62, 61): 62 server part built and reviewed, screens in work; 61 next. **Group 9** (87, 357, 276): not started.
+
+## 1 January 2027, 18:20: group 7 ready
+
+- **Group 7 ready, not merged** (69, 297): [406](https://github.com/BodhinoxConnect/bodhinox_chat/pull/406), head b8ae25268, contains groups 1 to 6. Reviewed, findings fixed and rechecked; all GitHub tests green (one browser test, `e2e/ai-crm-deals.spec.ts`, failed first and passed when repeated; cause not known). CodeQL is red only for alerts that `main` has too. Merge after 405 is live, with the owner's yes. Switches (off, web): `INSTAGRAM_CAMPAIGN_CONTENT_ENABLED` (only after every worker runs the release), `PAGE_DESIGN_ENABLED`.
+- **Group 8** (62, 61): both built, `b/feat/b28-ad-accounts-and-written-ads`; last repairs and the join with group 7 running, then review and pull request.
+- **Group 9** (87, 357, 276), `b/feat/b29-link-domain-and-picks`: 87 built and reviewed, repairs open; 357 in work; 276 next.
