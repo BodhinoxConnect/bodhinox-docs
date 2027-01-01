@@ -64,11 +64,11 @@ Nothing here is merged. New switches are off.
 - Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179 (ticket after a form, `FLOW_TICKET_STEP_ENABLED`) built, reviewed and fixed; 180 (form reports, `FORM_REPORTS_ENABLED`) built, reviewed and fixed, a recheck is running. 186 and 55 are being built. Migrations 20270427100000 to 110300 so far.
 - Group 5, `b/feat/b25-instagram-selling`, built on group 2 (400): first the follow-up of 394, then 254, 270, 304 and 72.
 
-**1 January 2027, 05:25 (newer than the lines above):**
+**1 January 2027, 07:10 (newer than the lines above):**
 
-- Group 3, [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), head 2020c262c: the last fix is in, all GitHub checks green on that head. **Draft again:** it conflicts with groups 1 and 2, so group 2 (400) is being joined into it. Only after 400 is live. Migrations 20270426100000 to 100200. Merge it before group 4.
-- Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179, 180, 186 (alerts for forms and low ratings, `FORM_ALERTS_ENABLED`) and 55 (Facebook leads to a Google Sheet, `AD_LEAD_SHEET_ENABLED`) are built and reviewed; the review points of 186 and 55 are being fixed. Migrations 20270427100000 to 130200.
-- Group 5, `b/feat/b25-instagram-selling`: the follow-up of 394 is in and reviewed; 254 (picture card opener, skip the opener, `IG_COMMENT_SELLING_ENABLED`) is built and reviewed, fixes follow; 270 is being built. Then 304 and 72.
+- Group 3, [401](https://github.com/BodhinoxConnect/bodhinox_chat/pull/401), head 986ae0456: **green and ready**, groups 1 and 2 joined in and the join reviewed. **Merge only after 400 is live**, before group 4. Migrations 20270426100000 to 100200.
+- Group 4, `b/feat/b24-forms-and-alerts`, no pull request yet: 179, 180, 186 (`FORM_ALERTS_ENABLED`) and 55 (`AD_LEAD_SHEET_ENABLED`) are built, reviewed and repaired. Groups 1 to 3 are being joined into it; then one more review and the pull request. Migrations 20270427100000 to 130200.
+- Group 5, `b/feat/b25-instagram-selling`: 394 follow-up, 254 and 270 are built and reviewed (both behind `IG_COMMENT_SELLING_ENABLED`); 254 is repaired, the points of 270 are being fixed. Migrations 20270428100000 to 200100. Then 304 and 72.
 
 ## Merge order now, 31 December 2026, 23:40 (merge chat)
 
