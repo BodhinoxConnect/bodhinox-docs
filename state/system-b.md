@@ -208,9 +208,9 @@ Do not merge 291, 295, 296, 297 and 300: 309 contains them.
 - **Group 8** (62, 61): both built, `b/feat/b28-ad-accounts-and-written-ads`; last repairs and the join with group 7 running, then review and pull request.
 - **Group 9** (87, 357, 276), `b/feat/b29-link-domain-and-picks`: 87 built and reviewed, repairs open; 357 in work; 276 next.
 
-## 2 January 2027, 17:20: groups 8 and 9 are drafts
+## 2 January 2027, 17:55: group 8 ready, group 9 a draft
 
 Nothing here is merged. New switches are off.
 
-- **Group 8, draft** ([407](https://github.com/BodhinoxConnect/bodhinox_chat/pull/407), `b/feat/b28-ad-accounts-and-written-ads`, head 1b71cf754): 62 (several Meta logins for ads) and 61 (written ads). Reviewed and repaired. All GitHub tests passed except browser group 3/6, which is being repeated: `e2e/inbox-schedule-tools.spec.ts:125`. The same test also failed once, and passed on its second try, in the nightly run on `main` of 2 January; the cause is not proven. CodeQL is red for the three alerts `main` has too. Migrations 20270501. Comes after 406.
+- **Group 8, ready, not merged** ([407](https://github.com/BodhinoxConnect/bodhinox_chat/pull/407), `b/feat/b28-ad-accounts-and-written-ads`, head 1b71cf754): 62 (several Meta logins for ads) and 61 (written ads). Reviewed and repaired. All GitHub tests are green; browser group 3/6 only on the repeat (`e2e/inbox-schedule-tools.spec.ts:125`, which also failed once in the nightly run on `main` of 2 January; cause not proven). CodeQL is red for one alert that `main` has too. Migrations 20270501. Comes after 406.
 - **Group 9, draft** ([408](https://github.com/BodhinoxConnect/bodhinox_chat/pull/408), `b/feat/b29-link-domain-and-picks`, head 608533c9a, contains group 8): 87 (tracked links on an own address, `LINK_CUSTOM_DOMAIN_ENABLED`) and 357 (recommended products, `PRODUCT_PICKS_ENABLED`). The review after the join runs. 276 (CleverTap, `CLEVERTAP_ENABLED`) is built on `b/feat/b29-clevertap`; its review points are being repaired, then it joins this branch. Migrations 20270502. Comes after 407.
