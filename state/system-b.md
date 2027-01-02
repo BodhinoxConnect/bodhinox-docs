@@ -94,6 +94,8 @@ Only the merge chat changes these two branches. A later change to one of the fea
 
 **1 January 2027, 10:30: group 1 is LIVE.** 399 was merged at 09:42 as 46d19df22 with the owner's yes, which was for group 1 only. Web and worker run it since 10:24. Backup before-b-group-1-2027-01-01, tag live-before-b-group-1-2027-01-01. Group 2 (400) is next and waits for its own yes.
 
+**2 January 2027, 14:22 (merge chat):** group 5 (403) is LIVE since 14:20 as 6cec609f3: GitHub run 53268760390 green, 8 database changes applied, web and worker SUCCESS, health good, no server errors. Its three switches stay off. `main` is free again. Next: group 6 (405), then 7 (406), each only with the owner's own yes. The entries below are older.
+
 **2 January 2027, 13:25 (merge chat):** group 5 (403) is merged as 6cec609f3 with the owner's yes, not live yet: GitHub run 53268760390 on `main`, then 8 database changes and Railway. If it is bad: redeploy web 826309b5 and worker 3b4a564d (4604cf455) in Railway. Next step: check web and worker SUCCESS and health, then write LIVE in MERGE-LIST.md. Groups 6 and 7 each wait for the owner's own yes. Manual backups: 11, the rule is 6.
 
 **2 January 2027, 13:15 (merge chat):** group 4 (402) is LIVE since 13:12 as 4604cf455: GitHub run 53261809084 green, 16 database changes applied, web and worker SUCCESS, health good. Groups 1 to 4 are all live; their new switches stay off. `main` is free again. Next: groups 5 to 7 (403, 405, 406), one after another, each only with the owner's own yes. Tidied up: worktree `held-messages`, its merged local branches and the container bodhinox-db-merge are removed. The entry below is older.
